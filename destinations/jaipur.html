@@ -1,0 +1,707 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxury Destination Wedding Planner in Jaipur - Wedding By Lamhe</title>
+  <meta name="description" content="Curate your royal destination wedding in Jaipur with Wedding By Lamhe. Grand palace ceremonies at Rambagh Palace, Fairmont Jaipur, Samode Palace & The Oberoi Rajvilas.">
+  <meta name="keywords" content="Luxury wedding planner Jaipur, destination wedding Jaipur, Rambagh Palace wedding, Fairmont Jaipur wedding, Samode Palace wedding, palace wedding India, Wedding By Lamhe">
+  <meta property="og:title" content="Luxury Destination Wedding in Jaipur | Wedding By Lamhe">
+  <meta property="og:description" content="Regal Splendour in the Pink City. Bespoke royal celebrations curated by Wedding By Lamhe.">
+  <meta property="og:image" content="assets/images/jaipur-royal-palace.jpg">
+  <link rel="icon" type="image/png" href="../assets/images/cropped-4.png">
+
+  <!-- Google Fonts: Fraunces (Solare) + Cormorant Garamond + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400;1,9..144,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- GSAP 3.12 + ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Lenis Smooth Scroll CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+
+  <!-- Spain Collection Design System CSS -->
+  <link rel="stylesheet" href="../assets/css/spaincollection.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="header" class="header" data-component="header">
+    <div class="container --medium" data-desktop>
+      <div class="columns">
+        <div class="item">
+          <ul id="menu-main-left" class="menu-main">
+            <li class="menu-item-has-children menu-item-destinations">
+              <a href="../index.html#sanctuaries" class="nav-destinations-trigger" aria-haspopup="true" aria-expanded="false">
+                <span>Destinations</span>
+                <svg class="nav-chevron" width="9" height="5" viewBox="0 0 9 5" fill="none"><path d="M1 1L4.5 4L8 1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </li>
+            <li><a href="../index.html#journey">Our Journey</a></li>
+            <li><a href="../index.html#quote">Our Soul</a></li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <a href="../index.html" class="brand --dark --main" aria-label="Wedding By Lamhe Home">
+            <svg width="220" height="70" viewBox="0 0 220 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="110" cy="24" r="20" stroke="#18191C" stroke-width="1.2"/>
+              <path d="M102 32 C102 20 118 20 118 32 Z" stroke="#18191C" stroke-width="1" fill="none"/>
+              <circle cx="110" cy="19" r="2.5" fill="#BF1826"/>
+              <path d="M105 25 L108 31 L110 27 L112 31 L115 25" stroke="#18191C" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="110" y="54" font-family="'Fraunces', serif" font-size="11" letter-spacing="0.28em" fill="#18191C" text-anchor="middle" font-weight="500">WEDDING BY LAMHE</text>
+              <text x="110" y="65" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.5" letter-spacing="0.32em" fill="#BF1826" text-anchor="middle" font-weight="600">RAJASTHAN ATELIER</text>
+            </svg>
+          </a>
+        </div>
+
+        <div class="item">
+          <ul id="menu-main-right" class="menu-main">
+            <li><a href="../index.html#sanctuaries">Sanctuaries</a></li>
+            <li><a href="#jaipur-inquiry" class="button --primary"><div class="text"><span>Let’s talk!</span></div></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- MEGA MENU -->
+    <div id="destinations-mega-menu" class="mega-menu" aria-hidden="true">
+      <div class="mega-menu__container">
+        <div class="mega-menu__top">
+          <div class="mega-menu__title-group">
+            <span class="mega-menu__eyebrow">CURATED SANCTUARIES &amp; DESTINATIONS</span>
+            <span class="mega-menu__hint">Rajasthan &bull; Arabian Coast &bull; Islands &bull; Sacred Foothills</span>
+          </div>
+          <div class="mega-menu__actions">
+            <a href="../index.html#sanctuaries" class="mega-menu__view-all">View All Sanctuaries &rarr;</a>
+          </div>
+        </div>
+
+        <div class="mega-menu__carousel-wrapper">
+          <button type="button" class="mega-arrow --prev" aria-label="Previous destination" id="megaPrevBtn">
+            <svg width="18" height="32" viewBox="0 0 18 32" fill="none"><path d="M15 3L3 16L15 29" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <div class="mega-menu__track" id="megaTrack">
+            <!-- 1. Udaipur -->
+            <a href="udaipur.html" class="mega-card" data-destination="udaipur">
+              <div class="mega-card__media">
+                <img src="../assets/images/Taj-Lake-Palace_wbl-2.jpg" alt="Taj Lake Palace Udaipur" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Lake Palaces</span>
+                <h3 class="mega-card__title">Udaipur</h3>
+              </div>
+            </a>
+
+            <!-- 2. Jaipur -->
+            <a href="jaipur.html" class="mega-card" data-destination="jaipur" style="border: 2px solid var(--primary-red);">
+              <div class="mega-card__badge">Current Destination</div>
+              <div class="mega-card__media">
+                <img src="../assets/images/jaipur-royal-palace.jpg" alt="Jaipur Royal Forts &amp; Havelis" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Heritage Havelis</span>
+                <h3 class="mega-card__title">Jaipur</h3>
+              </div>
+            </a>
+
+            <!-- 3. Jodhpur -->
+            <a href="jodhpur.html" class="mega-card" data-destination="jodhpur">
+              <div class="mega-card__media">
+                <img src="../assets/images/ummaid_bhawan1.jpg" alt="Jodhpur Sun Citadel" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Sun Citadel</span>
+                <h3 class="mega-card__title">Jodhpur</h3>
+              </div>
+            </a>
+
+            <!-- 4. Goa -->
+            <a href="goa.html" class="mega-card" data-destination="goa">
+              <div class="mega-card__media">
+                <img src="../assets/images/goa-luxury-beach.jpg" alt="Goa Coastal Weddings" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Coastal Luxury</span>
+                <h3 class="mega-card__title">Goa</h3>
+              </div>
+            </a>
+
+            <!-- 5. Kerala -->
+            <a href="kerala.html" class="mega-card" data-destination="kerala">
+              <div class="mega-card__media">
+                <img src="../assets/images/kerala-backwaters.jpg" alt="Kerala Backwater Sanctuaries" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Serene Backwaters</span>
+                <h3 class="mega-card__title">Kerala</h3>
+              </div>
+            </a>
+
+            <!-- 6. Rishikesh -->
+            <a href="rishikesh.html" class="mega-card" data-destination="rishikesh">
+              <div class="mega-card__media">
+                <img src="../assets/images/rishikesh-himalayan-river.jpg" alt="Rishikesh Holy Ganges Wedding" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Himalayan Riverbank</span>
+                <h3 class="mega-card__title">Rishikesh</h3>
+              </div>
+            </a>
+
+            <!-- 7. Andaman & Nicobar -->
+            <a href="andaman.html" class="mega-card" data-destination="andaman">
+              <div class="mega-card__media">
+                <img src="../assets/images/andaman-turquoise-beach.jpg" alt="Andaman Turquoise Island Wedding" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Island Sanctuary</span>
+                <h3 class="mega-card__title">Andaman</h3>
+              </div>
+            </a>
+
+            <!-- 8. Alibaug -->
+            <a href="alibaug.html" class="mega-card" data-destination="alibaug">
+              <div class="mega-card__media">
+                <img src="../assets/images/alibaug-luxury-villa.jpg" alt="Alibaug Coastal Luxury Villa" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Coastal Estates</span>
+                <h3 class="mega-card__title">Alibaug</h3>
+              </div>
+            </a>
+
+            <!-- 9. Custom Enquiry CTA -->
+            <div class="mega-card --cta" data-offcanvas>
+              <div class="mega-card__cta-content">
+                <div class="mega-card__cta-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2L15 9L22 12L15 15L12 22L9 15L2 12L9 9L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <span class="mega-card__cta-eyebrow">Bespoke Atelier</span>
+                <h3 class="mega-card__cta-title">Dreaming of Somewhere Else?</h3>
+                <p class="mega-card__cta-desc">Explore custom destinations across India &amp; beyond with our private concierge.</p>
+                <div class="mega-card__cta-button">
+                  <span>Plan With Us</span>
+                  <span class="arrow">&rarr;</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="mega-arrow --next" aria-label="Next destination" id="megaNextBtn">
+            <svg width="18" height="32" viewBox="0 0 18 32" fill="none"><path d="M3 3L15 16L3 29" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Header -->
+    <div class="container --full" data-mobile>
+      <div class="columns">
+        <div class="item">
+          <a href="../index.html" class="brand --dark --alt" aria-label="Wedding By Lamhe Home">
+            <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="22" cy="22" r="20" stroke="#18191C" stroke-width="1.5"/>
+              <path d="M15 26 L19 33 L22 28 L25 33 L29 26" stroke="#18191C" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="22" cy="17" r="3" fill="#BF1826"/>
+            </svg>
+          </a>
+        </div>
+        <div class="item">
+          <div id="trigger" class="trigger" role="button" aria-label="Open Navigation">
+            <div class="trigger-item"></div>
+            <div class="trigger-item"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="navigation" class="navigation">
+    <ul id="menu-mobile" class="menu-nav">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../index.html#sanctuaries">Destinations &amp; Palaces</a></li>
+      <li><a href="jaipur.html" style="color: var(--primary-red);">&bull; Jaipur Destination Guide</a></li>
+      <li><a href="../index.html#journey">The 4-Step Journey</a></li>
+      <li><a href="../index.html#quote">Our Soul &amp; Founder</a></li>
+      <li><a href="#jaipur-inquiry">Enquire for Jaipur &rarr;</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- SECTION 1: HERO -->
+    <section class="dest-hero">
+      <div class="dest-hero__media">
+        <img src="../assets/images/jaipur-royal-palace.jpg" alt="Jaipur Royal Palaces and Forts Wedding">
+      </div>
+      <div class="dest-hero__overlay"></div>
+      <div class="container --wide">
+        <div class="dest-hero__content">
+          <div class="dest-hero__breadcrumbs">
+            <a href="../index.html">Home</a>
+            <span>&bull;</span>
+            <a href="../index.html#sanctuaries">Destinations</a>
+            <span>&bull;</span>
+            <span>Jaipur Royal Citadels</span>
+          </div>
+          <h1 class="dest-hero__title">
+            Regal Splendour in the <em><strong>Pink City</strong></em>
+          </h1>
+          <p class="dest-hero__subtitle">
+            The epitome of imperial Rajput romance. Grand ramparts of Amber and Jaigarh, mirror-inlaid sheesh mahals, polo ground banquets, and timeless five-star royal residences across Jaipur.
+          </p>
+          <div class="dest-hero__actions">
+            <a href="#jaipur-inquiry" class="button --primary">
+              <div class="text"><span>Plan Your Jaipur Wedding &rarr;</span></div>
+            </a>
+            <a href="#venues" class="button --ghost" style="color: var(--white); border-color: rgba(255,255,255,0.3);">
+              <div class="text"><span>Explore Royal Havelis</span></div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: LOGISTICS -->
+    <section class="dest-logistics">
+      <div class="container --wide">
+        <div class="dest-logistics__grid">
+          <div class="dest-logistics__narrative">
+            <span class="eyebrow">The Royal Capital</span>
+            <h2>Magnificence on an Unrivaled Royal Scale</h2>
+            <p>
+              Jaipur commands celebration like nowhere else in India. The Pink City is built for spectacle—soaring sandstone archways, sprawling polo grounds, torchlit fortress ramparts, and ceremonial royal cavalry guards that announce every milestone.
+            </p>
+            <p>
+              Wedding By Lamhe bridges ancestral Rajasthani authenticity with contemporary high-fashion elegance. From private sheesh mahal candlelit dinners to royal elephant welcomes, we craft celebrations where every guest feels part of living royal history.
+            </p>
+          </div>
+
+          <div class="dest-logistics__facts">
+            <div class="fact-card">
+              <span class="fact-card__label">Best Season</span>
+              <div class="fact-card__val">Oct &ndash; March</div>
+              <p class="fact-card__hint">Crisp sunny winter afternoons and enchanting cool nights for outdoor courtyard celebrations.</p>
+            </div>
+            <div class="fact-card">
+              <span class="fact-card__label">Ideal Guest Count</span>
+              <div class="fact-card__val">200 &ndash; 500</div>
+              <p class="fact-card__hint">Exceptional capacity for grand royal weddings, luxury palace buyouts, and extensive NRI suites.</p>
+            </div>
+            <div class="fact-card">
+              <span class="fact-card__label">Airport Access</span>
+              <div class="fact-card__val">JAI (Jaipur Intl)</div>
+              <p class="fact-card__hint">Direct international flights from Dubai, Sharjah, Bangkok, and 45-min flights from Delhi &amp; Mumbai.</p>
+            </div>
+            <div class="fact-card">
+              <span class="fact-card__label">Celebration Flow</span>
+              <div class="fact-card__val">3-Day Royal Festivity</div>
+              <p class="fact-card__hint">Day 1: Royal Elephant Welcome &bull; Day 2: Sheesh Mahal Sangeet &bull; Day 3: Rampart Varmala &amp; Imperial Feast.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: CURATED VENUES -->
+    <section id="venues" class="dest-venues">
+      <div class="container --wide">
+        <div class="dest-section-header">
+          <span class="eyebrow">Curated Sanctuaries</span>
+          <h2>Jaipur’s Most Coveted Palaces &amp; Fortresses</h2>
+          <p>
+            Historical royal residences and palatial luxury resorts with grand capacities and aristocratic heritage.
+          </p>
+        </div>
+
+        <div class="dest-venues__grid">
+          <article class="venue-card">
+            <div class="venue-card__media">
+              <img src="../assets/images/jaipur-royal-palace.jpg" alt="Rambagh Palace Jaipur">
+              <span class="venue-card__location-badge">Bhawani Singh Road &bull; Royal Palace</span>
+            </div>
+            <div class="venue-card__body">
+              <h3 class="venue-card__name">Rambagh Palace</h3>
+              <p class="venue-card__spec">
+                Former residence of the Maharaja of Jaipur. Known as the "Jewel of Jaipur," set amidst 47 acres of Mughal gardens with hand-carved marble latticework and sandstone balustrades.
+              </p>
+              <div style="margin-bottom: 1.2rem; font-size: 0.85rem; color: var(--muted-gray); line-height: 1.6;">
+                <strong>Why We Love It:</strong> Voted #1 Hotel in the World by TripAdvisor. The pinnacle of royal aristocracy for Polo ground ceremonies and peacock-dotted garden receptions.
+              </div>
+              <div class="venue-card__footer">
+                <span class="venue-card__capacity">Up to 450 Guests &bull; 78 Palace Suites</span>
+                <a href="#jaipur-inquiry" class="venue-card__action">Enquire This Palace &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="venue-card">
+            <div class="venue-card__media">
+              <img src="../assets/images/Varmala-img2-wbl.jpg" alt="Fairmont Jaipur">
+              <span class="venue-card__location-badge">Kukas &bull; Modern Mughal-Rajput Palace</span>
+            </div>
+            <div class="venue-card__body">
+              <h3 class="venue-card__name">Fairmont Jaipur</h3>
+              <p class="venue-card__spec">
+                Nestled amidst the Aravalli hills, inspired by Mughal pavilions and Rajput palaces with grand soaring archways, reflection ponds, and massive banquet spaces.
+              </p>
+              <div style="margin-bottom: 1.2rem; font-size: 0.85rem; color: var(--muted-gray); line-height: 1.6;">
+                <strong>Why We Love It:</strong> Generous inventory of 245 luxury rooms, expansive lawns for 600+ guests, and majestic central courtyards for late-night sangeet parties.
+              </div>
+              <div class="venue-card__footer">
+                <span class="venue-card__capacity">Up to 600 Guests &bull; 245 Rooms</span>
+                <a href="#jaipur-inquiry" class="venue-card__action">Enquire This Palace &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="venue-card">
+            <div class="venue-card__media">
+              <img src="../assets/images/Fateh_Garh_wbl-2.jpg" alt="Samode Palace">
+              <span class="venue-card__location-badge">Samode &bull; 475-Year-Old Palace</span>
+            </div>
+            <div class="venue-card__body">
+              <h3 class="venue-card__name">Samode Palace</h3>
+              <p class="venue-card__spec">
+                A 475-year-old aristocratic palace tucked into the rugged hills. Renowned for its world-famous Sheesh Mahal (Hall of Mirrors) and hand-painted frescoed ceilings.
+              </p>
+              <div style="margin-bottom: 1.2rem; font-size: 0.85rem; color: var(--muted-gray); line-height: 1.6;">
+                <strong>Why We Love It:</strong> Intoxicating historical romance. Best for candlelit courtyard pheras where thousands of oil lamps reflect in antique mirrors.
+              </div>
+              <div class="venue-card__footer">
+                <span class="venue-card__capacity">Up to 250 Guests &bull; 43 Palace Suites</span>
+                <a href="#jaipur-inquiry" class="venue-card__action">Enquire This Palace &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="venue-card">
+            <div class="venue-card__media">
+              <img src="../assets/images/The-Oberoi-Udaivilas.webp" alt="The Oberoi Rajvilas Jaipur">
+              <span class="venue-card__location-badge">Goner Road &bull; 32-Acre Fort Estate</span>
+            </div>
+            <div class="venue-card__body">
+              <h3 class="venue-card__name">The Oberoi Rajvilas</h3>
+              <p class="venue-card__spec">
+                Built in a traditional Rajput fortress setting with torchlit courtyards, reflection pools, 280-year-old Shiva temple, and luxury air-conditioned royal tented suites.
+              </p>
+              <div style="margin-bottom: 1.2rem; font-size: 0.85rem; color: var(--muted-gray); line-height: 1.6;">
+                <strong>Why We Love It:</strong> Intimate ultra-luxury fort ambiance with signature Oberoi service, perfect for VIP families seeking total seclusion and understated majesty.
+              </div>
+              <div class="venue-card__footer">
+                <span class="venue-card__capacity">Up to 220 Guests &bull; 71 Luxury Villas</span>
+                <a href="#jaipur-inquiry" class="venue-card__action">Enquire This Fort &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: REAL WEDDINGS -->
+    <section class="dest-weddings">
+      <div class="container --wide">
+        <div class="dest-section-header">
+          <span class="eyebrow">Portfolio Proof</span>
+          <h2>Imperial Rajput Celebrations</h2>
+          <p>
+            Curating royal protocols and modern sensory staging across historic Pink City landmarks.
+          </p>
+        </div>
+
+        <div class="wedding-proof">
+          <div class="wedding-proof__visuals">
+            <img src="../assets/images/jaipur-royal-palace.jpg" alt="Dev and Natasha Rambagh Palace Wedding">
+            <span class="wedding-proof__badge">Rambagh Palace &bull; 260 Guests</span>
+          </div>
+          <div class="wedding-proof__content">
+            <span class="eyebrow">Real Celebration Story</span>
+            <h3>Dev &amp; Natasha — Royal Polo Grounds Soirée</h3>
+            <p>
+              A London-Delhi celebration designed around imperial Jaipur tradition. Guests were received by a ceremonial procession of royal elephants, Marwari cavalry, and folk manganiyar musicians.
+            </p>
+            <ul class="wedding-proof__highlights">
+              <li>Varmala exchange on the grand palace terrace with a cascade of 500 kg fresh rose petals</li>
+              <li>Sangeet set on the Polo lawns with 100-foot bespoke royal shamiana pavilions</li>
+              <li>Royal Rajasthani banquet served in traditional Kansa metal thalis by turbaned khansamas</li>
+              <li>Exclusive palace facade mapping projection illuminating 300 years of Jaipur architecture</li>
+            </ul>
+            <a href="#jaipur-inquiry" class="button --ghost" style="border-color: var(--primary-black); color: var(--primary-black);">
+              <div class="text"><span>Plan a Royal Jaipur Wedding &rarr;</span></div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: SIGNATURE EXPERIENCES -->
+    <section class="dest-experiences">
+      <div class="container --wide">
+        <div class="dest-section-header">
+          <span class="eyebrow">Crafted Moments</span>
+          <h2>Signature WBL Jaipur Experiences</h2>
+          <p>
+            Grand spectacles grounded in deep Rajput heritage.
+          </p>
+        </div>
+
+        <div class="experiences-grid">
+          <div class="experience-card">
+            <span class="experience-card__num">01 / ROYAL PROCESSION</span>
+            <h3 class="experience-card__title">Imperial Elephant &amp; Cavalry Welcome</h3>
+            <p class="experience-card__desc">
+              Guests received with ceremonial royal elephants, decorated Marwari horses, traditional nagada drums, and rose petal showers from arched haveli balconies.
+            </p>
+          </div>
+          <div class="experience-card">
+            <span class="experience-card__num">02 / MIRROR SANCTUARY</span>
+            <h3 class="experience-card__title">Sheesh Mahal Candlelit Sangeet</h3>
+            <p class="experience-card__desc">
+              Evening performances surrounded by thousands of beeswax candles reflecting against antique hand-cut convex mirrors, creating a galaxy of golden light.
+            </p>
+          </div>
+          <div class="experience-card">
+            <span class="experience-card__num">03 / MARWARI FEAST</span>
+            <h3 class="experience-card__title">Royal Kansa Thali Banquets</h3>
+            <p class="experience-card__desc">
+              Generational khansama recipes: Ker Sangri, Gatte ki Subzi, Junglee Maas cooked over slow wood embers, and silver-leaf sweet mawa kachoris.
+            </p>
+          </div>
+          <div class="experience-card">
+            <span class="experience-card__num">04 / STARLIT FORTRESS</span>
+            <h3 class="experience-card__title">Rampart Fireworks &amp; After-Parties</h3>
+            <p class="experience-card__desc">
+              Dancing beneath ancient battlements with live percussionists, fire spinners, craft cocktail bars, and synchronized aerial fireworks illuminating the night.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: INQUIRY FORM -->
+    <section id="jaipur-inquiry" class="dest-inquiry">
+      <div class="container --medium">
+        <div class="inquiry-card">
+          <div class="inquiry-card__header">
+            <span class="eyebrow">Private Atelier Consultation</span>
+            <h3>Begin Planning Your Jaipur Celebration</h3>
+            <p>
+              Tell us your tentative dates and guest count. Our founder and Jaipur royal palace team will connect within 24 hours with palace date availability and tailored pricing frameworks.
+            </p>
+          </div>
+
+          <form id="jaipurInquiryForm">
+            <div class="inquiry-form-grid">
+              <div class="form-group full">
+                <label for="jDest">Destination</label>
+                <input type="text" id="jDest" name="destination" value="Jaipur (Royal Palaces &amp; Sandstone Havelis)" readonly style="background-color: var(--bg-cream); font-weight: 600; cursor: not-allowed;">
+              </div>
+              <div class="form-group">
+                <label for="jName">Your Name(s) *</label>
+                <input type="text" id="jName" name="name" required placeholder="e.g. Dev &amp; Natasha">
+              </div>
+              <div class="form-group">
+                <label for="jPhone">WhatsApp / Phone *</label>
+                <input type="tel" id="jPhone" name="phone" required placeholder="+91 98765 43210 or international">
+              </div>
+              <div class="form-group">
+                <label for="jEmail">Email Address *</label>
+                <input type="email" id="jEmail" name="email" required placeholder="name@domain.com">
+              </div>
+              <div class="form-group">
+                <label for="jDates">Tentative Dates</label>
+                <input type="text" id="jDates" name="dates" placeholder="e.g. November 2026 / January 2027">
+              </div>
+              <div class="form-group">
+                <label for="jGuests">Estimated Guests</label>
+                <select id="jGuests" name="guests">
+                  <option value="200 - 350 Guests (Palace Buyout)" selected>200 &ndash; 350 Guests (Palace Buyout)</option>
+                  <option value="350 - 550 Guests (Grand Royal Palace)">350 &ndash; 550 Guests (Grand Royal)</option>
+                  <option value="100 - 200 Guests (Boutique Heritage Palace)">100 &ndash; 200 Guests (Heritage Palace)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="jVibe">Preferred Property</label>
+                <select id="jVibe" name="vibe">
+                  <option value="Rambagh Palace (The Jewel of Jaipur)">Rambagh Palace (The Jewel of Jaipur)</option>
+                  <option value="Fairmont Jaipur (Grand Aravalli Palace)">Fairmont Jaipur (Grand Aravalli Palace)</option>
+                  <option value="Samode Palace (475-Year-Old Sheesh Mahal)">Samode Palace (Mirror Palace)</option>
+                  <option value="The Oberoi Rajvilas (32-Acre Fort Estate)">The Oberoi Rajvilas (Fort Estate)</option>
+                  <option value="Open to Founder's Advice">Open to Founder's Advice</option>
+                </select>
+              </div>
+              <div class="form-group full">
+                <label for="jNotes">Your Vision &amp; Special Wishes</label>
+                <textarea id="jNotes" name="notes" rows="3" placeholder="Tell us about your celebration ideas, specific royal rituals, or guest arrival preferences..."></textarea>
+              </div>
+              <div class="full" style="text-align: center; margin-top: 1rem;">
+                <button type="submit" class="button --primary" style="width: 100%; padding: 1.1rem; font-size: 0.85rem;">
+                  <div class="text"><span>Connect with Jaipur Specialist &rarr;</span></div>
+                </button>
+                <div class="form-toast" style="display: none; margin-top: 1rem; color: var(--primary-red); font-weight: 600;"></div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="footer" class="footer" data-component="footer">
+    <div class="container --wide">
+      <div class="footer__inner">
+        <div class="footer__top">
+          <div class="footer__brand-block">
+            <span class="footer__eyebrow">WEDDING BY LAMHE ATELIER</span>
+            <h2 class="footer__heading">
+              Every celebration has a story.<br>
+              <em>Every detail deserves a moment.</em>
+            </h2>
+          </div>
+          <div class="footer__contact-block">
+            <span class="footer__eyebrow">DIRECT CONCIERGE</span>
+            <a href="https://wa.me/917340073044" target="_blank" class="footer__phone">+91 73400 73044</a>
+            <a href="mailto:info@weddingbylamhe.com" class="footer__email">info@weddingbylamhe.com</a>
+          </div>
+        </div>
+
+        <div class="footer__middle">
+          <div class="footer__col">
+            <span class="footer__col-title">Sanctuaries</span>
+            <ul class="footer__links">
+              <li><a href="udaipur.html">Udaipur Palaces</a></li>
+              <li><a href="jaipur.html">Jaipur Forts</a></li>
+              <li><a href="jodhpur.html">Jodhpur Citadel</a></li>
+              <li><a href="goa.html">Goa Coastal</a></li>
+              <li><a href="kerala.html">Kerala Backwaters</a></li>
+              <li><a href="rishikesh.html">Rishikesh Foothills</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <span class="footer__col-title">The Atelier</span>
+            <ul class="footer__links">
+              <li><a href="../index.html#journey">Our 4-Step Journey</a></li>
+              <li><a href="../index.html#quote">Our Soul &amp; Founder</a></li>
+              <li><a href="#jaipur-inquiry">Enquire for Jaipur</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <span class="footer__col-title">Social &amp; Editorial</span>
+            <ul class="footer__links">
+              <li><a href="https://www.instagram.com/wedding_by_lamhe/" target="_blank" rel="noopener">Instagram &bull; @wedding_by_lamhe</a></li>
+              <li><a href="https://weddingbylamhe.com" target="_blank" rel="noopener">Official Website</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <div class="footer__legal">&copy; 2026 Wedding By Lamhe. All rights reserved. Private Luxury Wedding Planning Atelier.</div>
+          <div class="footer__tagline">Rajasthan &bull; Goa &bull; Global Sanctuaries</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Offcanvas Drawer -->
+  <div id="offcanvas" class="offcanvas" aria-hidden="true">
+    <div class="mask" data-offcanvas-close></div>
+    <div class="content">
+      <div class="closer" data-offcanvas-close>&times;</div>
+      <div class="header">
+        <span class="eyebrow">BESPOKE WEDDING ENQUIRY</span>
+        <h3 class="title">Begin Your Story</h3>
+        <p class="subtitle">Connect directly with the Founder's Concierge for date availability and tailored pricing.</p>
+      </div>
+      <form id="offcanvasForm">
+        <div class="form-group">
+          <label for="c_name">Your Name *</label>
+          <input type="text" id="c_name" name="name" required placeholder="e.g. Radhika &amp; Siddharth">
+        </div>
+        <div class="form-group">
+          <label for="c_email">Email Address *</label>
+          <input type="email" id="c_email" name="email" required placeholder="name@domain.com">
+        </div>
+        <div class="form-group">
+          <label for="c_phone">WhatsApp / Phone *</label>
+          <input type="tel" id="c_phone" name="phone" required placeholder="+91 98765 43210">
+        </div>
+        <div class="form-group">
+          <label for="c_dest">Destination</label>
+          <select id="c_dest" name="destination">
+            <option value="Jaipur Heritage Forts &amp; Havelis" selected>Jaipur &mdash; Royal Forts</option>
+            <option value="Udaipur Palaces (Lake Pichola)">Udaipur &mdash; Lake Pichola</option>
+            <option value="Jodhpur Sun Citadel &amp; Umaid Bhawan">Jodhpur &mdash; Sun Citadel</option>
+            <option value="Goa Beachfront &amp; Coastal Luxury">Goa &mdash; Coastal Luxury</option>
+            <option value="Kerala Backwaters &amp; Lagoons">Kerala &mdash; Backwaters &amp; Lagoons</option>
+            <option value="Custom Destination (Across India / Global)">Custom Destination (Across India / Global)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="c_notes">Celebration Vision</label>
+          <textarea id="c_notes" name="notes" rows="3" placeholder="Dates, approximate guests, or special requirements..."></textarea>
+        </div>
+        <button type="submit" class="button --primary" style="width: 100%; margin-top: 1rem;">
+          <div class="text"><span>Send via WhatsApp Concierge &rarr;</span></div>
+        </button>
+        <div class="form-toast" style="display: none; margin-top: 1rem; color: var(--primary-red); font-weight: 600;"></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="../assets/js/spaincollection.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const jForm = document.getElementById('jaipurInquiryForm');
+      if (jForm) {
+        jForm.addEventListener('submit', function(e) {
+          e.preventDefault();
+          const name = jForm.querySelector('[name="name"]').value.trim();
+          const phone = jForm.querySelector('[name="phone"]').value.trim();
+          const email = jForm.querySelector('[name="email"]').value.trim();
+          const dates = jForm.querySelector('[name="dates"]').value.trim() || 'Flexible';
+          const guests = jForm.querySelector('[name="guests"]').value;
+          const vibe = jForm.querySelector('[name="vibe"]').value;
+          const notes = jForm.querySelector('[name="notes"]').value.trim();
+
+          const message = encodeURIComponent(
+            `Namaste Wedding By Lamhe,\n\n` +
+            `I would like to enquire about planning our luxury destination wedding in JAIPUR:\n\n` +
+            `• Couple / Family: ${name}\n` +
+            `• Preferred Palace: ${vibe}\n` +
+            `• Tentative Dates: ${dates}\n` +
+            `• Estimated Guests: ${guests}\n` +
+            `• Contact Phone: ${phone}\n` +
+            `• Email: ${email}\n` +
+            (notes ? `• Celebration Vision: ${notes}\n` : '') +
+            `\nLooking forward to speaking with the Founder's Concierge.`
+          );
+
+          const toast = jForm.querySelector('.form-toast');
+          if (toast) {
+            toast.style.display = 'block';
+            toast.textContent = 'Connecting with the Jaipur Specialist...';
+          }
+
+          setTimeout(() => {
+            window.open(`https://wa.me/917340073044?text=${message}`, '_blank');
+          }, 450);
+        });
+      }
+    });
+  </script>
+</body>
+</html>
+

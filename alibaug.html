@@ -1,0 +1,784 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxury Destination Wedding Planner in Alibaug - Wedding By Lamhe</title>
+  <meta name="description"
+    content="Curate your private villa wedding in Alibaug with Wedding By Lamhe. Private speedboat arrivals, The Mansion House buyouts, and chic coastal estates.">
+  <meta name="keywords"
+    content="Luxury wedding planner Alibaug, destination wedding Alibaug, The Mansion House wedding, villa wedding Alibaug, beach wedding Mumbai, Wedding By Lamhe">
+  <meta property="og:title" content="Luxury Destination Wedding in Alibaug | Wedding By Lamhe">
+  <meta property="og:description"
+    content="Coastal Chic & Private Villa Buyouts. Bespoke Alibaug celebrations curated by Wedding By Lamhe.">
+  <meta property="og:image" content="assets/images/alibaug-luxury-villa.jpg">
+  <link rel="icon" type="image/png" href="assets/images/cropped-4.png">
+
+  <!-- Google Fonts: Fraunces (Solare) + Cormorant Garamond + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400;1,9..144,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- GSAP 3.12 + ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Lenis Smooth Scroll CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+
+  <!-- Spain Collection Design System CSS -->
+  <link rel="stylesheet" href="assets/css/spaincollection.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header id="header" class="header" data-component="header">
+    <div class="container --medium" data-desktop>
+      <div class="columns">
+        <div class="item">
+          <ul id="menu-main-left" class="menu-main">
+            <li class="menu-item-has-children menu-item-destinations">
+              <a href="index.html#sanctuaries" class="nav-destinations-trigger" aria-haspopup="true"
+                aria-expanded="false">
+                <span>Destinations</span>
+                <svg class="nav-chevron" width="9" height="5" viewBox="0 0 9 5" fill="none">
+                  <path d="M1 1L4.5 4L8 1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </a>
+            </li>
+            <li><a href="index.html#journey">Our Journey</a></li>
+            <li><a href="index.html#quote">Our Soul</a></li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <a href="index.html" class="brand --dark --main" aria-label="Wedding By Lamhe Home">
+            <svg width="220" height="70" viewBox="0 0 220 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="110" cy="24" r="20" stroke="#18191C" stroke-width="1.2" />
+              <path d="M102 32 C102 20 118 20 118 32 Z" stroke="#18191C" stroke-width="1.2" stroke-linecap="round"
+                stroke-linejoin="round" />
+              <circle cx="110" cy="19" r="2.5" fill="#BF1826" />
+              <path d="M105 25 L108 31 L110 27 L112 31 L115 25" stroke="#18191C" stroke-width="1.2"
+                stroke-linecap="round" stroke-linejoin="round" />
+              <text x="110" y="54" font-family="'Fraunces', serif" font-size="11" letter-spacing="0.28em" fill="#18191C"
+                text-anchor="middle" font-weight="500">WEDDING BY LAMHE</text>
+              <text x="110" y="65" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.5" letter-spacing="0.32em"
+                fill="#BF1826" text-anchor="middle" font-weight="600">RAJASTHAN ATELIER</text>
+            </svg>
+          </a>
+        </div>
+
+        <div class="item">
+          <ul id="menu-main-right" class="menu-main">
+            <li><a href="index.html#sanctuaries">Sanctuaries</a></li>
+            <li><a href="#alibaug-inquiry" class="button --primary">
+                <div class="text"><span>Let’s talk!</span></div>
+              </a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- MEGA MENU -->
+    <div id="destinations-mega-menu" class="mega-menu" aria-hidden="true">
+      <div class="mega-menu__container">
+        <div class="mega-menu__top">
+          <div class="mega-menu__title-group">
+            <span class="mega-menu__eyebrow">CURATED SANCTUARIES &amp; DESTINATIONS</span>
+            <span class="mega-menu__hint">Rajasthan &bull; Coastal Retreats &bull; Speedboat Estates</span>
+          </div>
+          <div class="mega-menu__actions">
+            <a href="index.html#sanctuaries" class="mega-menu__view-all">View All Sanctuaries &rarr;</a>
+          </div>
+        </div>
+
+        <div class="mega-menu__carousel-wrapper">
+          <button type="button" class="mega-arrow --prev" aria-label="Previous destination" id="megaPrevBtn">
+            <svg width="18" height="32" viewBox="0 0 18 32" fill="none">
+              <path d="M15 3L3 16L15 29" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+
+          <div class="mega-menu__track" id="megaTrack">
+            <!-- 1. Udaipur -->
+            <a href="udaipur.html" class="mega-card" data-destination="udaipur">
+              <div class="mega-card__media">
+                <img src="assets/images/Taj-Lake-Palace_wbl-2.jpg" alt="Taj Lake Palace Udaipur" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Lake Palaces</span>
+                <h3 class="mega-card__title">Udaipur</h3>
+              </div>
+            </a>
+
+            <!-- 2. Jaipur -->
+            <a href="jaipur.html" class="mega-card" data-destination="jaipur">
+              <div class="mega-card__media">
+                <img src="assets/images/jaipur-royal-palace.jpg" alt="Jaipur Royal Forts &amp; Havelis" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Heritage Havelis</span>
+                <h3 class="mega-card__title">Jaipur</h3>
+              </div>
+            </a>
+
+            <!-- 3. Jodhpur -->
+            <a href="jodhpur.html" class="mega-card" data-destination="jodhpur">
+              <div class="mega-card__media">
+                <img src="assets/images/ummaid_bhawan1.jpg" alt="Jodhpur Sun Citadel" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Sun Citadel</span>
+                <h3 class="mega-card__title">Jodhpur</h3>
+              </div>
+            </a>
+
+            <!-- 4. Goa -->
+            <a href="goa.html" class="mega-card" data-destination="goa">
+              <div class="mega-card__media">
+                <img src="assets/images/goa-luxury-beach.jpg" alt="Goa Coastal Weddings" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Coastal Luxury</span>
+                <h3 class="mega-card__title">Goa</h3>
+              </div>
+            </a>
+
+            <!-- 5. Kerala -->
+            <a href="kerala.html" class="mega-card" data-destination="kerala">
+              <div class="mega-card__media">
+                <img src="assets/images/kerala-backwaters.jpg" alt="Kerala Backwater Sanctuaries" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Serene Backwaters</span>
+                <h3 class="mega-card__title">Kerala</h3>
+              </div>
+            </a>
+
+            <!-- 6. Rishikesh -->
+            <a href="rishikesh.html" class="mega-card" data-destination="rishikesh">
+              <div class="mega-card__media">
+                <img src="assets/images/rishikesh-himalayan-river.jpg" alt="Rishikesh Holy Ganges Wedding"
+                  loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Himalayan Riverbank</span>
+                <h3 class="mega-card__title">Rishikesh</h3>
+              </div>
+            </a>
+
+            <!-- 7. Andaman & Nicobar -->
+            <a href="andaman.html" class="mega-card" data-destination="andaman">
+              <div class="mega-card__media">
+                <img src="assets/images/andaman-turquoise-beach.jpg" alt="Andaman Turquoise Island Wedding"
+                  loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Island Sanctuary</span>
+                <h3 class="mega-card__title">Andaman</h3>
+              </div>
+            </a>
+
+            <!-- 8. Alibaug -->
+            <a href="alibaug.html" class="mega-card" data-destination="alibaug"
+              style="border: 2px solid var(--primary-red);">
+              <div class="mega-card__badge">Current Destination</div>
+              <div class="mega-card__media">
+                <img src="assets/images/alibaug-the-mansion-house.jpg" alt="Alibaug Coastal Luxury Villa"
+                  loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Coastal Estates</span>
+                <h3 class="mega-card__title">Alibaug</h3>
+              </div>
+            </a>
+
+            <!-- 9. Custom Enquiry CTA -->
+            <div class="mega-card --cta" data-offcanvas>
+              <div class="mega-card__cta-content">
+                <div class="mega-card__cta-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2L15 9L22 12L15 15L12 22L9 15L2 12L9 9L12 2Z" stroke="currentColor" stroke-width="1.5"
+                      stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <span class="mega-card__cta-eyebrow">Bespoke Atelier</span>
+                <h3 class="mega-card__cta-title">Dreaming of Somewhere Else?</h3>
+                <p class="mega-card__cta-desc">Explore custom destinations across India &amp; beyond with our private
+                  concierge.</p>
+                <div class="mega-card__cta-button">
+                  <span>Plan With Us</span>
+                  <span class="arrow">&rarr;</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="mega-arrow --next" aria-label="Next destination" id="megaNextBtn">
+            <svg width="18" height="32" viewBox="0 0 18 32" fill="none">
+              <path d="M3 3L15 16L3 29" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Header -->
+    <div class="container --full" data-mobile>
+      <div class="columns">
+        <div class="item">
+          <a href="index.html" class="brand --dark --alt" aria-label="Wedding By Lamhe Home">
+            <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="22" cy="22" r="20" stroke="#18191C" stroke-width="1.5" />
+              <path d="M15 26 L19 33 L22 28 L25 33 L29 26" stroke="#18191C" stroke-width="1.5" stroke-linecap="round" />
+              <circle cx="22" cy="17" r="3" fill="#BF1826" />
+            </svg>
+          </a>
+        </div>
+        <div class="item">
+          <div id="trigger" class="trigger" role="button" aria-label="Open Navigation">
+            <div class="trigger-item"></div>
+            <div class="trigger-item"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="navigation" class="navigation">
+    <ul id="menu-mobile" class="menu-nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#sanctuaries">Destinations &amp; Palaces</a></li>
+      <li><a href="alibaug.html" style="color: var(--primary-red);">&bull; Alibaug Destination Guide</a></li>
+      <li><a href="index.html#journey">The 4-Step Journey</a></li>
+      <li><a href="index.html#quote">Our Soul &amp; Founder</a></li>
+      <li><a href="#alibaug-inquiry">Enquire for Alibaug &rarr;</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- SECTION 1: HERO -->
+    <section class="dest-hero">
+      <div class="dest-hero__media">
+        <img src="assets/images/alibaug-luxury-villa.jpg" alt="Alibaug Luxury Coastal Villa Wedding">
+      </div>
+      <div class="dest-hero__overlay"></div>
+      <div class="container --wide">
+        <div class="dest-hero__content">
+          <div class="dest-hero__breadcrumbs">
+            <a href="index.html">Home</a>
+            <span>&bull;</span>
+            <a href="index.html#sanctuaries">Destinations</a>
+            <span>&bull;</span>
+            <span>Alibaug Coastal Riviera</span>
+          </div>
+          <h1 class="dest-hero__title">
+            Coastal Chic &amp; <em><strong>Private Villa Buyouts</strong></em>
+          </h1>
+          <p class="dest-hero__subtitle">
+            The Hamptons of Mumbai. A 20-minute private speedboat glide across Mumbai Harbour brings your guests to
+            secluded coconut groves, sprawling private architectural estates, and bohemian-luxe pool villas.
+          </p>
+          <div class="dest-hero__actions">
+            <a href="#alibaug-inquiry" class="button --primary">
+              <div class="text"><span>Plan Your Alibaug Wedding &rarr;</span></div>
+            </a>
+            <a href="#venues" class="button --ghost" style="color: var(--white); border-color: rgba(255,255,255,0.3);">
+              <div class="text"><span>Explore Private Estates</span></div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: LOGISTICS -->
+    <section class="dest-logistics">
+      <div class="container --wide">
+        <div class="dest-logistics__grid">
+          <div class="dest-logistics__narrative">
+            <span class="eyebrow">The Coastal Riviera</span>
+            <h2>Chic Intimacy a Short Sea Voyage from Mumbai</h2>
+            <p>
+              Alibaug offers the quintessential destination wedding for modern couples who desire complete estate
+              privacy, warm coastal sunshine, and world-class design without the logistical friction of long commercial
+              flights.
+            </p>
+            <p>
+              Your celebration starts at the Gateway of India, where guests board chartered yachts and high-speed
+              catamarans. Within minutes, the Mumbai skyline softens into serene coconut groves, fragrant frangipani
+              lawns, and ultra-stylish modern villas tailored exclusively for your circle.
+            </p>
+          </div>
+
+          <div class="dest-logistics__facts">
+            <div class="fact-card">
+              <span class="fact-card__label">Best Season</span>
+              <div class="fact-card__val">Oct &ndash; May</div>
+              <p class="fact-card__hint">Warm sunny days, breezy afternoons, and starry open nights perfect for outdoor
+                soirées.</p>
+            </div>
+            <div class="fact-card">
+              <span class="fact-card__label">Ideal Guest Count</span>
+              <div class="fact-card__val">80 &ndash; 250</div>
+              <p class="fact-card__hint">Ideal for high-energy weekend celebrations, boutique resort buyouts, and
+                compound villas.</p>
+            </div>
+            <div class="fact-card">
+              <span class="fact-card__label">Access from Mumbai</span>
+              <div class="fact-card__val">20 Min Speedboat</div>
+              <p class="fact-card__hint">Direct private speedboats from Gateway of India to Mandwa Jetty, or 45-min M2M
+                Ro-Pax ferry.</p>
+            </div>
+            <div class="fact-card">
+              <span class="fact-card__label">Celebration Flow</span>
+              <div class="fact-card__val">Weekend Takeover</div>
+              <p class="fact-card__hint">Friday: Speedboat Arrival &amp; Sunset Cocktails &bull; Saturday: Mehendi &amp;
+                Sangeet &bull; Sunday: Pheras &amp; After-Party.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: CURATED VENUES -->
+    <section id="venues" class="dest-venues">
+      <div class="container --wide">
+        <div class="dest-section-header">
+          <span class="eyebrow">Curated Sanctuaries</span>
+          <h2>Premier Estates &amp; Coastal Buyouts</h2>
+          <p>
+            Handpicked private compounds and boutique retreats offering complete exclusivity, expansive lawns, and
+            private pools.
+          </p>
+        </div>
+
+        <div class="dest-venues__grid">
+          <article class="venue-card">
+            <div class="venue-card__media">
+              <img src="assets/images/alibaug-the-mansion-house.jpg" alt="The Mansion House Alibaug">
+              <span class="venue-card__location-badge">Sasawane &bull; Lakefront Estate</span>
+            </div>
+            <div class="venue-card__body">
+              <h3 class="venue-card__name">The Mansion House</h3>
+              <p class="venue-card__spec">
+                An iconic private luxury estate overlooking Sasawane Lake. Features 25 curated designer suites, a
+                central courtyard pool, sprawling open lawns, and immaculate white architectural lines.
+              </p>
+              <div style="margin-bottom: 1.2rem; font-size: 0.85rem; color: var(--muted-gray); line-height: 1.6;">
+                <strong>Why We Love It:</strong> The ultimate private buyout venue in Alibaug. Total privacy, chic
+                poolside sundowners, and bespoke culinary catering right on the water.
+              </div>
+              <div class="venue-card__footer">
+                <span class="venue-card__capacity">Up to 200 Guests &bull; 25 Luxury Rooms</span>
+                <a href="#alibaug-inquiry" class="venue-card__action">Enquire This Estate &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="venue-card">
+            <div class="venue-card__media">
+              <img src="assets/images/alibaug-radisson-blu.jpg" alt="Radisson Blu Resort and Spa Alibaug">
+              <span class="venue-card__location-badge">Gondhalpada &bull; Luxury Resort</span>
+            </div>
+            <div class="venue-card__body">
+              <h3 class="venue-card__name">Radisson Blu Resort &amp; Spa, Alibaug</h3>
+              <p class="venue-card__spec">
+                Set across 16 lush tropical acres with manicured sprawling wedding lawns, grand banquet halls, cascading
+                water features, and expansive accommodation inventory.
+              </p>
+              <div style="margin-bottom: 1.2rem; font-size: 0.85rem; color: var(--muted-gray); line-height: 1.6;">
+                <strong>Why We Love It:</strong> Best for larger 300+ guest multi-generational gatherings that require
+                five-star room numbers alongside spacious outdoor event lawns.
+              </div>
+              <div class="venue-card__footer">
+                <span class="venue-card__capacity">Up to 450 Guests &bull; 156 Rooms</span>
+                <a href="#alibaug-inquiry" class="venue-card__action">Enquire This Venue &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="venue-card">
+            <div class="venue-card__media">
+              <img src="assets/images/alibaug-bohemyan-blue.jpg" alt="Bohemyan Blue Alibaug">
+              <span class="venue-card__location-badge">Mandwa &bull; Chic Bohemian Haven</span>
+            </div>
+            <div class="venue-card__body">
+              <h3 class="venue-card__name">Bohemyan Blue Stay &amp; Grounds</h3>
+              <p class="venue-card__spec">
+                An artisan eco-boutique enclave nestled amidst rustic Konkani greenery, featuring luxury safari tents,
+                open-air café lawns, and intimate bohemian pavilions.
+              </p>
+              <div style="margin-bottom: 1.2rem; font-size: 0.85rem; color: var(--muted-gray); line-height: 1.6;">
+                <strong>Why We Love It:</strong> High-aesthetic haldi and mehendi celebrations with Persian carpets,
+                brass lanterns, organic salads, and acoustic music.
+              </div>
+              <div class="venue-card__footer">
+                <span class="venue-card__capacity">Up to 120 Guests &bull; Tented Pavilions</span>
+                <a href="#alibaug-inquiry" class="venue-card__action">Enquire This Venue &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="venue-card">
+            <div class="venue-card__media">
+              <img src="https://in.pinterest.com/pin/299207969006827007/" alt="Awas and Mandwa Beachfront Estates">
+              <span class="venue-card__location-badge">Awas &bull; Private Beach Estates</span>
+            </div>
+            <div class="venue-card__body">
+              <h3 class="venue-card__name">Private Beachfront Estate Buyouts</h3>
+              <p class="venue-card__spec">
+                Exclusive off-market sea-facing private architectural villas in Awas and Mandwa, offering direct gated
+                beach access, infinity lap pools, and private chef quarters.
+              </p>
+              <div style="margin-bottom: 1.2rem; font-size: 0.85rem; color: var(--muted-gray); line-height: 1.6;">
+                <strong>Why We Love It:</strong> Absolute discretion for celebrity and high-profile family weddings
+                requiring zero public visibility and tailor-made security perimeters.
+              </div>
+              <div class="venue-card__footer">
+                <span class="venue-card__capacity">Up to 180 Guests &bull; Estate Compound</span>
+                <a href="#alibaug-inquiry" class="venue-card__action">Enquire This Estate &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: REAL WEDDINGS -->
+    <section class="dest-weddings">
+      <div class="container --wide">
+        <div class="dest-section-header">
+          <span class="eyebrow">Portfolio Proof</span>
+          <h2>Coastal Riviera Celebrations</h2>
+          <p>
+            Effortless weekend takeovers orchestrated with private sea charters and curated boutique aesthetics.
+          </p>
+        </div>
+
+        <div class="wedding-proof">
+          <div class="wedding-proof__visuals">
+            <img src="assets/images/alibaug-luxury-villa.jpg" alt="Armaan and Rhea The Mansion House Wedding">
+            <span class="wedding-proof__badge">The Mansion House &bull; 150 Guests</span>
+          </div>
+          <div class="wedding-proof__content">
+            <span class="eyebrow">Real Celebration Story</span>
+            <h3>Armaan &amp; Rhea — Weekend Poolside Takeover</h3>
+            <p>
+              A Mumbai-based entrepreneurial couple invited 150 friends and family for an intimate 48-hour buyout. The
+              weekend began with chartered speedboats across Mumbai harbour greeted by chilled coconut water at Mandwa
+              jetty.
+            </p>
+            <ul class="wedding-proof__highlights">
+              <li>Sunset cocktail reception around the reflection pool with live Mediterranean acoustic sets</li>
+              <li>Sangeet transformed into a bohemian fairy-lit forest with artisanal gin &amp; mezcal bars</li>
+              <li>Pheras conducted at twilight on the lakefront lawn with floating marigold installations</li>
+              <li>Late-night poolside after-party with silent disco headsets until early morning</li>
+            </ul>
+            <a href="#alibaug-inquiry" class="button --ghost"
+              style="border-color: var(--primary-black); color: var(--primary-black);">
+              <div class="text"><span>Plan an Alibaug Takeover &rarr;</span></div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: SIGNATURE EXPERIENCES -->
+    <section class="dest-experiences">
+      <div class="container --wide">
+        <div class="dest-section-header">
+          <span class="eyebrow">Crafted Moments</span>
+          <h2>Signature WBL Alibaug Experiences</h2>
+          <p>
+            Chic coastal luxury tailored for discerning tastemakers.
+          </p>
+        </div>
+
+        <div class="experiences-grid">
+          <div class="experience-card">
+            <span class="experience-card__num">01 / SEA TRANSIT</span>
+            <h3 class="experience-card__title">Speedboat &amp; Yacht Charters</h3>
+            <p class="experience-card__desc">
+              Chartered luxury catamarans and twin-engine speedboats from Gateway of India, complete with curated
+              onboarding luggage logistics and sea-breeze welcome drinks.
+            </p>
+          </div>
+          <div class="experience-card">
+            <span class="experience-card__num">02 / BOHO SUNSHINE</span>
+            <h3 class="experience-card__title">Palm-Grove Haldi &amp; Mehendi</h3>
+            <p class="experience-card__desc">
+              Relaxed day celebrations under towering coconut palms featuring macramé canopies, cane lounge seating,
+              artisanal ice cream carts, and live percussionists.
+            </p>
+          </div>
+          <div class="experience-card">
+            <span class="experience-card__num">03 / LOCAL GASTRONOMY</span>
+            <h3 class="experience-card__title">Konkani &amp; Parsi Feasts</h3>
+            <p class="experience-card__desc">
+              A bespoke culinary narrative marrying fresh coastal prawns, crab curries, Parsi lagan nu custard, and
+              contemporary European wood-fired pizza ovens.
+            </p>
+          </div>
+          <div class="experience-card">
+            <span class="experience-card__num">04 / PRIVATE VILLA</span>
+            <h3 class="experience-card__title">Secret Courtyard Pool Parties</h3>
+            <p class="experience-card__desc">
+              Intimate starlit celebrations where guests lounge around illuminated pools with custom cocktail stations,
+              fire pits, and ambient vinyl DJ sets.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: INQUIRY FORM -->
+    <section id="alibaug-inquiry" class="dest-inquiry">
+      <div class="container --medium">
+        <div class="inquiry-card">
+          <div class="inquiry-card__header">
+            <span class="eyebrow">Private Atelier Consultation</span>
+            <h3>Begin Planning Your Alibaug Celebration</h3>
+            <p>
+              Tell us your tentative weekend dates and preferred villa style. Our founder will connect with you within
+              24 hours with estate availability and tailored buyout blueprints.
+            </p>
+          </div>
+
+          <form id="alibaugInquiryForm">
+            <div class="inquiry-form-grid">
+              <div class="form-group full">
+                <label for="alDest">Destination</label>
+                <input type="text" id="alDest" name="destination"
+                  value="Alibaug (Private Villa Buyouts &amp; Coastal Estates)" readonly
+                  style="background-color: var(--bg-cream); font-weight: 600; cursor: not-allowed;">
+              </div>
+              <div class="form-group">
+                <label for="alName">Your Name(s) *</label>
+                <input type="text" id="alName" name="name" required placeholder="e.g. Armaan &amp; Rhea">
+              </div>
+              <div class="form-group">
+                <label for="alPhone">WhatsApp / Phone *</label>
+                <input type="tel" id="alPhone" name="phone" required placeholder="+91 98765 43210 or international">
+              </div>
+              <div class="form-group">
+                <label for="alEmail">Email Address *</label>
+                <input type="email" id="alEmail" name="email" required placeholder="name@domain.com">
+              </div>
+              <div class="form-group">
+                <label for="alDates">Tentative Weekend Dates</label>
+                <input type="text" id="alDates" name="dates" placeholder="e.g. November 2026 / Early 2027">
+              </div>
+              <div class="form-group">
+                <label for="alGuests">Estimated Guests</label>
+                <select id="alGuests" name="guests">
+                  <option value="80 - 150 Guests (Private Villa Takeover)" selected>80 &ndash; 150 Guests (Villa
+                    Takeover)</option>
+                  <option value="150 - 250 Guests (Estate / Resort Buyout)">150 &ndash; 250 Guests (Estate Buyout)
+                  </option>
+                  <option value="250 - 400 Guests (Radisson Resort Buyout)">250 &ndash; 400 Guests (Full Resort)
+                  </option>
+                  <option value="40 - 80 Guests (Micro-Luxury Villa)">40 &ndash; 80 Guests (Micro-Luxury)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="alVibe">Preferred Estate Style</label>
+                <select id="alVibe" name="vibe">
+                  <option value="The Mansion House (Lakefront Pool Estate)">The Mansion House (Lakefront Pool Estate)
+                  </option>
+                  <option value="Private Beachfront Compound (Awas / Mandwa)">Private Beachfront Compound (Awas/Mandwa)
+                  </option>
+                  <option value="Radisson Blu Resort (Expansive Resort Lawns)">Radisson Blu Resort (Expansive Lawns)
+                  </option>
+                  <option value="Open to Founder's Advice">Open to Founder's Advice</option>
+                </select>
+              </div>
+              <div class="form-group full">
+                <label for="alNotes">Your Vision &amp; Special Wishes</label>
+                <textarea id="alNotes" name="notes" rows="3"
+                  placeholder="Speedboat charter needs, party vision, or specific catering wishes..."></textarea>
+              </div>
+              <div class="full" style="text-align: center; margin-top: 1rem;">
+                <button type="submit" class="button --primary"
+                  style="width: 100%; padding: 1.1rem; font-size: 0.85rem;">
+                  <div class="text"><span>Connect with Alibaug Specialist &rarr;</span></div>
+                </button>
+                <div class="form-toast"
+                  style="display: none; margin-top: 1rem; color: var(--primary-red); font-weight: 600;"></div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="footer" class="footer" data-component="footer">
+    <div class="container --wide">
+      <div class="footer__inner">
+        <div class="footer__top">
+          <div class="footer__brand-block">
+            <span class="footer__eyebrow">WEDDING BY LAMHE ATELIER</span>
+            <h2 class="footer__heading">
+              Every celebration has a story.<br>
+              <em>Every detail deserves a moment.</em>
+            </h2>
+          </div>
+          <div class="footer__contact-block">
+            <span class="footer__eyebrow">DIRECT CONCIERGE</span>
+            <a href="https://wa.me/917340073044" target="_blank" class="footer__phone">+91 73400 73044</a>
+            <a href="mailto:info@weddingbylamhe.com" class="footer__email">info@weddingbylamhe.com</a>
+          </div>
+        </div>
+
+        <div class="footer__middle">
+          <div class="footer__col">
+            <span class="footer__col-title">Sanctuaries</span>
+            <ul class="footer__links">
+              <li><a href="udaipur.html">Udaipur Palaces</a></li>
+              <li><a href="jaipur.html">Jaipur Forts</a></li>
+              <li><a href="jodhpur.html">Jodhpur Citadel</a></li>
+              <li><a href="goa.html">Goa Coastal</a></li>
+              <li><a href="kerala.html">Kerala Backwaters</a></li>
+              <li><a href="alibaug.html">Alibaug Estates</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <span class="footer__col-title">The Atelier</span>
+            <ul class="footer__links">
+              <li><a href="index.html#journey">Our 4-Step Journey</a></li>
+              <li><a href="index.html#quote">Our Soul &amp; Founder</a></li>
+              <li><a href="#alibaug-inquiry">Enquire for Alibaug</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <span class="footer__col-title">Social &amp; Editorial</span>
+            <ul class="footer__links">
+              <li><a href="https://www.instagram.com/wedding_by_lamhe/" target="_blank" rel="noopener">Instagram &bull;
+                  @wedding_by_lamhe</a></li>
+              <li><a href="https://weddingbylamhe.com" target="_blank" rel="noopener">Official Website</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <div class="footer__legal">&copy; 2026 Wedding By Lamhe. All rights reserved. Private Luxury Wedding Planning
+            Atelier.</div>
+          <div class="footer__tagline">Rajasthan &bull; Goa &bull; Alibaug &bull; Global Sanctuaries</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Offcanvas Drawer -->
+  <div id="offcanvas" class="offcanvas" aria-hidden="true">
+    <div class="mask" data-offcanvas-close></div>
+    <div class="content">
+      <div class="closer" data-offcanvas-close>&times;</div>
+      <div class="header">
+        <span class="eyebrow">BESPOKE WEDDING ENQUIRY</span>
+        <h3 class="title">Begin Your Story</h3>
+        <p class="subtitle">Connect directly with the Founder's Concierge for date availability and tailored pricing.
+        </p>
+      </div>
+      <form id="offcanvasForm">
+        <div class="form-group">
+          <label for="c_name">Your Name *</label>
+          <input type="text" id="c_name" name="name" required placeholder="e.g. Radhika &amp; Siddharth">
+        </div>
+        <div class="form-group">
+          <label for="c_email">Email Address *</label>
+          <input type="email" id="c_email" name="email" required placeholder="name@domain.com">
+        </div>
+        <div class="form-group">
+          <label for="c_phone">WhatsApp / Phone *</label>
+          <input type="tel" id="c_phone" name="phone" required placeholder="+91 98765 43210">
+        </div>
+        <div class="form-group">
+          <label for="c_dest">Destination</label>
+          <select id="c_dest" name="destination">
+            <option value="Alibaug Private Villa Buyout" selected>Alibaug &mdash; Private Villa Buyout</option>
+            <option value="Andaman Private Island Sanctuary">Andaman &mdash; Island Sanctuary</option>
+            <option value="Rishikesh Himalayan Foothills">Rishikesh &mdash; Himalayan Foothills</option>
+            <option value="Kerala Backwaters &amp; Lagoons">Kerala &mdash; Backwaters &amp; Lagoons</option>
+            <option value="Goa Beachfront &amp; Coastal Luxury">Goa &mdash; Coastal Luxury</option>
+            <option value="Udaipur Palaces (Lake Pichola)">Udaipur &mdash; Lake Pichola</option>
+            <option value="Jaipur Heritage Forts &amp; Havelis">Jaipur &mdash; Royal Forts</option>
+            <option value="Jodhpur Sun Citadel &amp; Umaid Bhawan">Jodhpur &mdash; Sun Citadel</option>
+            <option value="Custom Destination (Across India / Global)">Custom Destination (Across India / Global)
+            </option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="c_notes">Celebration Vision</label>
+          <textarea id="c_notes" name="notes" rows="3"
+            placeholder="Dates, approximate guests, or special requirements..."></textarea>
+        </div>
+        <button type="submit" class="button --primary" style="width: 100%; margin-top: 1rem;">
+          <div class="text"><span>Send via WhatsApp Concierge &rarr;</span></div>
+        </button>
+        <div class="form-toast" style="display: none; margin-top: 1rem; color: var(--primary-red); font-weight: 600;">
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="assets/js/spaincollection.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const alForm = document.getElementById('alibaugInquiryForm');
+      if (alForm) {
+        alForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const name = alForm.querySelector('[name="name"]').value.trim();
+          const phone = alForm.querySelector('[name="phone"]').value.trim();
+          const email = alForm.querySelector('[name="email"]').value.trim();
+          const dates = alForm.querySelector('[name="dates"]').value.trim() || 'Flexible';
+          const guests = alForm.querySelector('[name="guests"]').value;
+          const vibe = alForm.querySelector('[name="vibe"]').value;
+          const notes = alForm.querySelector('[name="notes"]').value.trim();
+
+          const message = encodeURIComponent(
+            `Namaste Wedding By Lamhe,\n\n` +
+            `I would like to enquire about planning our luxury destination wedding in ALIBAUG:\n\n` +
+            `• Couple / Family: ${name}\n` +
+            `• Preferred Estate: ${vibe}\n` +
+            `• Tentative Dates: ${dates}\n` +
+            `• Estimated Guests: ${guests}\n` +
+            `• Contact Phone: ${phone}\n` +
+            `• Email: ${email}\n` +
+            (notes ? `• Celebration Vision: ${notes}\n` : '') +
+            `\nLooking forward to speaking with the Founder's Concierge.`
+          );
+
+          const toast = alForm.querySelector('.form-toast');
+          if (toast) {
+            toast.style.display = 'block';
+            toast.textContent = 'Connecting with the Alibaug Specialist...';
+          }
+
+          setTimeout(() => {
+            window.open(`https://wa.me/917340073044?text=${message}`, '_blank');
+          }, 450);
+        });
+      }
+    });
+  </script>
+</body>
+
+</html>

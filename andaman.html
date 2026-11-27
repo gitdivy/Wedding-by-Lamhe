@@ -1,0 +1,707 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxury Destination Wedding Planner in Andaman Islands - Wedding By Lamhe</title>
+  <meta name="description" content="Curate your private island wedding in Andaman & Nicobar with Wedding By Lamhe. Pristine Radhanagar beachfront vows at Taj Exotica Havelock and Barefoot at Havelock.">
+  <meta name="keywords" content="Luxury wedding planner Andaman, destination wedding Andaman, Taj Exotica Havelock wedding, beach wedding Andaman, island wedding India, Wedding By Lamhe">
+  <meta property="og:title" content="Luxury Destination Wedding in Andaman | Wedding By Lamhe">
+  <meta property="og:description" content="Untouched Island Romance & Turquoise Shores. Private island celebrations curated by Wedding By Lamhe.">
+  <meta property="og:image" content="assets/images/andaman-turquoise-beach.jpg">
+  <link rel="icon" type="image/png" href="assets/images/cropped-4.png">
+
+  <!-- Google Fonts: Fraunces (Solare) + Cormorant Garamond + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400;1,9..144,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- GSAP 3.12 + ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Lenis Smooth Scroll CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+
+  <!-- Spain Collection Design System CSS -->
+  <link rel="stylesheet" href="assets/css/spaincollection.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="header" class="header" data-component="header">
+    <div class="container --medium" data-desktop>
+      <div class="columns">
+        <div class="item">
+          <ul id="menu-main-left" class="menu-main">
+            <li class="menu-item-has-children menu-item-destinations">
+              <a href="index.html#sanctuaries" class="nav-destinations-trigger" aria-haspopup="true" aria-expanded="false">
+                <span>Destinations</span>
+                <svg class="nav-chevron" width="9" height="5" viewBox="0 0 9 5" fill="none"><path d="M1 1L4.5 4L8 1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </li>
+            <li><a href="index.html#journey">Our Journey</a></li>
+            <li><a href="index.html#quote">Our Soul</a></li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <a href="index.html" class="brand --dark --main" aria-label="Wedding By Lamhe Home">
+            <svg width="220" height="70" viewBox="0 0 220 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="110" cy="24" r="20" stroke="#18191C" stroke-width="1.2"/>
+              <path d="M102 32 C102 20 118 20 118 32 Z" stroke="#18191C" stroke-width="1" fill="none"/>
+              <circle cx="110" cy="19" r="2.5" fill="#BF1826"/>
+              <path d="M105 25 L108 31 L110 27 L112 31 L115 25" stroke="#18191C" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="110" y="54" font-family="'Fraunces', serif" font-size="11" letter-spacing="0.28em" fill="#18191C" text-anchor="middle" font-weight="500">WEDDING BY LAMHE</text>
+              <text x="110" y="65" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.5" letter-spacing="0.32em" fill="#BF1826" text-anchor="middle" font-weight="600">RAJASTHAN ATELIER</text>
+            </svg>
+          </a>
+        </div>
+
+        <div class="item">
+          <ul id="menu-main-right" class="menu-main">
+            <li><a href="index.html#sanctuaries">Sanctuaries</a></li>
+            <li><a href="#andaman-inquiry" class="button --primary"><div class="text"><span>Let’s talk!</span></div></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- MEGA MENU -->
+    <div id="destinations-mega-menu" class="mega-menu" aria-hidden="true">
+      <div class="mega-menu__container">
+        <div class="mega-menu__top">
+          <div class="mega-menu__title-group">
+            <span class="mega-menu__eyebrow">CURATED SANCTUARIES &amp; DESTINATIONS</span>
+            <span class="mega-menu__hint">Rajasthan &bull; Arabian Coast &bull; Islands &bull; Sacred Foothills</span>
+          </div>
+          <div class="mega-menu__actions">
+            <a href="index.html#sanctuaries" class="mega-menu__view-all">View All Sanctuaries &rarr;</a>
+          </div>
+        </div>
+
+        <div class="mega-menu__carousel-wrapper">
+          <button type="button" class="mega-arrow --prev" aria-label="Previous destination" id="megaPrevBtn">
+            <svg width="18" height="32" viewBox="0 0 18 32" fill="none"><path d="M15 3L3 16L15 29" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+
+          <div class="mega-menu__track" id="megaTrack">
+            <!-- 1. Udaipur -->
+            <a href="udaipur.html" class="mega-card" data-destination="udaipur">
+              <div class="mega-card__media">
+                <img src="assets/images/Taj-Lake-Palace_wbl-2.jpg" alt="Taj Lake Palace Udaipur" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Lake Palaces</span>
+                <h3 class="mega-card__title">Udaipur</h3>
+              </div>
+            </a>
+
+            <!-- 2. Jaipur -->
+            <a href="jaipur.html" class="mega-card" data-destination="jaipur">
+              <div class="mega-card__media">
+                <img src="assets/images/jaipur-royal-palace.jpg" alt="Jaipur Royal Forts &amp; Havelis" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Heritage Havelis</span>
+                <h3 class="mega-card__title">Jaipur</h3>
+              </div>
+            </a>
+
+            <!-- 3. Jodhpur -->
+            <a href="jodhpur.html" class="mega-card" data-destination="jodhpur">
+              <div class="mega-card__media">
+                <img src="assets/images/ummaid_bhawan1.jpg" alt="Jodhpur Sun Citadel" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Sun Citadel</span>
+                <h3 class="mega-card__title">Jodhpur</h3>
+              </div>
+            </a>
+
+            <!-- 4. Goa -->
+            <a href="goa.html" class="mega-card" data-destination="goa">
+              <div class="mega-card__media">
+                <img src="assets/images/goa-luxury-beach.jpg" alt="Goa Coastal Weddings" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Coastal Luxury</span>
+                <h3 class="mega-card__title">Goa</h3>
+              </div>
+            </a>
+
+            <!-- 5. Kerala -->
+            <a href="kerala.html" class="mega-card" data-destination="kerala">
+              <div class="mega-card__media">
+                <img src="assets/images/kerala-backwaters.jpg" alt="Kerala Backwater Sanctuaries" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Serene Backwaters</span>
+                <h3 class="mega-card__title">Kerala</h3>
+              </div>
+            </a>
+
+            <!-- 6. Rishikesh -->
+            <a href="rishikesh.html" class="mega-card" data-destination="rishikesh">
+              <div class="mega-card__media">
+                <img src="assets/images/rishikesh-himalayan-river.jpg" alt="Rishikesh Holy Ganges Wedding" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Himalayan Riverbank</span>
+                <h3 class="mega-card__title">Rishikesh</h3>
+              </div>
+            </a>
+
+            <!-- 7. Andaman & Nicobar -->
+            <a href="andaman.html" class="mega-card" data-destination="andaman" style="border: 2px solid var(--primary-red);">
+              <div class="mega-card__badge">Current Destination</div>
+              <div class="mega-card__media">
+                <img src="assets/images/andaman-turquoise-beach.jpg" alt="Andaman Turquoise Island Wedding" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Island Sanctuary</span>
+                <h3 class="mega-card__title">Andaman</h3>
+              </div>
+            </a>
+
+            <!-- 8. Alibaug -->
+            <a href="alibaug.html" class="mega-card" data-destination="alibaug">
+              <div class="mega-card__media">
+                <img src="assets/images/alibaug-luxury-villa.jpg" alt="Alibaug Coastal Luxury Villa" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Coastal Estates</span>
+                <h3 class="mega-card__title">Alibaug</h3>
+              </div>
+            </a>
+
+            <!-- 9. Custom Enquiry CTA -->
+            <div class="mega-card --cta" data-offcanvas>
+              <div class="mega-card__cta-content">
+                <div class="mega-card__cta-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2L15 9L22 12L15 15L12 22L9 15L2 12L9 9L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+                <span class="mega-card__cta-eyebrow">Bespoke Atelier</span>
+                <h3 class="mega-card__cta-title">Dreaming of Somewhere Else?</h3>
+                <p class="mega-card__cta-desc">Explore custom destinations across India &amp; beyond with our private concierge.</p>
+                <div class="mega-card__cta-button">
+                  <span>Plan With Us</span>
+                  <span class="arrow">&rarr;</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="mega-arrow --next" aria-label="Next destination" id="megaNextBtn">
+            <svg width="18" height="32" viewBox="0 0 18 32" fill="none"><path d="M3 3L15 16L3 29" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Header -->
+    <div class="container --full" data-mobile>
+      <div class="columns">
+        <div class="item">
+          <a href="index.html" class="brand --dark --alt" aria-label="Wedding By Lamhe Home">
+            <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="22" cy="22" r="20" stroke="#18191C" stroke-width="1.5"/>
+              <path d="M15 26 L19 33 L22 28 L25 33 L29 26" stroke="#18191C" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="22" cy="17" r="3" fill="#BF1826"/>
+            </svg>
+          </a>
+        </div>
+        <div class="item">
+          <div id="trigger" class="trigger" role="button" aria-label="Open Navigation">
+            <div class="trigger-item"></div>
+            <div class="trigger-item"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="navigation" class="navigation">
+    <ul id="menu-mobile" class="menu-nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#sanctuaries">Destinations &amp; Palaces</a></li>
+      <li><a href="andaman.html" style="color: var(--primary-red);">&bull; Andaman Destination Guide</a></li>
+      <li><a href="index.html#journey">The 4-Step Journey</a></li>
+      <li><a href="index.html#quote">Our Soul &amp; Founder</a></li>
+      <li><a href="#andaman-inquiry">Enquire for Andaman &rarr;</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- SECTION 1: HERO -->
+    <section class="dest-hero">
+      <div class="dest-hero__media">
+        <img src="assets/images/andaman-turquoise-beach.jpg" alt="Andaman Private Island Beach Wedding">
+      </div>
+      <div class="dest-hero__overlay"></div>
+      <div class="container --wide">
+        <div class="dest-hero__content">
+          <div class="dest-hero__breadcrumbs">
+            <a href="index.html">Home</a>
+            <span>&bull;</span>
+            <a href="index.html#sanctuaries">Destinations</a>
+            <span>&bull;</span>
+            <span>Andaman &amp; Nicobar</span>
+          </div>
+          <h1 class="dest-hero__title">
+            Untouched Island Romance &amp; <em><strong>Turquoise Shores</strong></em>
+          </h1>
+          <p class="dest-hero__subtitle">
+            Radhanagar Beach—voted Asia’s finest shoreline. Pristine coral sands, towering tropical rainforests, private luxury catamarans, and ultra-exclusive island buyouts on Havelock and Neil Islands.
+          </p>
+          <div class="dest-hero__actions">
+            <a href="#andaman-inquiry" class="button --primary">
+              <div class="text"><span>Plan Your Island Wedding &rarr;</span></div>
+            </a>
+            <a href="#venues" class="button --ghost" style="color: var(--white); border-color: rgba(255,255,255,0.3);">
+              <div class="text"><span>Explore Island Venues</span></div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: LOGISTICS -->
+    <section class="dest-logistics">
+      <div class="container --wide">
+        <div class="dest-logistics__grid">
+          <div class="dest-logistics__narrative">
+            <span class="eyebrow">The Remote Island Eden</span>
+            <h2>Pure Barefoot Luxury Where the World Fades Away</h2>
+            <p>
+              The Andaman Islands represent the pinnacle of exclusivity in the Indian subcontinent. Here, your celebration is framed not by concrete walls, but by pristine turquoise lagoons, powder-soft white sand, and ancient mahua canopies that touch the sky.
+            </p>
+            <p>
+              Wedding By Lamhe orchestrates seamless private sea transfers, bespoke beachfront mandaps crafted of sea-washed teak and wild orchids, and starlit barefoot banquets illuminated by glowing torches and the bioluminescent shimmer of the sea.
+            </p>
+          </div>
+
+          <div class="dest-logistics__facts">
+            <div class="fact-card">
+              <span class="fact-card__label">Best Season</span>
+              <div class="fact-card__val">Oct &ndash; May</div>
+              <p class="fact-card__hint">Calm crystal seas, clear azure skies, and gentle tropical island trade winds.</p>
+            </div>
+            <div class="fact-card">
+              <span class="fact-card__label">Ideal Guest Count</span>
+              <div class="fact-card__val">60 &ndash; 180</div>
+              <p class="fact-card__hint">Curated for high-privacy destination celebrations and full private island resort buyouts.</p>
+            </div>
+            <div class="fact-card">
+              <span class="fact-card__label">Access &amp; Catamaran</span>
+              <div class="fact-card__val">IXZ + Private Ferry</div>
+              <p class="fact-card__hint">Fly to Port Blair (IXZ) followed by a 90-minute luxury catamaran cruise to Havelock Island.</p>
+            </div>
+            <div class="fact-card">
+              <span class="fact-card__label">Celebration Flow</span>
+              <div class="fact-card__val">4-Day Island Haven</div>
+              <p class="fact-card__hint">Day 1: Catamaran Sunset Welcome &bull; Day 2: Coral Haldi &bull; Day 3: Barefoot Vows &bull; Day 4: Lagoon Brunch.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: CURATED VENUES -->
+    <section id="venues" class="dest-venues">
+      <div class="container --wide">
+        <div class="dest-section-header">
+          <span class="eyebrow">Curated Sanctuaries</span>
+          <h2>Exclusive Island Hideaways</h2>
+          <p>
+            Private beachfront properties offering absolute isolation, sustainable ecological architecture, and barefoot five-star luxury.
+          </p>
+        </div>
+
+        <div class="dest-venues__grid">
+          <article class="venue-card">
+            <div class="venue-card__media">
+              <img src="assets/images/andaman-turquoise-beach.jpg" alt="Taj Exotica Resort and Spa Andamans">
+              <span class="venue-card__location-badge">Havelock Island &bull; Radhanagar Beach</span>
+            </div>
+            <div class="venue-card__body">
+              <h3 class="venue-card__name">Taj Exotica Resort &amp; Spa, Andamans</h3>
+              <p class="venue-card__spec">
+                Set across 46 acres of lush rainforest fringing Radhanagar Beach. Features 72 palatial stilted villas built using sustainable plantation timber, surrounded by coconut groves.
+              </p>
+              <div style="margin-bottom: 1.2rem; font-size: 0.85rem; color: var(--muted-gray); line-height: 1.6;">
+                <strong>Why We Love It:</strong> The undisputed gold standard of island luxury in India. Private beach buyout lawns, an Olympic-length infinity pool, and unforgettable sunset pheras.
+              </div>
+              <div class="venue-card__footer">
+                <span class="venue-card__capacity">Up to 180 Guests &bull; 72 Luxury Villas</span>
+                <a href="#andaman-inquiry" class="venue-card__action">Enquire This Venue &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="venue-card">
+            <div class="venue-card__media">
+              <img src="assets/images/goa-luxury-beach.jpg" alt="Barefoot at Havelock">
+              <span class="venue-card__location-badge">Havelock &bull; Rain Forest Beach</span>
+            </div>
+            <div class="venue-card__body">
+              <h3 class="venue-card__name">Barefoot at Havelock</h3>
+              <p class="venue-card__spec">
+                An eco-luxury retreat nestled behind Beach No. 7. Constructed from indigenous renewable materials, offering complete sensory immersion in pristine nature.
+              </p>
+              <div style="margin-bottom: 1.2rem; font-size: 0.85rem; color: var(--muted-gray); line-height: 1.6;">
+                <strong>Why We Love It:</strong> Ideal for bohemian, free-spirited couples seeking barefoot elegance, yoga pavilion haldi ceremonies, and secluded jungle paths.
+              </div>
+              <div class="venue-card__footer">
+                <span class="venue-card__capacity">Up to 90 Guests &bull; 31 Eco Cottages</span>
+                <a href="#andaman-inquiry" class="venue-card__action">Enquire This Venue &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="venue-card">
+            <div class="venue-card__media">
+              <img src="assets/images/kerala-backwaters.jpg" alt="Symphony Palms Beach Resort">
+              <span class="venue-card__location-badge">Havelock &bull; Govind Nagar Beach</span>
+            </div>
+            <div class="venue-card__body">
+              <h3 class="venue-card__name">Symphony Palms Beach Resort</h3>
+              <p class="venue-card__spec">
+                Sprawling palm-shaded property with direct access to private coral sands, sunset cocktail piers, and romantic beach dinner alcoves.
+              </p>
+              <div style="margin-bottom: 1.2rem; font-size: 0.85rem; color: var(--muted-gray); line-height: 1.6;">
+                <strong>Why We Love It:</strong> Generous room inventory, excellent culinary logistics, and versatile private lawns for high-energy sangeet nights.
+              </div>
+              <div class="venue-card__footer">
+                <span class="venue-card__capacity">Up to 200 Guests &bull; 100 Beach Cottages</span>
+                <a href="#andaman-inquiry" class="venue-card__action">Enquire This Venue &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="venue-card">
+            <div class="venue-card__media">
+              <img src="assets/images/alibaug-luxury-villa.jpg" alt="Sea Shell Havelock">
+              <span class="venue-card__location-badge">Havelock &bull; Oceanfront Lagoon</span>
+            </div>
+            <div class="venue-card__body">
+              <h3 class="venue-card__name">SeaShell, Havelock</h3>
+              <p class="venue-card__spec">
+                Warm timber architecture built directly on the water’s edge with a vibrant beach bar, contemporary chalet suites, and lush tropical coconut gardens.
+              </p>
+              <div style="margin-bottom: 1.2rem; font-size: 0.85rem; color: var(--muted-gray); line-height: 1.6;">
+                <strong>Why We Love It:</strong> Modern aesthetic, outstanding local seafood grills, and an electric atmosphere for after-parties under the southern stars.
+              </div>
+              <div class="venue-card__footer">
+                <span class="venue-card__capacity">Up to 150 Guests &bull; 48 Chalets</span>
+                <a href="#andaman-inquiry" class="venue-card__action">Enquire This Venue &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: REAL WEDDINGS -->
+    <section class="dest-weddings">
+      <div class="container --wide">
+        <div class="dest-section-header">
+          <span class="eyebrow">Portfolio Proof</span>
+          <h2>Island Love Stories</h2>
+          <p>
+            Overcoming remote island geography with meticulous precision to deliver unforgettable memories.
+          </p>
+        </div>
+
+        <div class="wedding-proof">
+          <div class="wedding-proof__visuals">
+            <img src="assets/images/andaman-turquoise-beach.jpg" alt="Zaid and Alizeh Taj Exotica Havelock Wedding">
+            <span class="wedding-proof__badge">Taj Exotica Havelock &bull; 110 Guests</span>
+          </div>
+          <div class="wedding-proof__content">
+            <span class="eyebrow">Real Celebration Story</span>
+            <h3>Zaid &amp; Alizeh — Barefoot Pheras on Radhanagar Shore</h3>
+            <p>
+              A Dubai-based couple chartered a private high-speed catamaran from Port Blair to bring their 110 guests directly to Havelock. We designed a circular mandap constructed from weathered driftwood, white phalaenopsis orchids, and native palm fronds.
+            </p>
+            <ul class="wedding-proof__highlights">
+              <li>Guests escorted barefoot across a powder-soft white sand aisle flanked by seashell lanterns</li>
+              <li>Acoustic Spanish and flamenco guitars accompanying the vows as the sun melted into the Indian Ocean</li>
+              <li>Barbecue beach feast featuring fresh lobster, coconut curries, and tropical passion fruit cocktails</li>
+              <li>Private midnight stargazing cruise on a chartered 50-foot sailing catamaran</li>
+            </ul>
+            <a href="#andaman-inquiry" class="button --ghost" style="border-color: var(--primary-black); color: var(--primary-black);">
+              <div class="text"><span>Plan an Island Wedding Like This &rarr;</span></div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: SIGNATURE EXPERIENCES -->
+    <section class="dest-experiences">
+      <div class="container --wide">
+        <div class="dest-section-header">
+          <span class="eyebrow">Crafted Moments</span>
+          <h2>Signature WBL Island Experiences</h2>
+          <p>
+            Exclusive moments curated for lovers of pure nature and barefoot luxury.
+          </p>
+        </div>
+
+        <div class="experiences-grid">
+          <div class="experience-card">
+            <span class="experience-card__num">01 / PRIVATE PASSAGE</span>
+            <h3 class="experience-card__title">Chartered Catamaran Arrival</h3>
+            <p class="experience-card__desc">
+              Guests welcomed aboard a private high-speed catamaran with chilled champagne and fresh coconut water, cruising past uninhabited tropical islands.
+            </p>
+          </div>
+          <div class="experience-card">
+            <span class="experience-card__num">02 / NATURAL SCULPTURE</span>
+            <h3 class="experience-card__title">Driftwood &amp; Orchid Mandaps</h3>
+            <p class="experience-card__desc">
+              Mandaps designed around natural fallen sea-wood, cascading white orchids, linen drapery, and unobstructed views of crystal turquoise horizon.
+            </p>
+          </div>
+          <div class="experience-card">
+            <span class="experience-card__num">03 / ISLAND CULINARY</span>
+            <h3 class="experience-card__title">Ocean Catch &amp; Tropical Feasts</h3>
+            <p class="experience-card__desc">
+              Live beach charcoal grills featuring freshly caught Arabian Sea fish, Andaman lobster, island spices, and chilled tender coconut cocktails.
+            </p>
+          </div>
+          <div class="experience-card">
+            <span class="experience-card__num">04 / BIOLUMINESCENCE</span>
+            <h3 class="experience-card__title">Bioluminescent Beach Bonfires</h3>
+            <p class="experience-card__desc">
+              Dancing on the tide line under dark unpolluted starry skies, watching the glowing blue bioluminescent plankton sparkle in the surf.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: INQUIRY FORM -->
+    <section id="andaman-inquiry" class="dest-inquiry">
+      <div class="container --medium">
+        <div class="inquiry-card">
+          <div class="inquiry-card__header">
+            <span class="eyebrow">Private Atelier Consultation</span>
+            <h3>Begin Planning Your Andaman Celebration</h3>
+            <p>
+              Share your vision and tentative dates. Our destination team manages all inter-island logistics, hotel buyout agreements, and bespoke production timelines.
+            </p>
+          </div>
+
+          <form id="andamanInquiryForm">
+            <div class="inquiry-form-grid">
+              <div class="form-group full">
+                <label for="aDest">Destination</label>
+                <input type="text" id="aDest" name="destination" value="Andaman &amp; Nicobar Islands (Havelock &amp; Neil Island)" readonly style="background-color: var(--bg-cream); font-weight: 600; cursor: not-allowed;">
+              </div>
+              <div class="form-group">
+                <label for="aName">Your Name(s) *</label>
+                <input type="text" id="aName" name="name" required placeholder="e.g. Zaid &amp; Alizeh">
+              </div>
+              <div class="form-group">
+                <label for="aPhone">WhatsApp / Phone *</label>
+                <input type="tel" id="aPhone" name="phone" required placeholder="+91 98765 43210 or international">
+              </div>
+              <div class="form-group">
+                <label for="aEmail">Email Address *</label>
+                <input type="email" id="aEmail" name="email" required placeholder="name@domain.com">
+              </div>
+              <div class="form-group">
+                <label for="aDates">Tentative Dates</label>
+                <input type="text" id="aDates" name="dates" placeholder="e.g. November 2026 / February 2027">
+              </div>
+              <div class="form-group">
+                <label for="aGuests">Estimated Guests</label>
+                <select id="aGuests" name="guests">
+                  <option value="60 - 100 Guests (Boutique Island Buyout)" selected>60 &ndash; 100 Guests (Boutique Buyout)</option>
+                  <option value="100 - 180 Guests (Full Resort Buyout)">100 &ndash; 180 Guests (Full Resort)</option>
+                  <option value="30 - 60 Guests (Micro-Luxury Intimate)">30 &ndash; 60 Guests (Micro-Luxury)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="aVibe">Preferred Island Venue</label>
+                <select id="aVibe" name="vibe">
+                  <option value="Taj Exotica Havelock (Radhanagar 5-Star Luxury)">Taj Exotica Havelock (Radhanagar Luxury)</option>
+                  <option value="Barefoot at Havelock (Eco-Luxury Jungle Beach)">Barefoot at Havelock (Eco-Chic Jungle)</option>
+                  <option value="Symphony Palms Beach Resort (Beachfront Lawns)">Symphony Palms (Private Beach Lawns)</option>
+                  <option value="Open to Founder's Advice">Open to Founder's Advice</option>
+                </select>
+              </div>
+              <div class="form-group full">
+                <label for="aNotes">Your Vision &amp; Special Wishes</label>
+                <textarea id="aNotes" name="notes" rows="3" placeholder="Tell us about your celebration ideas, preferred rituals, or private catamaran logistics..."></textarea>
+              </div>
+              <div class="full" style="text-align: center; margin-top: 1rem;">
+                <button type="submit" class="button --primary" style="width: 100%; padding: 1.1rem; font-size: 0.85rem;">
+                  <div class="text"><span>Connect with Island Specialist &rarr;</span></div>
+                </button>
+                <div class="form-toast" style="display: none; margin-top: 1rem; color: var(--primary-red); font-weight: 600;"></div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="footer" class="footer" data-component="footer">
+    <div class="container --wide">
+      <div class="footer__inner">
+        <div class="footer__top">
+          <div class="footer__brand-block">
+            <span class="footer__eyebrow">WEDDING BY LAMHE ATELIER</span>
+            <h2 class="footer__heading">
+              Every celebration has a story.<br>
+              <em>Every detail deserves a moment.</em>
+            </h2>
+          </div>
+          <div class="footer__contact-block">
+            <span class="footer__eyebrow">DIRECT CONCIERGE</span>
+            <a href="https://wa.me/917340073044" target="_blank" class="footer__phone">+91 73400 73044</a>
+            <a href="mailto:info@weddingbylamhe.com" class="footer__email">info@weddingbylamhe.com</a>
+          </div>
+        </div>
+
+        <div class="footer__middle">
+          <div class="footer__col">
+            <span class="footer__col-title">Sanctuaries</span>
+            <ul class="footer__links">
+              <li><a href="udaipur.html">Udaipur Palaces</a></li>
+              <li><a href="jaipur.html">Jaipur Forts</a></li>
+              <li><a href="jodhpur.html">Jodhpur Citadel</a></li>
+              <li><a href="goa.html">Goa Coastal</a></li>
+              <li><a href="kerala.html">Kerala Backwaters</a></li>
+              <li><a href="andaman.html">Andaman Islands</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <span class="footer__col-title">The Atelier</span>
+            <ul class="footer__links">
+              <li><a href="index.html#journey">Our 4-Step Journey</a></li>
+              <li><a href="index.html#quote">Our Soul &amp; Founder</a></li>
+              <li><a href="#andaman-inquiry">Enquire for Andaman</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <span class="footer__col-title">Social &amp; Editorial</span>
+            <ul class="footer__links">
+              <li><a href="https://www.instagram.com/wedding_by_lamhe/" target="_blank" rel="noopener">Instagram &bull; @wedding_by_lamhe</a></li>
+              <li><a href="https://weddingbylamhe.com" target="_blank" rel="noopener">Official Website</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <div class="footer__legal">&copy; 2026 Wedding By Lamhe. All rights reserved. Private Luxury Wedding Planning Atelier.</div>
+          <div class="footer__tagline">Rajasthan &bull; Goa &bull; Andaman &bull; Global Sanctuaries</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Offcanvas Drawer -->
+  <div id="offcanvas" class="offcanvas" aria-hidden="true">
+    <div class="mask" data-offcanvas-close></div>
+    <div class="content">
+      <div class="closer" data-offcanvas-close>&times;</div>
+      <div class="header">
+        <span class="eyebrow">BESPOKE WEDDING ENQUIRY</span>
+        <h3 class="title">Begin Your Story</h3>
+        <p class="subtitle">Connect directly with the Founder's Concierge for date availability and tailored pricing.</p>
+      </div>
+      <form id="offcanvasForm">
+        <div class="form-group">
+          <label for="c_name">Your Name *</label>
+          <input type="text" id="c_name" name="name" required placeholder="e.g. Radhika &amp; Siddharth">
+        </div>
+        <div class="form-group">
+          <label for="c_email">Email Address *</label>
+          <input type="email" id="c_email" name="email" required placeholder="name@domain.com">
+        </div>
+        <div class="form-group">
+          <label for="c_phone">WhatsApp / Phone *</label>
+          <input type="tel" id="c_phone" name="phone" required placeholder="+91 98765 43210">
+        </div>
+        <div class="form-group">
+          <label for="c_dest">Destination</label>
+          <select id="c_dest" name="destination">
+            <option value="Andaman Private Island Sanctuary" selected>Andaman &mdash; Island Sanctuary</option>
+            <option value="Rishikesh Himalayan Foothills">Rishikesh &mdash; Himalayan Foothills</option>
+            <option value="Kerala Backwaters &amp; Lagoons">Kerala &mdash; Backwaters &amp; Lagoons</option>
+            <option value="Goa Beachfront &amp; Coastal Luxury">Goa &mdash; Coastal Luxury</option>
+            <option value="Udaipur Palaces (Lake Pichola)">Udaipur &mdash; Lake Pichola</option>
+            <option value="Jaipur Heritage Forts &amp; Havelis">Jaipur &mdash; Royal Forts</option>
+            <option value="Jodhpur Sun Citadel &amp; Umaid Bhawan">Jodhpur &mdash; Sun Citadel</option>
+            <option value="Custom Destination (Across India / Global)">Custom Destination (Across India / Global)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="c_notes">Celebration Vision</label>
+          <textarea id="c_notes" name="notes" rows="3" placeholder="Dates, approximate guests, or special requirements..."></textarea>
+        </div>
+        <button type="submit" class="button --primary" style="width: 100%; margin-top: 1rem;">
+          <div class="text"><span>Send via WhatsApp Concierge &rarr;</span></div>
+        </button>
+        <div class="form-toast" style="display: none; margin-top: 1rem; color: var(--primary-red); font-weight: 600;"></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="assets/js/spaincollection.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const aForm = document.getElementById('andamanInquiryForm');
+      if (aForm) {
+        aForm.addEventListener('submit', function(e) {
+          e.preventDefault();
+          const name = aForm.querySelector('[name="name"]').value.trim();
+          const phone = aForm.querySelector('[name="phone"]').value.trim();
+          const email = aForm.querySelector('[name="email"]').value.trim();
+          const dates = aForm.querySelector('[name="dates"]').value.trim() || 'Flexible';
+          const guests = aForm.querySelector('[name="guests"]').value;
+          const vibe = aForm.querySelector('[name="vibe"]').value;
+          const notes = aForm.querySelector('[name="notes"]').value.trim();
+
+          const message = encodeURIComponent(
+            `Namaste Wedding By Lamhe,\n\n` +
+            `I would like to enquire about planning our luxury destination wedding in ANDAMAN ISLANDS:\n\n` +
+            `• Couple / Family: ${name}\n` +
+            `• Island Sanctuary: ${vibe}\n` +
+            `• Tentative Dates: ${dates}\n` +
+            `• Estimated Guests: ${guests}\n` +
+            `• Contact Phone: ${phone}\n` +
+            `• Email: ${email}\n` +
+            (notes ? `• Celebration Vision: ${notes}\n` : '') +
+            `\nLooking forward to speaking with the Founder's Concierge.`
+          );
+
+          const toast = aForm.querySelector('.form-toast');
+          if (toast) {
+            toast.style.display = 'block';
+            toast.textContent = 'Connecting with the Island Wedding Specialist...';
+          }
+
+          setTimeout(() => {
+            window.open(`https://wa.me/917340073044?text=${message}`, '_blank');
+          }, 450);
+        });
+      }
+    });
+  </script>
+</body>
+</html>

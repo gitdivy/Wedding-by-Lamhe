@@ -1,0 +1,858 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxury Wedding Planning & Destination Atelier, Rajasthan - Wedding By Lamhe</title>
+  <meta name="description"
+    content="Wedding By Lamhe is a boutique luxury wedding planning and destination atelier in Rajasthan, India. Curating bespoke celebrations across historic palaces and heritage forts.">
+  <meta name="keywords"
+    content="Luxury wedding planner Rajasthan, destination wedding Udaipur, destination wedding Jaipur, Taj Lake Palace wedding, NRI wedding planner India, Wedding By Lamhe">
+  <meta property="og:title" content="Wedding By Lamhe | Luxury Destination Wedding Atelier, Rajasthan">
+  <meta property="og:description"
+    content="Tailored Celebrations that tell Your Love Story, One Thoughtful Detail at a Time.">
+  <meta property="og:image" content="assets/images/Taj-Lake-Palace_wbl-2.jpg">
+  <meta property="og:url" content="https://weddingbylamhe.com/">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/images/cropped-4.png">
+
+  <!-- Google Fonts: Fraunces (Solare) + Cormorant Garamond (Italic Editorial) + Plus Jakarta Sans (Bagoss) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400;1,9..144,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- GSAP 3.12 + ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Lenis Smooth Scroll CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+
+  <!-- Spain Collection Weddings Design System -->
+  <link rel="stylesheet" href="assets/css/spaincollection.css">
+</head>
+
+<body>
+
+  <!-- =========================================================================
+       HEADER: 3-COLUMN DESKTOP SPLIT & MOBILE MINIMAL
+       ========================================================================= -->
+  <header id="header" class="header" data-component="header">
+    <!-- Desktop 3-Column Split -->
+    <div class="container --medium" data-desktop>
+      <div class="columns">
+        <!-- Left Menu -->
+        <div class="item">
+          <ul id="menu-main-left" class="menu-main">
+            <li class="menu-item-has-children menu-item-destinations">
+              <a href="#sanctuaries" class="nav-destinations-trigger" aria-haspopup="true" aria-expanded="false">
+                <span>Destinations</span>
+                <svg class="nav-chevron" width="9" height="5" viewBox="0 0 9 5" fill="none">
+                  <path d="M1 1L4.5 4L8 1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </a>
+            </li>
+            <li><a href="#journey">Our Journey</a></li>
+            <li><a href="#quote">Our Soul</a></li>
+          </ul>
+        </div>
+
+        <!-- Center Brand: Custom Royal WBL Emblem -->
+        <div class="item">
+          <a href="#" class="brand --dark --main" aria-label="Wedding By Lamhe Home">
+            <svg width="220" height="70" viewBox="0 0 220 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="110" cy="24" r="20" stroke="#18191C" stroke-width="1.2" />
+              <path d="M102 32 C102 20 118 20 118 32 Z" stroke="#18191C" stroke-width="1" fill="none" />
+              <circle cx="110" cy="19" r="2.5" fill="#BF1826" />
+              <path d="M105 25 L108 31 L110 27 L112 31 L115 25" stroke="#18191C" stroke-width="1.2"
+                stroke-linecap="round" stroke-linejoin="round" />
+              <text x="110" y="54" font-family="'Fraunces', serif" font-size="11" letter-spacing="0.28em" fill="#18191C"
+                text-anchor="middle" font-weight="500">WEDDING BY LAMHE</text>
+              <text x="110" y="65" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.5" letter-spacing="0.32em"
+                fill="#BF1826" text-anchor="middle" font-weight="600">RAJASTHAN ATELIER</text>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Right Menu -->
+        <div class="item">
+          <ul id="menu-main-right" class="menu-main">
+            <li><a href="#sanctuaries">Sanctuaries</a></li>
+            <li><a href="#contact" class="button --primary" data-offcanvas>
+                <div class="text"><span>Let’s talk!</span></div>
+              </a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- FULL-WIDTH MEGA MENU (LUCE+SPÓSA LUXURY CAROUSEL STRIP) -->
+    <div id="destinations-mega-menu" class="mega-menu" aria-hidden="true">
+      <div class="mega-menu__container">
+        <!-- Top Utility Bar -->
+        <div class="mega-menu__top">
+          <div class="mega-menu__title-group">
+            <span class="mega-menu__eyebrow">CURATED SANCTUARIES &amp; DESTINATIONS</span>
+            <span class="mega-menu__hint">Rajasthan &bull; Arabian Coast &bull; Bespoke Retreats</span>
+          </div>
+          <div class="mega-menu__actions">
+            <a href="#sanctuaries" class="mega-menu__view-all">View All Sanctuaries &rarr;</a>
+          </div>
+        </div>
+
+        <!-- Carousel Strip with Arrows -->
+        <div class="mega-menu__carousel-wrapper">
+          <button type="button" class="mega-arrow --prev" aria-label="Previous destination" id="megaPrevBtn">
+            <svg width="18" height="32" viewBox="0 0 18 32" fill="none">
+              <path d="M15 3L3 16L15 29" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+
+          <div class="mega-menu__track" id="megaTrack">
+            <!-- 1. Udaipur -->
+            <a href="udaipur.html" class="mega-card" data-destination="udaipur">
+              <div class="mega-card__media">
+                <img src="assets/images/Taj-Lake-Palace_wbl-2.jpg" alt="Taj Lake Palace Udaipur" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Lake Palaces</span>
+                <h3 class="mega-card__title">Udaipur</h3>
+              </div>
+            </a>
+
+            <!-- 2. Jaipur -->
+            <a href="jaipur.html" class="mega-card" data-destination="jaipur">
+              <div class="mega-card__media">
+                <img src="assets/images/jaipur-royal-palace.jpg" alt="Jaipur Royal Forts &amp; Havelis" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Heritage Havelis</span>
+                <h3 class="mega-card__title">Jaipur</h3>
+              </div>
+            </a>
+
+            <!-- 3. Jodhpur -->
+            <a href="jodhpur.html" class="mega-card" data-destination="jodhpur">
+              <div class="mega-card__media">
+                <img src="assets/images/ummaid_bhawan1.jpg" alt="Jodhpur Sun Citadel" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Sun Citadel</span>
+                <h3 class="mega-card__title">Jodhpur</h3>
+              </div>
+            </a>
+
+            <!-- 4. Goa -->
+            <a href="goa.html" class="mega-card" data-destination="goa">
+              <div class="mega-card__badge">Coastal Sanctuary</div>
+              <div class="mega-card__media">
+                <img src="assets/images/goa-luxury-beach.jpg" alt="Goa Coastal Weddings" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Coastal Luxury</span>
+                <h3 class="mega-card__title">Goa</h3>
+              </div>
+            </a>
+
+            <!-- 5. Kerala -->
+            <a href="kerala.html" class="mega-card" data-destination="kerala">
+              <div class="mega-card__media">
+                <img src="assets/images/kerala-backwaters.jpg" alt="Kerala Backwater Sanctuaries" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Serene Backwaters</span>
+                <h3 class="mega-card__title">Kerala</h3>
+              </div>
+            </a>
+
+            <!-- 6. Rishikesh -->
+            <a href="rishikesh.html" class="mega-card" data-destination="rishikesh">
+              <div class="mega-card__badge">Sacred Foothills</div>
+              <div class="mega-card__media">
+                <img src="assets/images/rishikesh-himalayan-river.jpg" alt="Rishikesh Holy Ganges Wedding"
+                  loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Himalayan Riverbank</span>
+                <h3 class="mega-card__title">Rishikesh</h3>
+              </div>
+            </a>
+
+            <!-- 7. Andaman & Nicobar -->
+            <a href="andaman.html" class="mega-card" data-destination="andaman">
+              <div class="mega-card__badge">Private Island</div>
+              <div class="mega-card__media">
+                <img src="assets/images/andaman-turquoise-beach.jpg" alt="Andaman Turquoise Island Wedding"
+                  loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Island Sanctuary</span>
+                <h3 class="mega-card__title">Andaman</h3>
+              </div>
+            </a>
+
+            <!-- 8. Alibaug -->
+            <a href="alibaug.html" class="mega-card" data-destination="alibaug">
+              <div class="mega-card__badge">Villa Buyouts</div>
+              <div class="mega-card__media">
+                <img src="assets/images/alibaug-luxury-villa.jpg" alt="Alibaug Coastal Luxury Villa" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Coastal Estates</span>
+                <h3 class="mega-card__title">Alibaug</h3>
+              </div>
+            </a>
+
+            <!-- 9. Final Custom Enquiry CTA Card -->
+            <div class="mega-card --cta" data-offcanvas>
+              <div class="mega-card__cta-content">
+                <div class="mega-card__cta-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2L15 9L22 12L15 15L12 22L9 15L2 12L9 9L12 2Z" stroke="currentColor" stroke-width="1.5"
+                      stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <span class="mega-card__cta-eyebrow">Bespoke Atelier</span>
+                <h3 class="mega-card__cta-title">Dreaming of Somewhere Else?</h3>
+                <p class="mega-card__cta-desc">Explore custom destinations across India &amp; beyond with our private
+                  concierge.</p>
+                <div class="mega-card__cta-button">
+                  <span>Plan With Us</span>
+                  <span class="arrow">&rarr;</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="mega-arrow --next" aria-label="Next destination" id="megaNextBtn">
+            <svg width="18" height="32" viewBox="0 0 18 32" fill="none">
+              <path d="M3 3L15 16L3 29" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Header -->
+    <div class="container --full" data-mobile>
+      <div class="columns">
+        <div class="item">
+          <a href="#" class="brand --dark --alt" aria-label="Wedding By Lamhe Home">
+            <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="22" cy="22" r="20" stroke="#18191C" stroke-width="1.5" />
+              <path d="M15 26 L19 33 L22 28 L25 33 L29 26" stroke="#18191C" stroke-width="1.5" stroke-linecap="round" />
+              <circle cx="22" cy="17" r="3" fill="#BF1826" />
+            </svg>
+          </a>
+        </div>
+        <div class="item">
+          <div id="trigger" class="trigger" role="button" aria-label="Open Navigation">
+            <div class="trigger-item"></div>
+            <div class="trigger-item"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       FULLSCREEN MOBILE NAVIGATION
+       ========================================================================= -->
+  <div id="navigation" class="navigation">
+    <ul id="menu-mobile" class="menu-nav">
+      <li>
+        <a href="#sanctuaries" class="mobile-dest-toggle">Destinations &amp; Sanctuaries <span
+            style="font-size:0.75em; opacity:0.6;">&darr;</span></a>
+        <!-- Mobile Horizontal Swipe Strip -->
+        <div class="mobile-destinations-wrap" style="display: none;">
+          <div class="mobile-destinations-scroll">
+            <a href="udaipur.html" class="mobile-dest-card">
+              <img src="assets/images/Taj-Lake-Palace_wbl-2.jpg" alt="Udaipur">
+              <div class="overlay"></div>
+              <div class="info"><span class="tag">Mewar</span><span class="name">Udaipur</span></div>
+            </a>
+            <a href="jaipur.html" class="mobile-dest-card">
+              <img src="assets/images/jaipur-royal-palace.jpg" alt="Jaipur">
+              <div class="overlay"></div>
+              <div class="info"><span class="tag">Pink City</span><span class="name">Jaipur</span></div>
+            </a>
+            <a href="jodhpur.html" class="mobile-dest-card">
+              <img src="assets/images/ummaid_bhawan1.jpg" alt="Jodhpur">
+              <div class="overlay"></div>
+              <div class="info"><span class="tag">Sun Citadel</span><span class="name">Jodhpur</span></div>
+            </a>
+            <a href="goa.html" class="mobile-dest-card">
+              <img src="assets/images/goa-luxury-beach.jpg" alt="Goa">
+              <div class="overlay"></div>
+              <div class="info"><span class="tag">Arabian Coast</span><span class="name">Goa</span></div>
+            </a>
+            <a href="kerala.html" class="mobile-dest-card">
+              <img src="assets/images/kerala-backwaters.jpg" alt="Kerala">
+              <div class="overlay"></div>
+              <div class="info"><span class="tag">Backwaters</span><span class="name">Kerala</span></div>
+            </a>
+            <a href="rishikesh.html" class="mobile-dest-card">
+              <img src="assets/images/rishikesh-himalayan-river.jpg" alt="Rishikesh">
+              <div class="overlay"></div>
+              <div class="info"><span class="tag">Ganges</span><span class="name">Rishikesh</span></div>
+            </a>
+            <a href="andaman.html" class="mobile-dest-card">
+              <img src="assets/images/andaman-turquoise-beach.jpg" alt="Andaman">
+              <div class="overlay"></div>
+              <div class="info"><span class="tag">Turquoise Island</span><span class="name">Andaman</span></div>
+            </a>
+            <a href="alibaug.html" class="mobile-dest-card">
+              <img src="assets/images/alibaug-luxury-villa.jpg" alt="Alibaug">
+              <div class="overlay"></div>
+              <div class="info"><span class="tag">Coastal Villa</span><span class="name">Alibaug</span></div>
+            </a>
+            <div class="mobile-dest-card --cta" data-offcanvas>
+              <div class="cta-icon">&loz;</div>
+              <div class="cta-title">Custom Destination</div>
+              <div class="cta-sub">Plan With Us &rarr;</div>
+            </div>
+          </div>
+        </div>
+      </li>
+      <li><a href="#journey">The 4-Step Journey</a></li>
+      <li><a href="#quote">Our Soul &amp; Founder</a></li>
+      <li><a href="#contact" data-offcanvas>Let’s Make It Happen &rarr;</a></li>
+    </ul>
+  </div>
+
+  <!-- =========================================================================
+       1. HERO WEDDINGS (component--hero-weddings)
+       Spain Collection Expanding Polygon Clip-Path + Petals Canvas
+       ========================================================================= -->
+  <section class="component component--hero-weddings" data-component="hero-weddings">
+    <!-- Sticky Pinned Container -->
+    <div class="sticky" data-desktop>
+      <!-- Floating Petals Canvas (Section 1 only, fades out before Lake Palace expands) -->
+      <div class="canvas">
+        <canvas id="petals_canvas"></canvas>
+      </div>
+
+      <!-- Clipped Video Box: expands from polygon(42% 41%...) to full screen 100% -->
+      <div class="clip">
+        <div class="video --cover">
+          <img src="assets/images/Taj-Lake-Palace_wbl-2.jpg" alt="Taj Lake Palace Udaipur Wedding" fetchpriority="high">
+        </div>
+        <div class="overlay --20"></div>
+      </div>
+
+      <div class="container">
+        <!-- Title 1: 4 Outward-Flying Lines on Scroll -->
+        <div class="title --1 --large">
+          <span class="line line--1">Tailored Celebrations that tell</span>
+          <span class="line line--2">Your Love Story,</span>
+          <span class="line line--3">One Thoughtful</span>
+          <span class="line line--4">Detail at a Time</span>
+        </div>
+
+        <!-- Title 2: Characters scrub in over full-bleed expanded video -->
+        <div class="title --2 --large --na --white">
+          Unique and Authentic Moments, Designed Just <em><strong>for You</strong></em>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Hero Fallback -->
+    <div class="container --full" data-mobile style="padding: 6rem 1.5rem 2rem;">
+      <div class="title --1 --large" style="text-align: center; margin-bottom: 2rem;">
+        Tailored Celebrations that tell<br>
+        Your Love Story,<br>
+        One Thoughtful<br>
+        Detail at a Time
+      </div>
+      <div style="aspect-ratio: 16/10; border-radius: 4px; overflow: hidden;">
+        <img src="assets/images/Taj-Lake-Palace_wbl-2.jpg" alt="Wedding By Lamhe"
+          style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       2. SUPERTITLE WITH SCROLL SCRUB (--scrub)
+       (component--text-block-supertitle)
+       ========================================================================= -->
+  <section class="component component--text-block-supertitle" data-component="text-block-supertitle">
+    <div class="container --wide">
+      <div class="title --xxxlarge --scrub">
+        Every<br>
+        <em><strong>celebration</strong></em><br>
+        has a story.<br>
+        Every detail<br>
+        deserves a moment.
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       3. PHOTO COMPOSITION ASYMMETRIC COLLAGE
+       (component--block-photo-composition)
+       ========================================================================= -->
+  <section class="component component--block-photo-composition" data-component="block-photo-composition">
+    <div class="container --full">
+      <div class="content">
+        <!-- Item 0: Burned Frame Photo -->
+        <div class="image --burned item-0">
+          <img src="assets/images/Taj-Lake-Palace_wbl-2.jpg" alt="Exquisite Venues Rajasthan" loading="lazy">
+        </div>
+
+        <!-- Item 3: Feature Group 1 -->
+        <div class="group item-3">
+          <div class="wysiwyg --medium">Exquisite Sanctuaries</div>
+          <div class="wysiwyg --small">Set in carefully chosen Rajasthan palaces and forts, designed to make your
+            wedding a living love story.</div>
+        </div>
+
+        <!-- Item 4: Feature Group 2 -->
+        <div class="group item-4">
+          <div class="wysiwyg --medium">Signature Curation, Crafted for You</div>
+          <div class="wysiwyg --small">From hand-strung tuberose mandaps to royal Mewari banquets, our bespoke planning
+            ensures an effortless, deeply felt experience.</div>
+        </div>
+
+        <!-- Item 1: Burned Frame Photo - Nilesh & Surbhi Intimate Moment -->
+        <div class="image --burned item-1">
+          <img src="assets/images/nilesh-surbhi-intimate-moment.jpg"
+            alt="Nilesh &amp; Surbhi &mdash; Destination Wedding in Udaipur" loading="lazy">
+        </div>
+
+        <!-- Item 2: Burned Frame Photo - Nilesh & Surbhi Royal Portrait -->
+        <div class="image --burned item-2">
+          <img src="assets/images/nilesh-surbhi-udaipur-royal-portrait.jpg"
+            alt="Nilesh &amp; Surbhi &mdash; Royal Mewari Wedding in Udaipur" loading="lazy">
+        </div>
+
+        <!-- Item 5: Feature Group 3 -->
+        <div class="group item-5">
+          <div class="wysiwyg --medium">Discreet Backstage Mastery</div>
+          <div class="wysiwyg --small">Our dedicated atelier handles every intricate detail invisibly, protecting your
+            peace so you can savor every precious moment.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       4. SIMPLE TEXT BLOCK WITH SPAIN COLLECTION RED LABEL
+       (component--text-block-simple-label)
+       ========================================================================= -->
+  <section class="component component--text-block-simple-label" data-component="text-block-simple-label">
+    <div class="container --small">
+      <div class="columns">
+        <div class="item">
+          <div class="group">
+            <div class="label --red">Our secret</div>
+            <div class="wysiwyg --xlarge">
+              <p>Bringing together royal heritage, spatial artistry, and backstage mastery is not easy. Throughout
+                Rajasthan, we have built a dedicated atelier that is genuinely driven by passion, intimacy, and
+                authenticity.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       5. PINNED 4-STEP NUMBERS JOURNEY (component--block-numbers)
+       Official Spain Collection Background: #E4E2D8
+       Images Clip-Path Inset + Stacked Red Numbers in #BF1826
+       ========================================================================= -->
+  <section class="component component--block-numbers" id="journey" data-component="block-numbers">
+    <div class="sticky">
+      <div class="container --medium">
+        <div class="columns --0">
+          <!-- Left Column: Stacked Images + Giant Darken Red Number -->
+          <div class="item item-0">
+            <div class="images">
+              <div class="image --0">
+                <img src="assets/images/Bride-and-groom-showing-rings-on-engagement.png" alt="Tell Us Your Vision"
+                  loading="lazy">
+              </div>
+              <div class="image --1">
+                <img src="assets/images/The-Oberoi-Udaivilas.webp" alt="Tailor-Made Royal Planning" loading="lazy">
+              </div>
+              <div class="image --2">
+                <img src="assets/images/Indian-Wedding-Haldi-Decor-2024-683x1024.webp"
+                  alt="Seamless Backstage Execution" loading="lazy">
+              </div>
+              <div class="image --3">
+                <img src="assets/images/nilesh-surbhi-editorial-collage.webp"
+                  alt="Nilesh &amp; Surbhi — Cherish Your Living Heirlooms" loading="lazy">
+              </div>
+            </div>
+
+            <!-- Giant Darken Number in Spain Collection Red (#BF1826) -->
+            <div class="numbers">
+              <div class="number">01</div>
+            </div>
+          </div>
+
+          <!-- Right Column: Step Milestones -->
+          <div class="item item-1">
+            <div class="title --large">Your Journey Begins Here</div>
+            <div class="step-content">
+              <!-- Step 1 -->
+              <div class="step-group is-active" data-step="0">
+                <div class="wysiwyg --xlarge">Tell Us Your Vision</div>
+                <div class="wysiwyg --medium">
+                  <p>Tell us about your dream palace celebration or intimate gathering. Our founding directors are here
+                    to listen, understand, and craft an experience that reflects your unique family story.</p>
+                </div>
+                <div style="margin-top: 1.5rem;">
+                  <a href="#contact" class="button --secondary --red" data-offcanvas>
+                    <div class="text"><span>Plan With Us</span></div>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Step 2 -->
+              <div class="step-group" data-step="1">
+                <div class="wysiwyg --xlarge">Tailor-Made Royal Planning</div>
+                <div class="wysiwyg --medium">
+                  <p>Based on your narrative, we design a bespoke itinerary, selecting the most enchanting island
+                    palaces, desert citadels, private suites, and curated cultural artists.</p>
+                </div>
+                <div style="margin-top: 1.5rem;">
+                  <a href="#sanctuaries" class="button --secondary --red">
+                    <div class="text"><span>View Palaces</span></div>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Step 3 -->
+              <div class="step-group" data-step="2">
+                <div class="wysiwyg --xlarge">Seamless Backstage Execution</div>
+                <div class="wysiwyg --medium">
+                  <p>From airport welcomes to the final lakeside farewell, our production team orchestrates every minute
+                    invisibly so your family can simply live the moment with complete peace.</p>
+                </div>
+                <div style="margin-top: 1.5rem;">
+                  <a href="#contact" class="button --secondary --red" data-offcanvas>
+                    <div class="text"><span>Inquire Now</span></div>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Step 4 -->
+              <div class="step-group" data-step="3">
+                <div class="wysiwyg --xlarge">Cherish Your Living Heirlooms</div>
+                <div class="wysiwyg --medium">
+                  <p>Celebrate your vows under the desert stars and Aravali waters, surrounded by generational
+                    blessings, timeless elegance, and heirloom cinema to cherish forever.</p>
+                </div>
+                <div style="margin-top: 1.5rem;">
+                  <a href="#contact" class="button --secondary --red" data-offcanvas>
+                    <div class="text"><span>Start Today</span></div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       6. SIGNATURE RED QUOTE SECTION (component--block-quote)
+       Official Spain Collection Red Background: #BF1826
+       ========================================================================= -->
+  <section class="component component--block-quote" id="quote" data-component="block-quote">
+    <div class="container --medium">
+      <div class="label --white">Badhai Ho !</div>
+      <div class="columns">
+        <!-- Col 1: Photo -->
+        <div class="item">
+          <div class="image">
+            <img src="assets/images/IMG_E5195-scaled.jpg" alt="Founder &amp; Atelier Director" loading="lazy">
+          </div>
+        </div>
+
+        <!-- Col 2: Heartfelt Quote -->
+        <div class="item">
+          <div class="wysiwyg quote">
+            <p>I love weddings, not just for the spectacle, but for everything they bring: the joy, the fragrant
+              marigold and tuberose, the generational blessings, the families becoming one, the memories... even the
+              quiet backstage nerves! Rajasthan is a dream for weddings, with marble palaces floating on Lake Pichola
+              and desert bastions rising into starlit nights. Rajasthan is light, and light guides love. I truly believe
+              that by entrusting us with your wedding, you’ll create memories to cherish across generations.</p>
+          </div>
+        </div>
+
+        <!-- Col 3: Signature -->
+        <div class="item">
+          <div class="sign">Founder &amp; Atelier Director<br>Wedding By Lamhe</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       7. SANCTUARIES PORTAL (component--block-cards-collection-medium)
+       ========================================================================= -->
+  <section class="component component--block-cards-collection-medium" id="sanctuaries"
+    data-component="block-cards-collection-medium">
+    <div class="container --small" style="text-align: center; margin-bottom: 3.5rem;">
+      <div class="label --red">Our Sanctuaries</div>
+      <div class="title --large">Discover the true <strong>luxury</strong> of Rajasthan</div>
+      <p class="wysiwyg --medium" style="margin-top: 1rem; max-width: 620px; margin-left: auto; margin-right: auto;">
+        Every palace and fortress we curate reflects the essence of refined royal travel — authentic, memorable, and
+        deeply rooted in the soul of India.
+      </p>
+    </div>
+
+    <div class="container --large">
+      <div class="collection-grid">
+        <!-- 1. Taj Lake Palace -->
+        <article class="card --collection-medium">
+          <div class="image --cover">
+            <img src="assets/images/Taj-Lake-Palace_wbl-2.jpg" alt="Taj Lake Palace Udaipur" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-loc">Udaipur · Lake Pichola</span>
+            <h3 class="card-title">Taj Lake Palace</h3>
+            <p class="card-desc">An 18th-century pure white marble island floating serenely on Lake Pichola. Accessible
+              exclusively by private wooden boats, offering the pinnacle of seclusion.</p>
+            <div class="card-footer">
+              <span style="color: var(--muted-gray);">Capacity: <strong>Up to 250 Guests</strong></span>
+              <span style="color: var(--muted-gray);">Season: <strong>Oct – March</strong></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. The Oberoi Udaivilas -->
+        <article class="card --collection-medium">
+          <div class="image --cover">
+            <img src="assets/images/The-Oberoi-Udaivilas.webp" alt="The Oberoi Udaivilas" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-loc">Udaipur · Mewar Lawns</span>
+            <h3 class="card-title">The Oberoi Udaivilas</h3>
+            <p class="card-desc">Hand-carved stone pavilions, whispering fountains, and sweeping lakefront lawns that
+              capture the regal romance of Mewar royalty for multi-day celebrations.</p>
+            <div class="card-footer">
+              <span style="color: var(--muted-gray);">Capacity: <strong>Up to 350 Guests</strong></span>
+              <span style="color: var(--muted-gray);">Season: <strong>Sept – April</strong></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Rambagh Palace -->
+        <article class="card --collection-medium">
+          <div class="image --cover">
+            <img src="assets/images/jaipur-royal-palace.jpg" alt="Rambagh Palace Jaipur" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-loc">Jaipur · The Pink City</span>
+            <h3 class="card-title">Rambagh Palace</h3>
+            <p class="card-desc">The former primary residence of the Maharaja of Jaipur, featuring 47 acres of manicured
+              Mughal gardens, marble latticework, and historic royal ballrooms.</p>
+            <div class="card-footer">
+              <span style="color: var(--muted-gray);">Capacity: <strong>Up to 450 Guests</strong></span>
+              <span style="color: var(--muted-gray);">Season: <strong>Oct – March</strong></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Raas Devigarh -->
+        <article class="card --collection-medium">
+          <div class="image --cover">
+            <img src="assets/images/Raas-Devigarh-Udaipur-wbl-2.webp" alt="Raas Devigarh Delwara" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-loc">Delwara · Aravali Hills</span>
+            <h3 class="card-title">Raas Devigarh</h3>
+            <p class="card-desc">An 18th-century fortress palace enclosing astonishingly serene, minimalist marble
+              interiors designed for intimate, artistic and emotionally poetic celebrations.</p>
+            <div class="card-footer">
+              <span style="color: var(--muted-gray);">Capacity: <strong>Up to 200 Guests</strong></span>
+              <span style="color: var(--muted-gray);">Season: <strong>Oct – March</strong></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. Fateh Garh Palace -->
+        <article class="card --collection-medium">
+          <div class="image --cover">
+            <img src="assets/images/Fateh_Garh_wbl-2.jpg" alt="Fateh Garh Palace Udaipur" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-loc">Udaipur · Sisarma Valley</span>
+            <h3 class="card-title">Fateh Garh Palace</h3>
+            <p class="card-desc">Perched atop a 360-degree hillock overlooking the lakes and Aravali mountain range,
+              reconstructed from reclaimed heritage stone with vintage jharokhas.</p>
+            <div class="card-footer">
+              <span style="color: var(--muted-gray);">Capacity: <strong>Up to 300 Guests</strong></span>
+              <span style="color: var(--muted-gray);">Season: <strong>Oct – March</strong></span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. The Leela Palace -->
+        <article class="card --collection-medium">
+          <div class="image --cover">
+            <img src="assets/images/the-leela-palace-udaipur-wbl.jpg" alt="The Leela Palace Udaipur" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-loc">Udaipur · Lake Pichola</span>
+            <h3 class="card-title">The Leela Palace</h3>
+            <p class="card-desc">Regal Mewari grandeur sitting directly on the shoreline, celebrated for its lakeside
+              mandap ceremonies, royal banquet feasts, and opulent lakeside suites.</p>
+            <div class="card-footer">
+              <span style="color: var(--muted-gray);">Capacity: <strong>Up to 220 Guests</strong></span>
+              <span style="color: var(--muted-gray);">Season: <strong>Oct – March</strong></span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       FOOTER: CONTACT & LET'S MAKE IT HAPPEN
+       ========================================================================= -->
+  <footer class="footer" id="footer" data-component="footer">
+    <div class="container --xxxsmall">
+      <div class="text-block-center">
+        <div class="label">Contact</div>
+        <div class="title --large">Let’s make<br><strong>it happen</strong></div>
+        <div class="wysiwyg --medium">
+          <p>At Wedding By Lamhe, we believe every wedding should feel personal and unforgettable. From the first spark
+            of inspiration to the smallest detail, we take care of everything, so you and your families can simply live
+            the moments that matter most.</p>
+        </div>
+        <a href="#contact" class="button --primary" data-offcanvas>
+          <div class="text"><span>Inquire With Us</span></div>
+        </a>
+      </div>
+
+      <!-- Atelier Contact Details -->
+      <div class="footer-info">
+        <div class="footer-info-col">
+          <h5>Atelier Locations</h5>
+          <p>Lake Palace Road, Udaipur 313001, Rajasthan<br>C-Scheme, Jaipur 302001, Rajasthan, India</p>
+        </div>
+        <div class="footer-info-col">
+          <h5>Concierge Phone</h5>
+          <p><a href="tel:+917340073044">+91 73400 73044</a></p>
+          <p><a href="mailto:concierge@weddingbylamhe.com">concierge@weddingbylamhe.com</a></p>
+        </div>
+        <div class="footer-info-col">
+          <h5>Digital Archive</h5>
+          <p><a href="https://www.instagram.com/wedding_by_lamhe/" target="_blank" rel="noopener">Instagram:
+              @wedding_by_lamhe</a></p>
+          <p><a href="https://weddingbylamhe.com/" target="_blank" rel="noopener">weddingbylamhe.com</a></p>
+        </div>
+      </div>
+
+      <hr>
+
+      <!-- Bottom Badges -->
+      <div class="columns--bottom">
+        <div class="footer-badges">
+          <span>Wedding By Lamhe &middot; Est. 2019</span>
+          <span style="font-size: 0.8rem; color: rgba(255,255,255,0.4);">Rajasthan &middot; India</span>
+        </div>
+        <ul class="footer-legal">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Commission</a></li>
+          <li><a href="#">Atelier Code</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       OFFCANVAS DRAWER: BESPOKE INQUIRY FORM (SPAIN COLLECTION DATA-OFFCANVAS)
+       ========================================================================= -->
+  <div id="offcanvas" class="offcanvas" aria-hidden="true">
+    <div class="mask"></div>
+    <div class="content" data-lenis-prevent>
+      <div class="closer">Close ✕</div>
+
+      <div class="label --red">Private Inquiry</div>
+      <h3
+        style="font-family: var(--font-serif); font-size: 2.2rem; font-weight: 300; margin-bottom: 0.8rem; line-height: 1.15;">
+        Begin Your <em><strong>Celebration</strong></em>
+      </h3>
+      <p style="font-size: 0.9rem; color: var(--muted-gray); line-height: 1.65; margin-bottom: 2.2rem;">
+        Because we accept only 12 commissions annually, we advise reaching out 9–18 months prior to your wedding dates.
+      </p>
+
+      <form id="inquiryForm">
+        <div class="form-group">
+          <label for="name">Couple / Family Name *</label>
+          <input type="text" id="name" name="name" placeholder="e.g. Ananya &amp; Rohan" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" placeholder="your.name@domain.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">WhatsApp Number (with Country Code) *</label>
+          <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000" required>
+        </div>
+
+        <div class="form-group">
+          <label for="destination">Curated Destination</label>
+          <select id="destination" name="destination">
+            <option>Udaipur (Island &amp; Lake Palaces)</option>
+            <option>Jaipur (Grand Heritage Forts)</option>
+            <option>Jodhpur (Art Deco Citadel &amp; Umaid Bhawan)</option>
+            <option>Jaisalmer (Golden Dune Citadels)</option>
+            <option>Open to Recommendation</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="guests">Estimated Guest Count</label>
+          <select id="guests" name="guests">
+            <option>Intimate (Under 100 Guests)</option>
+            <option selected>Classic (100 – 250 Guests)</option>
+            <option>Grand (250 – 450 Guests)</option>
+            <option>Palatial (450+ Guests)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="notes">Vision &amp; Narrative Notes</label>
+          <textarea id="notes" name="notes" rows="3"
+            placeholder="Tell us about the atmosphere you envision, your home city, or family traditions..."></textarea>
+        </div>
+
+        <button type="submit" class="button --primary" style="width: 100%; margin-top: 1rem;">
+          <div class="text"><span>Connect via WhatsApp Concierge &rarr;</span></div>
+        </button>
+
+        <div class="form-toast"
+          style="display: none; margin-top: 1.2rem; padding: 12px; background: rgba(191,24,38,0.1); border: 1px solid var(--primary-red); color: var(--primary-red); font-size: 0.85rem; text-align: center; border-radius: 2px;">
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Spain Collection Weddings Cinematic Engine -->
+  <script src="assets/js/spaincollection.js"></script>
+
+</body>
+
+</html>

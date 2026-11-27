@@ -1,0 +1,783 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxury Destination Wedding Planner in Kerala - Wedding By Lamhe</title>
+  <meta name="description"
+    content="Curate your bespoke luxury backwater & coastal wedding in Kerala with Wedding By Lamhe. Kumarakom Lake Resort, The Leela Kovalam, Grand Hyatt Kochi & Taj Bekal.">
+  <meta name="keywords"
+    content="Luxury wedding planner Kerala, destination wedding Kerala, Kumarakom Lake Resort wedding, The Leela Kovalam wedding, backwater wedding India, Wedding By Lamhe">
+  <meta property="og:title" content="Luxury Destination Wedding in Kerala | Wedding By Lamhe">
+  <meta property="og:description"
+    content="Whispering Palms & Serene Backwaters. Bespoke Kerala celebrations curated by Wedding By Lamhe.">
+  <meta property="og:image" content="assets/images/kerala-backwaters.jpg">
+  <link rel="icon" type="image/png" href="assets/images/cropped-4.png">
+
+  <!-- Google Fonts: Fraunces (Solare) + Cormorant Garamond + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400;1,9..144,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- GSAP 3.12 + ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- Lenis Smooth Scroll CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+
+  <!-- Spain Collection Design System CSS -->
+  <link rel="stylesheet" href="assets/css/spaincollection.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header id="header" class="header" data-component="header">
+    <div class="container --medium" data-desktop>
+      <div class="columns">
+        <div class="item">
+          <ul id="menu-main-left" class="menu-main">
+            <li class="menu-item-has-children menu-item-destinations">
+              <a href="index.html#sanctuaries" class="nav-destinations-trigger" aria-haspopup="true"
+                aria-expanded="false">
+                <span>Destinations</span>
+                <svg class="nav-chevron" width="9" height="5" viewBox="0 0 9 5" fill="none">
+                  <path d="M1 1L4.5 4L8 1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </a>
+            </li>
+            <li><a href="index.html#journey">Our Journey</a></li>
+            <li><a href="index.html#quote">Our Soul</a></li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <a href="index.html" class="brand --dark --main" aria-label="Wedding By Lamhe Home">
+            <svg width="220" height="70" viewBox="0 0 220 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="110" cy="24" r="20" stroke="#18191C" stroke-width="1.2" />
+              <path d="M102 32 C102 20 118 20 118 32 Z" stroke="#18191C" stroke-width="1" fill="none" />
+              <circle cx="110" cy="19" r="2.5" fill="#BF1826" />
+              <path d="M105 25 L108 31 L110 27 L112 31 L115 25" stroke="#18191C" stroke-width="1.2"
+                stroke-linecap="round" stroke-linejoin="round" />
+              <text x="110" y="54" font-family="'Fraunces', serif" font-size="11" letter-spacing="0.28em" fill="#18191C"
+                text-anchor="middle" font-weight="500">WEDDING BY LAMHE</text>
+              <text x="110" y="65" font-family="'Plus Jakarta Sans', sans-serif" font-size="6.5" letter-spacing="0.32em"
+                fill="#BF1826" text-anchor="middle" font-weight="600">RAJASTHAN ATELIER</text>
+            </svg>
+          </a>
+        </div>
+
+        <div class="item">
+          <ul id="menu-main-right" class="menu-main">
+            <li><a href="index.html#sanctuaries">Sanctuaries</a></li>
+            <li><a href="#kerala-inquiry" class="button --primary">
+                <div class="text"><span>Let’s talk!</span></div>
+              </a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- FULL-WIDTH MEGA MENU -->
+    <div id="destinations-mega-menu" class="mega-menu" aria-hidden="true">
+      <div class="mega-menu__container">
+        <div class="mega-menu__top">
+          <div class="mega-menu__title-group">
+            <span class="mega-menu__eyebrow">CURATED SANCTUARIES &amp; DESTINATIONS</span>
+            <span class="mega-menu__hint">Rajasthan &bull; Arabian Coast &bull; Backwaters &bull; Sacred
+              Foothills</span>
+          </div>
+          <div class="mega-menu__actions">
+            <a href="index.html#sanctuaries" class="mega-menu__view-all">View All Sanctuaries &rarr;</a>
+          </div>
+        </div>
+
+        <div class="mega-menu__carousel-wrapper">
+          <button type="button" class="mega-arrow --prev" aria-label="Previous destination" id="megaPrevBtn">
+            <svg width="18" height="32" viewBox="0 0 18 32" fill="none">
+              <path d="M15 3L3 16L15 29" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+
+          <div class="mega-menu__track" id="megaTrack">
+            <!-- 1. Udaipur -->
+            <a href="udaipur.html" class="mega-card" data-destination="udaipur">
+              <div class="mega-card__media">
+                <img src="assets/images/Taj-Lake-Palace_wbl-2.jpg" alt="Taj Lake Palace Udaipur" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Lake Palaces</span>
+                <h3 class="mega-card__title">Udaipur</h3>
+              </div>
+            </a>
+
+            <!-- 2. Jaipur -->
+            <a href="jaipur.html" class="mega-card" data-destination="jaipur">
+              <div class="mega-card__media">
+                <img src="assets/images/jaipur-royal-palace.jpg" alt="Jaipur Royal Forts &amp; Havelis" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Heritage Havelis</span>
+                <h3 class="mega-card__title">Jaipur</h3>
+              </div>
+            </a>
+
+            <!-- 3. Jodhpur -->
+            <a href="jodhpur.html" class="mega-card" data-destination="jodhpur">
+              <div class="mega-card__media">
+                <img src="assets/images/ummaid_bhawan1.jpg" alt="Jodhpur Sun Citadel" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Sun Citadel</span>
+                <h3 class="mega-card__title">Jodhpur</h3>
+              </div>
+            </a>
+
+            <!-- 4. Goa -->
+            <a href="goa.html" class="mega-card" data-destination="goa">
+              <div class="mega-card__media">
+                <img src="assets/images/goa-luxury-beach.jpg" alt="Goa Coastal Weddings" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Coastal Luxury</span>
+                <h3 class="mega-card__title">Goa</h3>
+              </div>
+            </a>
+
+            <!-- 5. Kerala -->
+            <a href="kerala.html" class="mega-card" data-destination="kerala"
+              style="border: 2px solid var(--primary-red);">
+              <div class="mega-card__badge">Current Destination</div>
+              <div class="mega-card__media">
+                <img src="assets/images/kerala-backwaters.jpg" alt="Kerala Backwater Sanctuaries" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Serene Backwaters</span>
+                <h3 class="mega-card__title">Kerala</h3>
+              </div>
+            </a>
+
+            <!-- 6. Rishikesh -->
+            <a href="rishikesh.html" class="mega-card" data-destination="rishikesh">
+              <div class="mega-card__media">
+                <img src="assets/images/rishikesh-himalayan-river.jpg" alt="Rishikesh Holy Ganges Wedding"
+                  loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Himalayan Riverbank</span>
+                <h3 class="mega-card__title">Rishikesh</h3>
+              </div>
+            </a>
+
+            <!-- 7. Andaman & Nicobar -->
+            <a href="andaman.html" class="mega-card" data-destination="andaman">
+              <div class="mega-card__media">
+                <img src="assets/images/andaman-turquoise-beach.jpg" alt="Andaman Turquoise Island Wedding"
+                  loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Island Sanctuary</span>
+                <h3 class="mega-card__title">Andaman</h3>
+              </div>
+            </a>
+
+            <!-- 8. Alibaug -->
+            <a href="alibaug.html" class="mega-card" data-destination="alibaug">
+              <div class="mega-card__media">
+                <img src="assets/images/alibaug-luxury-villa.jpg" alt="Alibaug Coastal Luxury Villa" loading="lazy">
+                <div class="mega-card__gradient"></div>
+              </div>
+              <div class="mega-card__info">
+                <span class="mega-card__subtitle">Coastal Estates</span>
+                <h3 class="mega-card__title">Alibaug</h3>
+              </div>
+            </a>
+
+            <!-- 9. Custom Enquiry CTA -->
+            <div class="mega-card --cta" data-offcanvas>
+              <div class="mega-card__cta-content">
+                <div class="mega-card__cta-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2L15 9L22 12L15 15L12 22L9 15L2 12L9 9L12 2Z" stroke="currentColor" stroke-width="1.5"
+                      stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </div>
+                <span class="mega-card__cta-eyebrow">Bespoke Atelier</span>
+                <h3 class="mega-card__cta-title">Dreaming of Somewhere Else?</h3>
+                <p class="mega-card__cta-desc">Explore custom destinations across India &amp; beyond with our private
+                  concierge.</p>
+                <div class="mega-card__cta-button">
+                  <span>Plan With Us</span>
+                  <span class="arrow">&rarr;</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="mega-arrow --next" aria-label="Next destination" id="megaNextBtn">
+            <svg width="18" height="32" viewBox="0 0 18 32" fill="none">
+              <path d="M3 3L15 16L3 29" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Header -->
+    <div class="container --full" data-mobile>
+      <div class="columns">
+        <div class="item">
+          <a href="index.html" class="brand --dark --alt" aria-label="Wedding By Lamhe Home">
+            <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="22" cy="22" r="20" stroke="#18191C" stroke-width="1.5" />
+              <path d="M15 26 L19 33 L22 28 L25 33 L29 26" stroke="#18191C" stroke-width="1.5" stroke-linecap="round" />
+              <circle cx="22" cy="17" r="3" fill="#BF1826" />
+            </svg>
+          </a>
+        </div>
+        <div class="item">
+          <div id="trigger" class="trigger" role="button" aria-label="Open Navigation">
+            <div class="trigger-item"></div>
+            <div class="trigger-item"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="navigation" class="navigation">
+    <ul id="menu-mobile" class="menu-nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#sanctuaries">Destinations &amp; Palaces</a></li>
+      <li><a href="kerala.html" style="color: var(--primary-red);">&bull; Kerala Destination Guide</a></li>
+      <li><a href="index.html#journey">The 4-Step Journey</a></li>
+      <li><a href="index.html#quote">Our Soul &amp; Founder</a></li>
+      <li><a href="#kerala-inquiry">Enquire for Kerala &rarr;</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <!-- SECTION 1: HERO -->
+    <section class="dest-hero">
+      <div class="dest-hero__media">
+        <img src="assets/images/kerala-backwaters.jpg" alt="Kerala Luxury Backwaters Wedding">
+      </div>
+      <div class="dest-hero__overlay"></div>
+      <div class="container --wide">
+        <div class="dest-hero__content">
+          <div class="dest-hero__breadcrumbs">
+            <a href="index.html">Home</a>
+            <span>&bull;</span>
+            <a href="index.html#sanctuaries">Destinations</a>
+            <span>&bull;</span>
+            <span>Kerala Backwaters</span>
+          </div>
+          <h1 class="dest-hero__title">
+            Whispering Palms &amp; <em><strong>Serene Backwaters</strong></em>
+          </h1>
+          <p class="dest-hero__subtitle">
+            An intoxicating world of emerald canals, heritage Syrian Christian &amp; Nair architecture, sacred temple
+            bells, and tranquil luxury resorts across Kumarakom, Alleppey, and Kovalam.
+          </p>
+          <div class="dest-hero__actions">
+            <a href="#kerala-inquiry" class="button --primary">
+              <div class="text"><span>Plan Your Kerala Wedding &rarr;</span></div>
+            </a>
+            <a href="#venues" class="button --ghost" style="color: var(--white); border-color: rgba(255,255,255,0.3);">
+              <div class="text"><span>Explore Curated Venues</span></div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: WHY KERALA & LOGISTICS -->
+    <section class="dest-logistics">
+      <div class="container --wide">
+        <div class="dest-logistics__grid">
+          <div class="dest-logistics__narrative">
+            <span class="eyebrow">God’s Own Country</span>
+            <h2>Timeless Serenity Grounded in Sacred Greenery</h2>
+            <p>
+              In Kerala, celebrations flow with the gentle rhythm of the backwaters. Far from the high-energy rush of
+              conventional city ballrooms, a Kerala wedding invites your closest circle into a tranquil oasis of
+              lotus-strewn lagoons, fragrant sandalwood, and centuries-old wooden tharavadu courtyards.
+            </p>
+            <p>
+              From floral-draped kettuvallam (traditional wooden houseboat) processions to open-air mandaps built under
+              swaying coconut groves, Wedding By Lamhe orchestrates an experience that feels spiritually rich,
+              effortless, and deeply personal.
+            </p>
+          </div>
+
+          <div class="dest-logistics__facts">
+            <div class="fact-card">
+              <span class="fact-card__label">Best Season</span>
+              <div class="fact-card__val">Oct &ndash; March</div>
+              <p class="fact-card__hint">Crisp, balmy weather with gentle breezes and lush post-monsoon emerald scenery.
+              </p>
+            </div>
+            <div class="fact-card">
+              <span class="fact-card__label">Ideal Guest Count</span>
+              <div class="fact-card__val">100 &ndash; 250</div>
+              <p class="fact-card__hint">Ideal for intimate buyouts of secluded lakefront resorts and private Ayurvedic
+                villas.</p>
+            </div>
+            <div class="fact-card">
+              <span class="fact-card__label">Nearest Airports</span>
+              <div class="fact-card__val">COK &amp; TRV</div>
+              <p class="fact-card__hint">Cochin International Airport (COK) &amp; Trivandrum (TRV) with extensive
+                international connections.</p>
+            </div>
+            <div class="fact-card">
+              <span class="fact-card__label">Celebration Flow</span>
+              <div class="fact-card__val">3-Day Retreat</div>
+              <p class="fact-card__hint">Day 1: Houseboat Sunset &bull; Day 2: Temple Grove Mehendi &bull; Day 3: Sacred
+                Lakefront Pheras &amp; Sadhya Feast.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: CURATED VENUES -->
+    <section id="venues" class="dest-venues">
+      <div class="container --wide">
+        <div class="dest-section-header">
+          <span class="eyebrow">Curated Sanctuaries</span>
+          <h2>Premier Backwater &amp; Coastal Properties</h2>
+          <p>
+            Handpicked five-star retreats offering private lakefront acreage, authentic heritage craftsmanship, and
+            world-class culinary excellence.
+          </p>
+        </div>
+
+        <div class="dest-venues__grid">
+          <article class="venue-card">
+            <div class="venue-card__media">
+              <img src="assets/images/kerala-backwaters.jpg" alt="Kumarakom Lake Resort">
+              <span class="venue-card__location-badge">Kumarakom &bull; Vembanad Lake</span>
+            </div>
+            <div class="venue-card__body">
+              <h3 class="venue-card__name">Kumarakom Lake Resort</h3>
+              <p class="venue-card__spec">
+                Often heralded as Asia’s leading luxury resort. Features reconstructed 16th-century heritage villas, a
+                250-metre meandering pool, and direct front-row panoramic vistas over Lake Vembanad.
+              </p>
+              <div style="margin-bottom: 1.2rem; font-size: 0.85rem; color: var(--muted-gray); line-height: 1.6;">
+                <strong>Why We Love It:</strong> Prince Charles’ royal stay choice. Unrivaled for floating houseboat
+                baraats, private plunge-pool villa buyouts, and authentic Ayurvedic spa pampering.
+              </div>
+              <div class="venue-card__footer">
+                <span class="venue-card__capacity">Up to 250 Guests &bull; 65 Heritage Villas</span>
+                <a href="#kerala-inquiry" class="venue-card__action">Enquire This Venue &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="venue-card">
+            <div class="venue-card__media">
+              <img src="https://theleelaassets.com/static/webp/original/2026-02/intro-1035x600-5-0a3a87361ca8b9f8.webp"
+                alt="The Leela Kovalam">
+              <span class="venue-card__location-badge">Kovalam &bull; Cliffside Ocean</span>
+            </div>
+            <div class="venue-card__body">
+              <h3 class="venue-card__name">The Leela Kovalam, A Raviz Hotel</h3>
+              <p class="venue-card__spec">
+                Perched dramatically on a rocky promontory flanked by twin secluded beaches, offering panoramic
+                180-degree sunset views of the Arabian Sea.
+              </p>
+              <div style="margin-bottom: 1.2rem; font-size: 0.85rem; color: var(--muted-gray); line-height: 1.6;">
+                <strong>Why We Love It:</strong> Best for couples seeking dramatic coastal cliffside vows, a private
+                beachfront lawn, and grand multi-tier banqueting halls.
+              </div>
+              <div class="venue-card__footer">
+                <span class="venue-card__capacity">Up to 350 Guests &bull; 188 Rooms</span>
+                <a href="#kerala-inquiry" class="venue-card__action">Enquire This Venue &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="venue-card">
+            <div class="venue-card__media">
+              <img
+                src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TFxSQOJhwDRDs3jJkTNwpp45QWzwtsT4f_YI1fXLktdsLIuH7_FA2oRxKqjtYDr5PFkDLnAedwzg1PYrnUm1O_mmjMhoKPOHBB_hKLAPvLC-jnC3twhAfRgTnUoOi49MRociw3kA=s1360-w1360-h1020-rw"
+                alt="Grand Hyatt Kochi Bolgatty">
+              <span class="venue-card__location-badge">Kochi &bull; Bolgatty Island</span>
+            </div>
+            <div class="venue-card__body">
+              <h3 class="venue-card__name">Grand Hyatt Kochi Bolgatty</h3>
+              <p class="venue-card__spec">
+                A modern waterfront palace set on Bolgatty Island overlooking the serene backwaters of Lake Vembanad,
+                featuring South India’s premier convention ballrooms.
+              </p>
+              <div style="margin-bottom: 1.2rem; font-size: 0.85rem; color: var(--muted-gray); line-height: 1.6;">
+                <strong>Why We Love It:</strong> Perfect for grand 400+ guest NRI gatherings desiring five-star
+                international luxury combined with private yacht &amp; ferry arrivals.
+              </div>
+              <div class="venue-card__footer">
+                <span class="venue-card__capacity">Up to 500 Guests &bull; 264 Rooms</span>
+                <a href="#kerala-inquiry" class="venue-card__action">Enquire This Venue &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="venue-card">
+            <div class="venue-card__media">
+              <img
+                src="https://cdn.sanity.io/images/ocl5w36p/ihcl_prod/0109a5c9f4c9d7421c0c36c8c136bfc39a137c80-1920x930.jpg?w=1600&auto=format&dpr=2"
+                alt="Taj Bekal Resort and Spa">
+              <span class="venue-card__location-badge">Kasaragod &bull; North Kerala</span>
+            </div>
+            <div class="venue-card__body">
+              <h3 class="venue-card__name">Taj Bekal Resort &amp; Spa</h3>
+              <p class="venue-card__spec">
+                Inspired by the design of Kettuvallam houseboats, nestled amidst 26 acres of manicured gardens where the
+                meandering backwaters meet Kappil Beach.
+              </p>
+              <div style="margin-bottom: 1.2rem; font-size: 0.85rem; color: var(--muted-gray); line-height: 1.6;">
+                <strong>Why We Love It:</strong> Secluded northern sanctuary with private plunge pools, intimate
+                courtyard mandaps, and serene river kayaking for guests.
+              </div>
+              <div class="venue-card__footer">
+                <span class="venue-card__capacity">Up to 200 Guests &bull; 75 Luxury Villas</span>
+                <a href="#kerala-inquiry" class="venue-card__action">Enquire This Venue &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: REAL WEDDINGS -->
+    <section class="dest-weddings">
+      <div class="container --wide">
+        <div class="dest-section-header">
+          <span class="eyebrow">Portfolio Proof</span>
+          <h2>Sacred Backwater Stories</h2>
+          <p>
+            Thoughtfully planned around local boat tides, seasonal temple music, and hand-strung jasmine canopies.
+          </p>
+        </div>
+
+        <div class="wedding-proof">
+          <div class="wedding-proof__visuals">
+            <img src="assets/images/kerala-backwaters.jpg" alt="Nikhil and Suniti Kumarakom Wedding">
+            <span class="wedding-proof__badge">Kumarakom Lake Resort &bull; 160 Guests</span>
+          </div>
+          <div class="wedding-proof__content">
+            <span class="eyebrow">Real Celebration Story</span>
+            <h3>Nikhil &amp; Suniti — Houseboat Baraat on Vembanad</h3>
+            <p>
+              A Melbourne–Bangalore couple wanted a celebration steeped in nature and heritage. The groom’s baraat
+              arrived on a 70-foot ceremonial teak houseboat escorted by traditional boatmen chanting traditional
+              Vanchipattu songs.
+            </p>
+            <ul class="wedding-proof__highlights">
+              <li>Open-air mandap built over natural lily ponds flanked by brass vilakku oil lamps</li>
+              <li>Acoustic carnatic violin and veena serenades during the sacred saat phere</li>
+              <li>Authentic 24-dish Sadya served on fresh banana leaves with organic Kerala red rice</li>
+              <li>Handmade brass spice box favours with organic Cardamom and Wayanad Vanilla</li>
+            </ul>
+            <a href="#kerala-inquiry" class="button --ghost"
+              style="border-color: var(--primary-black); color: var(--primary-black);">
+              <div class="text"><span>Plan a Celebration Like This &rarr;</span></div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: SIGNATURE EXPERIENCES -->
+    <section class="dest-experiences">
+      <div class="container --wide">
+        <div class="dest-section-header">
+          <span class="eyebrow">Crafted Moments</span>
+          <h2>Signature WBL Kerala Experiences</h2>
+          <p>
+            Elevating your destination wedding with authentic cultural depth and sensorial luxury.
+          </p>
+        </div>
+
+        <div class="experiences-grid">
+          <div class="experience-card">
+            <span class="experience-card__num">01 / WATER PROCESSION</span>
+            <h3 class="experience-card__title">Houseboat Arrival Baraat</h3>
+            <p class="experience-card__desc">
+              Grooms arriving across misty backwaters on antique carved houseboats with live Chenda Melam percussionists
+              echoing across the lagoons.
+            </p>
+          </div>
+          <div class="experience-card">
+            <span class="experience-card__num">02 / SACRED FLORALS</span>
+            <h3 class="experience-card__title">Temple Bell &amp; Jasmine Mandaps</h3>
+            <p class="experience-card__desc">
+              Mandaps designed around antique brass temple bells, cascading white Madurai jasmine, lotus flowers, and
+              glowing coconut oil vilakkus.
+            </p>
+          </div>
+          <div class="experience-card">
+            <span class="experience-card__num">03 / FEAST OF TRADITION</span>
+            <h3 class="experience-card__title">Royal Sadhya &amp; Coastal Banquets</h3>
+            <p class="experience-card__desc">
+              A feast prepared by master Nair chefs on fresh banana leaves, paired with fresh Appams, coconut stews, and
+              grilled Karimeen pollichathu.
+            </p>
+          </div>
+          <div class="experience-card">
+            <span class="experience-card__num">04 / EVENING MAGIC</span>
+            <h3 class="experience-card__title">Lantern-Lit Lagoon Soirées</h3>
+            <p class="experience-card__desc">
+              Floating paper lanterns drifting across the dark waters while live Kathakali dancers and ambient fusion
+              sitar create an enchanting night.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: INQUIRY FORM -->
+    <section id="kerala-inquiry" class="dest-inquiry">
+      <div class="container --medium">
+        <div class="inquiry-card">
+          <div class="inquiry-card__header">
+            <span class="eyebrow">Private Atelier Consultation</span>
+            <h3>Begin Planning Your Kerala Celebration</h3>
+            <p>
+              Share your tentative dates and guest count. Our founder and South India destination director will connect
+              within 24 hours with curated resort dates and tailored planning blueprints.
+            </p>
+          </div>
+
+          <form id="keralaInquiryForm">
+            <div class="inquiry-form-grid">
+              <div class="form-group full">
+                <label for="kDest">Destination</label>
+                <input type="text" id="kDest" name="destination" value="Kerala (Backwaters &amp; Coastal Retreats)"
+                  readonly style="background-color: var(--bg-cream); font-weight: 600; cursor: not-allowed;">
+              </div>
+              <div class="form-group">
+                <label for="kName">Your Name(s) *</label>
+                <input type="text" id="kName" name="name" required placeholder="e.g. Nikhil &amp; Suniti">
+              </div>
+              <div class="form-group">
+                <label for="kPhone">WhatsApp / Phone *</label>
+                <input type="tel" id="kPhone" name="phone" required placeholder="+91 98765 43210 or international">
+              </div>
+              <div class="form-group">
+                <label for="kEmail">Email Address *</label>
+                <input type="email" id="kEmail" name="email" required placeholder="name@domain.com">
+              </div>
+              <div class="form-group">
+                <label for="kDates">Tentative Dates</label>
+                <input type="text" id="kDates" name="dates" placeholder="e.g. December 2026 / January 2027">
+              </div>
+              <div class="form-group">
+                <label for="kGuests">Estimated Guests</label>
+                <select id="kGuests" name="guests">
+                  <option value="100 - 150 Guests (Intimate Heritage Buyout)" selected>100 &ndash; 150 Guests (Heritage
+                    Buyout)</option>
+                  <option value="150 - 250 Guests (Luxury Resort Buyout)">150 &ndash; 250 Guests (Resort Buyout)
+                  </option>
+                  <option value="250 - 400 Guests (Grand Waterfront Wedding)">250 &ndash; 400 Guests (Grand Waterfront)
+                  </option>
+                  <option value="50 - 100 Guests (Micro Backwater Celebration)">50 &ndash; 100 Guests (Micro
+                    Celebration)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="kVibe">Preferred Location</label>
+                <select id="kVibe" name="vibe">
+                  <option value="Kumarakom Lake Resort (Backwater Serenity)">Kumarakom (Backwaters &amp; Lake Vembanad)
+                  </option>
+                  <option value="The Leela Kovalam (Cliffside Coastal Ocean)">Kovalam (Cliffside Oceanfront Luxury)
+                  </option>
+                  <option value="Grand Hyatt Kochi (Waterfront Island)">Kochi (Island Waterfront Palace)</option>
+                  <option value="Open to Founder's Advice">Open to Founder's Advice</option>
+                </select>
+              </div>
+              <div class="form-group full">
+                <label for="kNotes">Your Vision &amp; Special Wishes</label>
+                <textarea id="kNotes" name="notes" rows="3"
+                  placeholder="Tell us about your story, preferred traditions, or guest accommodation desires..."></textarea>
+              </div>
+              <div class="full" style="text-align: center; margin-top: 1rem;">
+                <button type="submit" class="button --primary"
+                  style="width: 100%; padding: 1.1rem; font-size: 0.85rem;">
+                  <div class="text"><span>Connect with Kerala Destination Concierge &rarr;</span></div>
+                </button>
+                <div class="form-toast"
+                  style="display: none; margin-top: 1rem; color: var(--primary-red); font-weight: 600;"></div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="footer" class="footer" data-component="footer">
+    <div class="container --wide">
+      <div class="footer__inner">
+        <div class="footer__top">
+          <div class="footer__brand-block">
+            <span class="footer__eyebrow">WEDDING BY LAMHE ATELIER</span>
+            <h2 class="footer__heading">
+              Every celebration has a story.<br>
+              <em>Every detail deserves a moment.</em>
+            </h2>
+          </div>
+          <div class="footer__contact-block">
+            <span class="footer__eyebrow">DIRECT CONCIERGE</span>
+            <a href="https://wa.me/917340073044" target="_blank" class="footer__phone">+91 73400 73044</a>
+            <a href="mailto:info@weddingbylamhe.com" class="footer__email">info@weddingbylamhe.com</a>
+          </div>
+        </div>
+
+        <div class="footer__middle">
+          <div class="footer__col">
+            <span class="footer__col-title">Sanctuaries</span>
+            <ul class="footer__links">
+              <li><a href="udaipur.html">Udaipur Palaces</a></li>
+              <li><a href="jaipur.html">Jaipur Forts</a></li>
+              <li><a href="jodhpur.html">Jodhpur Citadel</a></li>
+              <li><a href="goa.html">Goa Coastal Atelier</a></li>
+              <li><a href="kerala.html">Kerala Backwaters</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <span class="footer__col-title">The Atelier</span>
+            <ul class="footer__links">
+              <li><a href="index.html#journey">Our 4-Step Journey</a></li>
+              <li><a href="index.html#quote">Our Soul &amp; Founder</a></li>
+              <li><a href="#kerala-inquiry">Enquire for Kerala</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <span class="footer__col-title">Social &amp; Editorial</span>
+            <ul class="footer__links">
+              <li><a href="https://www.instagram.com/wedding_by_lamhe/" target="_blank" rel="noopener">Instagram &bull;
+                  @wedding_by_lamhe</a></li>
+              <li><a href="https://weddingbylamhe.com" target="_blank" rel="noopener">Official Website</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <div class="footer__legal">&copy; 2026 Wedding By Lamhe. All rights reserved. Private Luxury Wedding Planning
+            Atelier.</div>
+          <div class="footer__tagline">Rajasthan &bull; Goa &bull; Kerala &bull; Global Sanctuaries</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Offcanvas Drawer -->
+  <div id="offcanvas" class="offcanvas" aria-hidden="true">
+    <div class="mask" data-offcanvas-close></div>
+    <div class="content">
+      <div class="closer" data-offcanvas-close>&times;</div>
+      <div class="header">
+        <span class="eyebrow">BESPOKE WEDDING ENQUIRY</span>
+        <h3 class="title">Begin Your Story</h3>
+        <p class="subtitle">Connect directly with the Founder's Concierge for date availability and tailored pricing.
+        </p>
+      </div>
+      <form id="offcanvasForm">
+        <div class="form-group">
+          <label for="c_name">Your Name *</label>
+          <input type="text" id="c_name" name="name" required placeholder="e.g. Radhika &amp; Siddharth">
+        </div>
+        <div class="form-group">
+          <label for="c_email">Email Address *</label>
+          <input type="email" id="c_email" name="email" required placeholder="name@domain.com">
+        </div>
+        <div class="form-group">
+          <label for="c_phone">WhatsApp / Phone *</label>
+          <input type="tel" id="c_phone" name="phone" required placeholder="+91 98765 43210">
+        </div>
+        <div class="form-group">
+          <label for="c_dest">Destination</label>
+          <select id="c_dest" name="destination">
+            <option value="Kerala Backwaters &amp; Lagoons" selected>Kerala &mdash; Backwaters &amp; Lagoons</option>
+            <option value="Goa Beachfront &amp; Coastal Luxury">Goa &mdash; Coastal Luxury</option>
+            <option value="Udaipur Palaces (Lake Pichola)">Udaipur &mdash; Lake Pichola</option>
+            <option value="Jaipur Heritage Forts &amp; Havelis">Jaipur &mdash; Royal Forts</option>
+            <option value="Jodhpur Sun Citadel &amp; Umaid Bhawan">Jodhpur &mdash; Sun Citadel</option>
+            <option value="Custom Destination (Across India / Global)">Custom Destination (Across India / Global)
+            </option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="c_notes">Celebration Vision</label>
+          <textarea id="c_notes" name="notes" rows="3"
+            placeholder="Dates, approximate guests, or special requirements..."></textarea>
+        </div>
+        <button type="submit" class="button --primary" style="width: 100%; margin-top: 1rem;">
+          <div class="text"><span>Send via WhatsApp Concierge &rarr;</span></div>
+        </button>
+        <div class="form-toast" style="display: none; margin-top: 1rem; color: var(--primary-red); font-weight: 600;">
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="assets/js/spaincollection.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const kForm = document.getElementById('keralaInquiryForm');
+      if (kForm) {
+        kForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const name = kForm.querySelector('[name="name"]').value.trim();
+          const phone = kForm.querySelector('[name="phone"]').value.trim();
+          const email = kForm.querySelector('[name="email"]').value.trim();
+          const dates = kForm.querySelector('[name="dates"]').value.trim() || 'Flexible';
+          const guests = kForm.querySelector('[name="guests"]').value;
+          const vibe = kForm.querySelector('[name="vibe"]').value;
+          const notes = kForm.querySelector('[name="notes"]').value.trim();
+
+          const message = encodeURIComponent(
+            `Namaste Wedding By Lamhe,\n\n` +
+            `I would like to enquire about planning our luxury destination wedding in KERALA:\n\n` +
+            `• Couple / Family: ${name}\n` +
+            `• Location / Vibe: ${vibe}\n` +
+            `• Tentative Dates: ${dates}\n` +
+            `• Estimated Guests: ${guests}\n` +
+            `• Contact Phone: ${phone}\n` +
+            `• Email: ${email}\n` +
+            (notes ? `• Celebration Vision: ${notes}\n` : '') +
+            `\nLooking forward to speaking with the Founder's Concierge.`
+          );
+
+          const toast = kForm.querySelector('.form-toast');
+          if (toast) {
+            toast.style.display = 'block';
+            toast.textContent = 'Connecting with the Kerala Destination Specialist...';
+          }
+
+          setTimeout(() => {
+            window.open(`https://wa.me/917340073044?text=${message}`, '_blank');
+          }, 450);
+        });
+      }
+    });
+  </script>
+</body>
+
+</html>

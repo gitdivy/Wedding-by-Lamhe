@@ -38,88 +38,9 @@
   }
 
   /* ─────────────────────────────────────────────────
-     2. FLOATING ROSE / MARIGOLD PETALS CANVAS
-     Matching Spain Collection's #petals_canvas (Section 1 Hero Only)
+     2. FLOATING PETALS CANVAS — REMOVED
   ───────────────────────────────────────────────── */
-  function initPetals() {
-    const canvas = document.getElementById('petals_canvas');
-    if (!canvas) return;
-
-    const ctx = canvas.getContext('2d');
-    let width = canvas.width = window.innerWidth;
-    let height = canvas.height = window.innerHeight;
-
-    window.addEventListener('resize', () => {
-      width = canvas.width = window.innerWidth;
-      height = canvas.height = window.innerHeight;
-    }, { passive: true });
-
-    // Petal particle class
-    class Petal {
-      constructor() {
-        this.reset(true);
-      }
-
-      reset(initial = false) {
-        this.x = Math.random() * width;
-        this.y = initial ? Math.random() * height : -30;
-        this.size = Math.random() * 12 + 10;
-        this.speedY = Math.random() * 1.2 + 0.6;
-        this.speedX = (Math.random() - 0.5) * 0.8;
-        this.rotation = Math.random() * Math.PI * 2;
-        this.rotationSpeed = (Math.random() - 0.5) * 0.02;
-        this.flip = Math.random() * Math.PI;
-        this.flipSpeed = Math.random() * 0.03 + 0.01;
-        this.opacity = Math.random() * 0.5 + 0.35;
-        // Warm rose & marigold hues matching Spain Collection red & cream
-        this.color = Math.random() > 0.4 ? 'rgba(191, 24, 38, ' : 'rgba(212, 138, 92, ';
-      }
-
-      update() {
-        this.y += this.speedY;
-        this.x += this.speedX + Math.sin(this.y * 0.01) * 0.6;
-        this.rotation += this.rotationSpeed;
-        this.flip += this.flipSpeed;
-
-        if (this.y > height + 40 || this.x < -40 || this.x > width + 40) {
-          this.reset();
-        }
-      }
-
-      draw() {
-        ctx.save();
-        ctx.translate(this.x, this.y);
-        ctx.rotate(this.rotation);
-        ctx.scale(Math.cos(this.flip), 1);
-
-        ctx.beginPath();
-        // Organic curved petal shape
-        ctx.moveTo(0, -this.size * 0.8);
-        ctx.bezierCurveTo(this.size * 0.7, -this.size * 0.5, this.size * 0.8, this.size * 0.6, 0, this.size);
-        ctx.bezierCurveTo(-this.size * 0.8, this.size * 0.6, -this.size * 0.7, -this.size * 0.5, 0, -this.size * 0.8);
-
-        ctx.fillStyle = this.color + this.opacity + ')';
-        ctx.fill();
-        ctx.restore();
-      }
-    }
-
-    const petalCount = window.innerWidth < 768 ? 16 : 32;
-    const petals = Array.from({ length: petalCount }, () => new Petal());
-
-    function animate() {
-      // Only render when canvas is in view and visible
-      if (canvas.style.display !== 'none' && canvas.style.opacity !== '0') {
-        ctx.clearRect(0, 0, width, height);
-        for (let i = 0; i < petals.length; i++) {
-          petals[i].update();
-          petals[i].draw();
-        }
-      }
-      requestAnimationFrame(animate);
-    }
-    animate();
-  }
+  // initPetals removed per user request
 
   /* ─────────────────────────────────────────────────
      3. HEADER SCROLL DETECTION
@@ -189,29 +110,6 @@
         scrub: 1.2,
       },
     });
-
-    // 0. Petals canvas fades out early BEFORE Lake Palace image expands
-    const canvas = document.getElementById('petals_canvas');
-    if (canvas) {
-      scrubTl.to(canvas, {
-        opacity: 0,
-        duration: 0.35,
-        ease: 'power2.out',
-      }, 0);
-
-      // Section 1 Boundary Guard: strictly guarantee leaves never appear beyond Section 1
-      ScrollTrigger.create({
-        trigger: hero,
-        start: 'top top',
-        end: 'bottom bottom',
-        onLeave: () => {
-          canvas.style.display = 'none';
-        },
-        onEnterBack: () => {
-          canvas.style.display = 'block';
-        },
-      });
-    }
 
     // 1. Four lines fly outwards
     if (lines.length >= 4) {
@@ -610,7 +508,6 @@
   ───────────────────────────────────────────────── */
   function boot() {
     initLenis();
-    initPetals();
     initHeader();
     initHeroWeddings();
     initScrubTitle();

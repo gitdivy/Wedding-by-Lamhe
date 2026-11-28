@@ -2252,9 +2252,9 @@ img, video {
   }
 }
 
-/* ── Fix horizontal overflow on all screens ── */
+/* ── Fix horizontal overflow on all screens without breaking sticky ── */
 html, body {
-  overflow-x: hidden;
+  overflow-x: clip;
   max-width: 100vw;
 }
 
@@ -2489,12 +2489,12 @@ html, body {
   }
 }
 
-/* Prevent any section from causing horizontal overflow */
+/* Prevent horizontal overflow WITHOUT breaking position:sticky */
 @media (max-width: 1024px) {
   .component,
   section {
     max-width: 100vw;
-    overflow-x: hidden;
+    overflow-x: clip;
   }
 }
 
@@ -2507,5 +2507,410 @@ html, body {
     align-items: center;
     justify-content: center;
     -webkit-tap-highlight-color: transparent;
+  }
+}
+
+
+/* ═══════════════════════════════════════════════════════════════
+   SPAIN COLLECTION MOBILE EDITION — EXACT LAYOUT & SCROLL EFFECTS
+   ═══════════════════════════════════════════════════════════════ */
+
+.accent-red {
+  color: var(--primary-red) !important;
+}
+
+/* Scrub text character/word helpers (Desktop & Mobile) */
+.scrub-word {
+  display: inline-block;
+  white-space: nowrap;
+}
+.title.--scrub .char {
+  display: inline-block;
+}
+.scrub-word-p {
+  display: inline-block;
+}
+
+/* Outlined rectangular button ("Let's go!") matching Spain Collection */
+.secret-cta-wrap {
+  margin-top: 2rem;
+}
+.button.--outline-rect {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 2.2rem;
+  border: 1px solid rgba(24, 25, 28, 0.25);
+  border-radius: 3px;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--primary-black);
+  background: transparent;
+  transition: border-color .3s, background-color .3s, color .3s;
+}
+.button.--outline-rect:hover {
+  border-color: var(--primary-red);
+  background-color: var(--primary-red);
+  color: var(--white);
+}
+
+/* Desktop: hide mobile-only editorial stacks */
+@media (min-width: 901px) {
+  .mobile-editorial-stack,
+  .mobile-numbers-stack {
+    display: none !important;
+  }
+}
+
+/* ── MOBILE HERO: PART A (Editorial Intro + 4 Edge Thumbnails) & PART B (Full-Bleed Lake Palace) ── */
+@media (max-width: 1024px) {
+  .hero-mobile-wrap {
+    display: block;
+    width: 100%;
+    min-height: auto;
+    background-color: var(--bg-cream);
+  }
+
+  .hero-mobile-intro {
+    position: relative;
+    min-height: 92svh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7.5rem 2rem 5rem;
+    overflow: hidden;
+    background-color: var(--bg-cream);
+  }
+
+  .hero-mobile-intro-inner {
+    position: relative;
+    z-index: 3;
+    text-align: center;
+    max-width: 310px;
+    margin: 0 auto;
+  }
+
+  .hero-mobile-intro-title {
+    font-family: var(--font-serif);
+    font-weight: 300;
+    font-size: clamp(2.15rem, 8.8vw, 3.1rem);
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+    color: var(--primary-black);
+    margin: 0 0 1.8rem;
+  }
+  .hero-mobile-intro-title u {
+    text-decoration: underline;
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 4px;
+  }
+  .hero-mobile-intro-title em {
+    font-family: var(--font-italic);
+    font-style: italic;
+    font-weight: 400;
+  }
+
+  .hero-mobile-red-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--primary-red);
+    color: var(--white);
+    font-family: var(--font-sans);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    padding: 0.85rem 2rem;
+    border-radius: 3px;
+    text-decoration: none;
+    box-shadow: 0 10px 24px rgba(191, 24, 38, 0.25);
+  }
+
+  /* 4 Edge-Cropped Editorial Thumbnails */
+  .hero-mobile-edge {
+    position: absolute;
+    width: 22vw;
+    max-width: 96px;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    border-radius: 2px;
+    box-shadow: 0 12px 28px rgba(24, 25, 28, 0.14);
+    z-index: 1;
+    pointer-events: none;
+  }
+  .hero-mobile-edge img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .hero-mobile-edge--tl {
+    top: 24%;
+    left: -7vw;
+  }
+  .hero-mobile-edge--tr {
+    top: 20%;
+    right: -7vw;
+  }
+  .hero-mobile-edge--bl {
+    bottom: 4%;
+    left: -5vw;
+    width: 24vw;
+  }
+  .hero-mobile-edge--br {
+    bottom: 6%;
+    right: -5vw;
+    width: 24vw;
+  }
+
+  /* Part B: Full-Bleed Lake Palace Showcase */
+  .hero-mobile-showcase {
+    position: relative;
+    width: 100%;
+    min-height: 82svh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .hero-mobile-showcase img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+  }
+  .hero-mobile-showcase .hero-mobile-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to bottom,
+      rgba(24, 25, 28, 0.25) 0%,
+      rgba(24, 25, 28, 0.42) 50%,
+      rgba(24, 25, 28, 0.55) 100%
+    );
+    z-index: 1;
+  }
+  .hero-mobile-showcase-text {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 2rem 1.8rem;
+  }
+  .hero-mobile-showcase-text h2 {
+    font-family: var(--font-serif);
+    font-weight: 300;
+    font-size: clamp(2.5rem, 10.5vw, 3.8rem);
+    line-height: 1.08;
+    color: var(--white);
+    margin: 0;
+    text-shadow: 0 4px 24px rgba(0,0,0,0.35);
+  }
+  .hero-mobile-showcase-text h2 em {
+    font-family: var(--font-italic);
+    font-style: italic;
+    font-weight: 400;
+  }
+}
+
+/* ── SECTION 3 MOBILE: STICKY-STACKING EDITORIAL CARDS ── */
+@media (max-width: 900px) {
+  .component--block-photo-composition {
+    padding: 2rem 0 4rem !important;
+    overflow: visible !important;
+  }
+  .component--block-photo-composition .container.--full {
+    display: none !important;
+  }
+  .mobile-editorial-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 0 1.25rem;
+  }
+  .sc-mobile-card {
+    position: sticky;
+    top: 4.5rem;
+    background-color: var(--bg-cream);
+    padding: 2.2rem 0 2.8rem;
+    border-top: 1px solid rgba(24, 25, 28, 0.08);
+  }
+  .sc-mobile-card:first-child {
+    border-top: none;
+  }
+  .sc-mobile-card__inner {
+    text-align: center;
+    transform-origin: center top;
+    will-change: transform, opacity;
+  }
+  .sc-mobile-card__eyebrow {
+    display: block;
+    font-family: var(--font-sans);
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--primary-red);
+    margin-bottom: 0.65rem;
+  }
+  .sc-mobile-card__title {
+    font-family: var(--font-serif);
+    font-weight: 300;
+    font-size: clamp(2.1rem, 8.5vw, 3rem);
+    line-height: 1.08;
+    color: var(--primary-black);
+    margin: 0 0 1.4rem;
+  }
+  .sc-mobile-card__title em {
+    display: block;
+    font-family: var(--font-italic);
+    font-style: italic;
+    font-weight: 400;
+    color: var(--primary-red);
+  }
+  .sc-mobile-card__media {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    border-radius: 2px;
+    overflow: hidden;
+    margin-bottom: 1.35rem;
+    box-shadow: 0 16px 36px rgba(24, 25, 28, 0.14);
+  }
+  .sc-mobile-card__media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .sc-mobile-card__desc {
+    font-family: var(--font-sans);
+    font-size: 0.92rem;
+    line-height: 1.65;
+    color: var(--dark-gray);
+    max-width: 34ch;
+    margin: 0 auto;
+  }
+}
+
+/* ── SECTION 4 MOBILE: CENTERED SCRUB PARAGRAPH + BUTTON ── */
+@media (max-width: 900px) {
+  .component--text-block-simple-label {
+    text-align: center;
+    padding: 4rem 1.4rem !important;
+  }
+  .component--text-block-simple-label .group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* ── SECTION 5 MOBILE: 4-STEP NUMBERS JOURNEY CARDS (01 -> 04) ── */
+@media (max-width: 900px) {
+  .component--block-numbers {
+    padding: 4rem 1.25rem !important;
+  }
+  .component--block-numbers .sticky {
+    display: none !important;
+  }
+  .mobile-numbers-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+  }
+  .mobile-numbers-heading {
+    text-align: center;
+    margin-bottom: 0.5rem;
+  }
+  .mobile-number-card {
+    background: var(--bg-cream);
+    border-radius: 3px;
+    overflow: hidden;
+    border: 1px solid rgba(24, 25, 28, 0.08);
+    box-shadow: 0 14px 32px rgba(24, 25, 28, 0.07);
+  }
+  .mobile-number-card__media {
+    position: relative;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+  }
+  .mobile-number-card__media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .mobile-number-card__num {
+    position: absolute;
+    bottom: 0.5rem;
+    right: 1rem;
+    font-family: var(--font-serif);
+    font-size: 4.5rem;
+    font-weight: 300;
+    line-height: 0.9;
+    color: var(--primary-red);
+    text-shadow: 0 2px 14px rgba(237, 232, 222, 0.85);
+  }
+  .mobile-number-card__body {
+    padding: 1.5rem 1.35rem 1.8rem;
+  }
+  .mobile-number-card__body h3 {
+    font-family: var(--font-serif);
+    font-size: 1.45rem;
+    font-weight: 400;
+    color: var(--primary-black);
+    margin: 0 0 0.65rem;
+  }
+  .mobile-number-card__desc p {
+    font-size: 0.9rem;
+    line-height: 1.65;
+    color: var(--dark-gray);
+    margin: 0 0 1.25rem;
+  }
+}
+
+/* ── SECTION 6 & 7 & FOOTER MOBILE REFINEMENTS ── */
+@media (max-width: 900px) {
+  .component--block-quote {
+    padding: 4rem 1.4rem !important;
+  }
+  .component--block-quote .item:first-child .image {
+    aspect-ratio: 4 / 4.4;
+    max-width: 420px;
+    margin: 0 auto;
+  }
+  .component--block-quote .wysiwyg.quote {
+    font-size: 1.2rem;
+    line-height: 1.55;
+  }
+
+  .component--block-cards-collection-medium {
+    padding: 4.5rem 1.25rem !important;
+  }
+  .component--block-cards-collection-medium .title.--large strong.accent-red {
+    color: var(--primary-red);
+  }
+
+  .footer {
+    text-align: center;
+    padding: 4.5rem 1.4rem 3rem !important;
+  }
+  .footer .button.--primary {
+    background-color: var(--primary-red) !important;
+    border-color: var(--primary-red) !important;
+    color: var(--white) !important;
+    border-radius: 3px !important;
+    padding: 0.95rem 2.4rem !important;
+  }
+  .footer-info {
+    align-items: center !important;
+    text-align: center !important;
+  }
+  .footer .columns--bottom {
+    align-items: center !important;
+    justify-content: center !important;
+  }
+  .footer-legal {
+    justify-content: center !important;
   }
 }

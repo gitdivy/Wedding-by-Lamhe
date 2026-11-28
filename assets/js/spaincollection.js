@@ -156,53 +156,89 @@
   }
 
   /* ─────────────────────────────────────────────────
-     5. SUPERTITLE SCRUB ANIMATION (--scrub)
-     Characters fill smoothly as user scrolls
+     5. SUPERTITLE & PARAGRAPH SCRUB ANIMATION (--scrub / --scrub-p)
+     Characters/words illuminate smoothly as user scrolls (Desktop & Mobile)
   ───────────────────────────────────────────────── */
-  function initScrubTitle() {
-    const titles = document.querySelectorAll('.title.--scrub');
-    if (!titles.length || typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
-
-    titles.forEach(title => {
-      const words = title.innerHTML.trim().split('<br>');
-      let rebuilt = '';
-
-      words.forEach((line, lineIdx) => {
-        const spanLine = document.createElement('div');
-        spanLine.innerHTML = line;
-        const lineText = spanLine.textContent || spanLine.innerText;
-
-        const lineChars = lineText.split('').map(c =>
-          c === ' ' ? '<span class="char">&nbsp;</span>' : `<span class="char">${c}</span>`
-        ).join('');
-
-        rebuilt += lineChars + (lineIdx < words.length - 1 ? '<br>' : '');
+  function splitTextPreserveTags(rootEl) {
+    const walker = document.createTreeWalker(rootEl, NodeFilter.SHOW_TEXT, null);
+    const textNodes = [];
+    let node;
+    while ((node = walker.nextNode())) {
+      if (node.nodeValue && node.nodeValue.trim().length > 0) {
+        textNodes.push(node);
+      }
+    }
+    textNodes.forEach((txtNode) => {
+      const frag = document.createDocumentFragment();
+      const parts = txtNode.nodeValue.split(/(\s+)/);
+      parts.forEach((part) => {
+        if (!part) return;
+        if (/^\s+$/.test(part)) {
+          frag.appendChild(document.createTextNode(' '));
+        } else {
+          const wordSpan = document.createElement('span');
+          wordSpan.className = 'scrub-word';
+          for (const ch of part) {
+            const chSpan = document.createElement('span');
+            chSpan.className = 'char';
+            chSpan.textContent = ch;
+            wordSpan.appendChild(chSpan);
+          }
+          frag.appendChild(wordSpan);
+        }
       });
+      txtNode.parentNode.replaceChild(frag, txtNode);
+    });
+  }
 
-      title.innerHTML = rebuilt;
+  function initScrubTitle() {
+    if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
+
+    const titles = document.querySelectorAll('.title.--scrub');
+    titles.forEach((title) => {
+      splitTextPreserveTags(title);
       const chars = title.querySelectorAll('.char');
+      if (!chars.length) return;
 
       gsap.set(chars, {
         opacity: 0.14,
-        yPercent: -15,
-        scaleY: 1,
-        scaleX: 0.8,
-        transformOrigin: '50% 0%',
+        yPercent: -12,
         willChange: 'opacity, transform',
       });
 
       gsap.to(chars, {
         opacity: 1,
         yPercent: 0,
-        scaleY: 1,
-        scaleX: 1,
-        stagger: 0.03,
+        stagger: 0.025,
         duration: 1,
-        ease: 'back.inOut(2)',
+        ease: 'power2.out',
         scrollTrigger: {
           trigger: title,
           start: 'top 85%',
           end: 'bottom 55%',
+          scrub: true,
+        },
+      });
+    });
+
+    // Paragraph word-by-word scrub (matching Spain Collection's "Our secret" mobile & desktop reveal)
+    const paras = document.querySelectorAll('.--scrub-p');
+    paras.forEach((p) => {
+      const text = p.textContent.trim();
+      p.innerHTML = text
+        .split(/\s+/)
+        .map((w) => `<span class="scrub-word-p">${w}</span>`)
+        .join(' ');
+      const words = p.querySelectorAll('.scrub-word-p');
+      gsap.set(words, { opacity: 0.18 });
+      gsap.to(words, {
+        opacity: 1,
+        stagger: 0.04,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: p,
+          start: 'top 85%',
+          end: 'bottom 52%',
           scrub: true,
         },
       });
@@ -509,6 +545,157 @@
   }
 
   /* ─────────────────────────────────────────────────
+     11. MOBILE EDITORIAL LAYOUT & SCROLL EFFECTS
+     Replicates Spain Collection's mobile sticky-stacking & reveals
+  ───────────────────────────────────────────────── */
+  function initMobileEditorial() {
+    if (window.innerWidth > 900) return;
+
+    // A. Build mobile-only sticky-stacking cards for Section 3 (Photo Composition)
+    const photoComp = document.querySelector('.component--block-photo-composition');
+    if (photoComp && !photoComp.querySelector('.mobile-editorial-stack')) {
+      const stack = document.createElement('div');
+      stack.className = 'mobile-editorial-stack';
+      const cards = [
+        {
+          eyebrow: 'What &amp; Where',
+          title: 'Exquisite <em>Sanctuaries</em>',
+          img: 'assets/images/Fateh_Garh_wbl-2.jpg',
+          alt: 'Exquisite Venues Rajasthan',
+          desc: 'Set in carefully chosen Rajasthan palaces and forts, designed to make your wedding a living love story.'
+        },
+        {
+          eyebrow: 'Elevated Experiences',
+          title: 'Signature <em>Curation</em>',
+          img: 'assets/images/nilesh-surbhi-intimate-moment.jpg',
+          alt: 'Nilesh & Surbhi — Destination Wedding in Udaipur',
+          desc: 'From hand-strung tuberose mandaps to royal Mewari banquets, our bespoke planning ensures an effortless, deeply felt experience.'
+        },
+        {
+          eyebrow: 'Atelier Craft',
+          title: 'Backstage <em>Mastery</em>',
+          img: 'assets/images/nilesh-surbhi-udaipur-royal-portrait.jpg',
+          alt: 'Nilesh & Surbhi — Royal Mewari Wedding in Udaipur',
+          desc: 'Our dedicated atelier handles every intricate detail invisibly, protecting your peace so you can savor every precious moment.'
+        }
+      ];
+
+      stack.innerHTML = cards.map((c, idx) => `
+        <article class="sc-mobile-card" data-card-idx="${idx}">
+          <div class="sc-mobile-card__inner">
+            <span class="sc-mobile-card__eyebrow">${c.eyebrow}</span>
+            <h2 class="sc-mobile-card__title">${c.title}</h2>
+            <div class="sc-mobile-card__media">
+              <img src="${c.img}" alt="${c.alt}" loading="lazy">
+            </div>
+            <p class="sc-mobile-card__desc">${c.desc}</p>
+          </div>
+        </article>
+      `).join('');
+
+      photoComp.appendChild(stack);
+    }
+
+    // B. Build mobile-only 4-Step Numbers Cards (each step with its own image + 01..04)
+    const numbersSec = document.querySelector('.component--block-numbers');
+    if (numbersSec && !numbersSec.querySelector('.mobile-numbers-stack')) {
+      const imgs = numbersSec.querySelectorAll('.images .image img');
+      const steps = numbersSec.querySelectorAll('.step-group');
+      if (imgs.length && steps.length) {
+        const wrap = document.createElement('div');
+        wrap.className = 'mobile-numbers-stack';
+        let html = `<div class="mobile-numbers-heading"><span class="label --red">Our Process</span><h2 class="title --large">Your Journey Begins Here</h2></div>`;
+        steps.forEach((step, idx) => {
+          const imgSrc = imgs[idx] ? imgs[idx].getAttribute('src') : imgs[0].getAttribute('src');
+          const imgAlt = imgs[idx] ? imgs[idx].getAttribute('alt') : '';
+          const stepTitle = step.querySelector('.wysiwyg.--xlarge')?.innerHTML || '';
+          const stepDesc = step.querySelector('.wysiwyg.--medium')?.innerHTML || '';
+          const stepBtn = step.querySelector('.button')?.outerHTML || '';
+          html += `
+            <article class="mobile-number-card">
+              <div class="mobile-number-card__media">
+                <img src="${imgSrc}" alt="${imgAlt}" loading="lazy">
+                <div class="mobile-number-card__num">0${idx + 1}</div>
+              </div>
+              <div class="mobile-number-card__body">
+                <h3>${stepTitle}</h3>
+                <div class="mobile-number-card__desc">${stepDesc}</div>
+                <div class="mobile-number-card__cta">${stepBtn}</div>
+              </div>
+            </article>
+          `;
+        });
+        wrap.innerHTML = html;
+        numbersSec.appendChild(wrap);
+
+        // Re-bind offcanvas triggers on newly injected buttons
+        const offcanvas = document.getElementById('offcanvas');
+        if (offcanvas) {
+          wrap.querySelectorAll('[data-offcanvas]').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+              e.preventDefault();
+              offcanvas.classList.add('is-open');
+              document.body.style.overflow = 'hidden';
+            });
+          });
+        }
+      }
+    }
+
+    // C. GSAP ScrollTrigger effects on mobile
+    if (typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
+
+    // 1. Edge thumbnails parallax in mobile hero
+    const edgeTL = document.querySelector('.hero-mobile-edge--tl');
+    const edgeTR = document.querySelector('.hero-mobile-edge--tr');
+    const edgeBL = document.querySelector('.hero-mobile-edge--bl');
+    const edgeBR = document.querySelector('.hero-mobile-edge--br');
+    const intro = document.querySelector('.hero-mobile-intro');
+    if (intro) {
+      if (edgeTL) gsap.to(edgeTL, { y: -35, scrollTrigger: { trigger: intro, start: 'top top', end: 'bottom top', scrub: true } });
+      if (edgeTR) gsap.to(edgeTR, { y: -50, scrollTrigger: { trigger: intro, start: 'top top', end: 'bottom top', scrub: true } });
+      if (edgeBL) gsap.to(edgeBL, { y: -25, scrollTrigger: { trigger: intro, start: 'top top', end: 'bottom top', scrub: true } });
+      if (edgeBR) gsap.to(edgeBR, { y: -45, scrollTrigger: { trigger: intro, start: 'top top', end: 'bottom top', scrub: true } });
+    }
+
+    // 2. Sticky-stacking dim/scale effect on .sc-mobile-card (matching Spain Collection video)
+    const scCards = gsap.utils.toArray('.sc-mobile-card');
+    scCards.forEach((card, i) => {
+      if (i < scCards.length - 1) {
+        const inner = card.querySelector('.sc-mobile-card__inner');
+        if (inner) {
+          gsap.to(inner, {
+            scale: 0.94,
+            opacity: 0.45,
+            ease: 'none',
+            scrollTrigger: {
+              trigger: scCards[i + 1],
+              start: 'top 85%',
+              end: 'top 15%',
+              scrub: true,
+            },
+          });
+        }
+      }
+    });
+
+    // 3. Scroll reveal for 4-step journey cards, sanctuaries cards, and quote
+    gsap.utils.toArray('.mobile-number-card, .card.--collection-medium, .component--block-quote .item').forEach((el) => {
+      gsap.from(el, {
+        y: 30,
+        opacity: 0,
+        duration: 0.7,
+        ease: 'power2.out',
+        scrollTrigger: {
+          trigger: el,
+          start: 'top 88%',
+          once: true,
+        },
+      });
+    });
+  }
+
+  /* ─────────────────────────────────────────────────
      BOOT ENGINE
   ───────────────────────────────────────────────── */
   function boot() {
@@ -518,6 +705,7 @@
     initScrubTitle();
     initPhotoParallax();
     initBlockNumbers();
+    initMobileEditorial();
     initOffcanvas();
     initMobileMenu();
     initContactForm();

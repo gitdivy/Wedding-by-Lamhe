@@ -14,6 +14,9 @@
      1. LENIS SMOOTH SCROLL
   ───────────────────────────────────────────────── */
   function initLenis() {
+    // On mobile/tablet: use native scroll — Lenis RAF loop interferes with touch events
+    if (window.innerWidth <= 1024) return;
+
     if (typeof Lenis !== 'undefined') {
       lenis = new Lenis({
         duration: 1.45,
@@ -212,6 +215,8 @@
   function initPhotoParallax() {
     const comp = document.querySelector('.component--block-photo-composition');
     if (!comp || typeof gsap === 'undefined' || typeof ScrollTrigger === 'undefined') return;
+    // Parallax only on desktop — on mobile it creates jumpy layout
+    if (window.innerWidth <= 900) return;
 
     const item0 = comp.querySelector('.item-0');
     const item1 = comp.querySelector('.item-1');

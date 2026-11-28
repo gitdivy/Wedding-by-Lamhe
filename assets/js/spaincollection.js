@@ -679,8 +679,27 @@
       }
     });
 
-    // 3. Scroll reveal for 4-step journey cards, sanctuaries cards, and quote
-    gsap.utils.toArray('.mobile-number-card, .card.--collection-medium, .component--block-quote .item').forEach((el) => {
+    // 3. Sticky-stacking cards for Our Sanctuaries on mobile (one over the other on scroll)
+    const sanctuaryCards = gsap.utils.toArray('.component--block-cards-collection-medium .card.--collection-medium');
+    sanctuaryCards.forEach((card, i) => {
+      card.style.zIndex = String(i + 1);
+      if (i < sanctuaryCards.length - 1) {
+        gsap.to(card, {
+          scale: 0.94,
+          opacity: 0.55,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: sanctuaryCards[i + 1],
+            start: 'top 85%',
+            end: 'top 18%',
+            scrub: true,
+          },
+        });
+      }
+    });
+
+    // 4. Scroll reveal for 4-step journey cards and quote
+    gsap.utils.toArray('.mobile-number-card, .component--block-quote .item').forEach((el) => {
       gsap.from(el, {
         y: 30,
         opacity: 0,

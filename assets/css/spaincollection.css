@@ -2942,3 +2942,105 @@ html, body {
     justify-content: center !important;
   }
 }
+
+
+/* ═══════════════════════════════════════════════════════════════
+   EXPLORE MORE DESTINATIONS STRIP (Below Our Sanctuaries)
+   + DESTINATION PAGES: CURATED SANCTUARIES MOBILE CARD STACK
+   ═══════════════════════════════════════════════════════════════ */
+.sanctuaries-more {
+  margin-top: clamp(3.5rem, 6vw, 5.5rem);
+  padding-top: clamp(2.8rem, 5vw, 4rem);
+  border-top: 1px solid var(--border-light);
+  text-align: center;
+}
+.sanctuaries-more__title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  font-weight: 300;
+  color: var(--primary-black);
+  margin: 0 0 1.8rem;
+  line-height: 1.2;
+}
+.sanctuaries-more__title em {
+  font-family: var(--font-italic);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--primary-red);
+}
+.sanctuaries-more__links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  max-width: 780px;
+  margin: 0 auto 2rem;
+}
+.sanctuaries-more__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.7rem 1.25rem;
+  background-color: var(--white);
+  border: 1px solid var(--border-light);
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--primary-black);
+  text-decoration: none;
+  transition: background-color .3s, color .3s, border-color .3s, transform .25s;
+}
+.sanctuaries-more__pill span {
+  color: var(--primary-red);
+  transition: transform .25s, color .3s;
+}
+.sanctuaries-more__pill:hover {
+  background-color: var(--primary-red);
+  border-color: var(--primary-red);
+  color: var(--white);
+  transform: translateY(-2px);
+}
+.sanctuaries-more__pill:hover span {
+  color: var(--white);
+  transform: translateX(3px);
+}
+.sanctuaries-more__cta {
+  margin-top: 0.5rem;
+}
+
+/* Mobile: Sticky Card-Stacking Deck for Curated Sanctuaries on all Destination Pages */
+@media (max-width: 900px) {
+  .dest-venues {
+    padding: 4.5rem 1.25rem !important;
+    overflow: visible !important;
+  }
+  .dest-venues__grid {
+    display: flex !important;
+    flex-direction: column;
+    gap: 1.8rem;
+    padding-bottom: 1rem;
+  }
+  .dest-venues .venue-card {
+    position: sticky;
+    top: 5.2rem;
+    background-color: var(--white);
+    box-shadow: 0 -8px 28px rgba(24, 25, 28, 0.08), 0 16px 36px rgba(24, 25, 28, 0.14);
+    transform-origin: center top;
+    will-change: transform, opacity;
+  }
+  .dest-venues .venue-card:hover {
+    transform: none;
+  }
+  .dest-venues .venue-card__media {
+    aspect-ratio: 16 / 9;
+  }
+  .dest-venues .venue-card__body {
+    padding: 1.35rem 1.35rem 1.45rem;
+  }
+  .dest-venues .venue-card__spec {
+    margin-bottom: 1rem;
+  }
+}

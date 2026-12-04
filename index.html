@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -12,9 +12,15 @@
   <meta property="og:title" content="Wedding By Lamhe | Luxury Destination Wedding Atelier, Rajasthan">
   <meta property="og:description"
     content="Tailored Celebrations that tell Your Love Story, One Thoughtful Detail at a Time.">
-  <meta property="og:image" content="assets/images/Taj-Lake-Palace_wbl-2.jpg">
+  <meta property="og:image" content="https://weddingbylamhe.com/assets/images/Taj-Lake-Palace_wbl-2.jpg">
   <meta property="og:url" content="https://weddingbylamhe.com/">
   <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Wedding By Lamhe | Luxury Destination Wedding Atelier, Rajasthan">
+  <meta name="twitter:description"
+    content="Bespoke destination wedding planning in Udaipur, Jaipur, Jodhpur, Goa, Kerala, Rishikesh, Andaman & Alibaug.">
+  <meta name="twitter:image" content="https://weddingbylamhe.com/assets/images/Taj-Lake-Palace_wbl-2.jpg">
+  <link rel="canonical" href="https://weddingbylamhe.com/">
   <link rel="icon" type="image/png" href="assets/images/cropped-4.png">
 
   <!-- Google Fonts: Fraunces (Solare) + Cormorant Garamond (Italic Editorial) + Plus Jakarta Sans (Bagoss) -->
@@ -24,14 +30,114 @@
     href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,600&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400;1,9..144,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
     rel="stylesheet">
 
-  <!-- GSAP 3.12 + ScrollTrigger CDN -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <!-- GSAP 3.12 + ScrollTrigger CDN (deferred for FCP/LCP) -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <!-- Lenis Smooth Scroll CDN -->
-  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
 
   <!-- Spain Collection Weddings Design System -->
   <link rel="stylesheet" href="assets/css/spaincollection.css">
+
+  <!-- Structured Data: Organization, WebSite & FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["Organization", "EventPlanner"],
+        "@id": "https://weddingbylamhe.com/#organization",
+        "name": "Wedding By Lamhe",
+        "url": "https://weddingbylamhe.com/",
+        "logo": "https://weddingbylamhe.com/assets/images/cropped-4.png",
+        "image": "https://weddingbylamhe.com/assets/images/Taj-Lake-Palace_wbl-2.jpg",
+        "foundingDate": "2019",
+        "description": "Boutique luxury wedding planning and destination design atelier in Udaipur and Jaipur, Rajasthan, India, curating up to 12 bespoke celebrations annually across heritage palaces and coastal sanctuaries.",
+        "telephone": "+91-73400-73044",
+        "email": "concierge@weddingbylamhe.com",
+        "sameAs": [
+          "https://www.instagram.com/wedding_by_lamhe/"
+        ],
+        "areaServed": [
+          "Udaipur", "Jaipur", "Jodhpur", "Goa", "Kerala", "Rishikesh", "Andaman and Nicobar Islands", "Alibaug", "India"
+        ],
+        "address": [
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "Lake Palace Road",
+            "addressLocality": "Udaipur",
+            "postalCode": "313001",
+            "addressRegion": "Rajasthan",
+            "addressCountry": "IN"
+          },
+          {
+            "@type": "PostalAddress",
+            "streetAddress": "C-Scheme",
+            "addressLocality": "Jaipur",
+            "postalCode": "302001",
+            "addressRegion": "Rajasthan",
+            "addressCountry": "IN"
+          }
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://weddingbylamhe.com/#website",
+        "url": "https://weddingbylamhe.com/",
+        "name": "Wedding By Lamhe",
+        "publisher": {
+          "@id": "https://weddingbylamhe.com/#organization"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://weddingbylamhe.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What does Wedding By Lamhe specialize in?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Established in 2019 in Udaipur and Jaipur, Wedding By Lamhe is a boutique luxury destination wedding planner and design atelier. We handle full-service palace buyouts, bespoke mandap architecture, guest hospitality, cultural programming, and end-to-end backstage execution across India."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which destinations and palace venues does Wedding By Lamhe curate?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We curate celebrations across Udaipur (Taj Lake Palace, The Oberoi Udaivilas, The Leela Palace, Raas Devigarh), Jaipur (Rambagh Palace, Fairmont, Oberoi Rajvilas), Jodhpur (Umaid Bhawan Palace), plus Goa, Kerala, Rishikesh, Andaman Islands, and Alibaug."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How far in advance should we book Wedding By Lamhe?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Because Wedding By Lamhe accepts only 12 wedding commissions per year, we recommend reaching out 9 to 18 months prior to your target wedding dates—especially for peak Rajasthan winter palace buyouts between October and March."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the best season for a destination wedding in Rajasthan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The ideal season for a Rajasthan destination wedding in Udaipur, Jaipur, or Jodhpur is October through March, when daytime temperatures are pleasant for lakeside pheras and evenings are crisp for starlit courtyard banquets."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How can we start planning our wedding with Wedding By Lamhe?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can request a private consultation through our website inquiry drawer, email concierge@weddingbylamhe.com, or contact our Founder’s Concierge directly via phone or WhatsApp at +91 73400 73044 with your tentative dates, destination, and guest count."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 
 <body>
@@ -116,36 +222,36 @@
             <!-- 1. Udaipur -->
             <a href="udaipur.html" class="mega-card" data-destination="udaipur">
               <div class="mega-card__media">
-                <img src="assets/images/Taj-Lake-Palace_wbl-2.jpg" alt="Taj Lake Palace Udaipur" loading="lazy">
+                <img src="assets/images/Taj-Lake-Palace_wbl-2.jpg" alt="Taj Lake Palace Udaipur" loading="lazy" decoding="async">
                 <div class="mega-card__gradient"></div>
               </div>
               <div class="mega-card__info">
                 <span class="mega-card__subtitle">Lake Palaces</span>
-                <h3 class="mega-card__title">Udaipur</h3>
+                <span class="mega-card__title">Udaipur</span>
               </div>
             </a>
 
             <!-- 2. Jaipur -->
             <a href="jaipur.html" class="mega-card" data-destination="jaipur">
               <div class="mega-card__media">
-                <img src="assets/images/jaipur-royal-palace.jpg" alt="Jaipur Royal Forts &amp; Havelis" loading="lazy">
+                <img src="assets/images/jaipur-royal-palace.jpg" alt="Jaipur Royal Forts &amp; Havelis" loading="lazy" decoding="async">
                 <div class="mega-card__gradient"></div>
               </div>
               <div class="mega-card__info">
                 <span class="mega-card__subtitle">Heritage Havelis</span>
-                <h3 class="mega-card__title">Jaipur</h3>
+                <span class="mega-card__title">Jaipur</span>
               </div>
             </a>
 
             <!-- 3. Jodhpur -->
             <a href="jodhpur.html" class="mega-card" data-destination="jodhpur">
               <div class="mega-card__media">
-                <img src="assets/images/ummaid_bhawan1.jpg" alt="Jodhpur Sun Citadel" loading="lazy">
+                <img src="assets/images/ummaid_bhawan1.jpg" alt="Jodhpur Sun Citadel" loading="lazy" decoding="async">
                 <div class="mega-card__gradient"></div>
               </div>
               <div class="mega-card__info">
                 <span class="mega-card__subtitle">Sun Citadel</span>
-                <h3 class="mega-card__title">Jodhpur</h3>
+                <span class="mega-card__title">Jodhpur</span>
               </div>
             </a>
 
@@ -153,24 +259,24 @@
             <a href="goa.html" class="mega-card" data-destination="goa">
               <div class="mega-card__badge">Coastal Sanctuary</div>
               <div class="mega-card__media">
-                <img src="assets/images/goa-luxury-beach.jpg" alt="Goa Coastal Weddings" loading="lazy">
+                <img src="assets/images/goa-luxury-beach.jpg" alt="Goa Coastal Weddings" loading="lazy" decoding="async">
                 <div class="mega-card__gradient"></div>
               </div>
               <div class="mega-card__info">
                 <span class="mega-card__subtitle">Coastal Luxury</span>
-                <h3 class="mega-card__title">Goa</h3>
+                <span class="mega-card__title">Goa</span>
               </div>
             </a>
 
             <!-- 5. Kerala -->
             <a href="kerala.html" class="mega-card" data-destination="kerala">
               <div class="mega-card__media">
-                <img src="assets/images/kerala-backwaters.jpg" alt="Kerala Backwater Sanctuaries" loading="lazy">
+                <img src="assets/images/kerala-backwaters.jpg" alt="Kerala Backwater Sanctuaries" loading="lazy" decoding="async">
                 <div class="mega-card__gradient"></div>
               </div>
               <div class="mega-card__info">
                 <span class="mega-card__subtitle">Serene Backwaters</span>
-                <h3 class="mega-card__title">Kerala</h3>
+                <span class="mega-card__title">Kerala</span>
               </div>
             </a>
 
@@ -179,12 +285,12 @@
               <div class="mega-card__badge">Sacred Foothills</div>
               <div class="mega-card__media">
                 <img src="assets/images/rishikesh-himalayan-river.jpg" alt="Rishikesh Holy Ganges Wedding"
-                  loading="lazy">
+                  loading="lazy" decoding="async">
                 <div class="mega-card__gradient"></div>
               </div>
               <div class="mega-card__info">
                 <span class="mega-card__subtitle">Himalayan Riverbank</span>
-                <h3 class="mega-card__title">Rishikesh</h3>
+                <span class="mega-card__title">Rishikesh</span>
               </div>
             </a>
 
@@ -193,12 +299,12 @@
               <div class="mega-card__badge">Private Island</div>
               <div class="mega-card__media">
                 <img src="assets/images/andaman-turquoise-beach.jpg" alt="Andaman Turquoise Island Wedding"
-                  loading="lazy">
+                  loading="lazy" decoding="async">
                 <div class="mega-card__gradient"></div>
               </div>
               <div class="mega-card__info">
                 <span class="mega-card__subtitle">Island Sanctuary</span>
-                <h3 class="mega-card__title">Andaman</h3>
+                <span class="mega-card__title">Andaman</span>
               </div>
             </a>
 
@@ -206,12 +312,12 @@
             <a href="alibaug.html" class="mega-card" data-destination="alibaug">
               <div class="mega-card__badge">Villa Buyouts</div>
               <div class="mega-card__media">
-                <img src="assets/images/alibaug-luxury-villa.jpg" alt="Alibaug Coastal Luxury Villa" loading="lazy">
+                <img src="assets/images/alibaug-luxury-villa.jpg" alt="Alibaug Coastal Luxury Villa" loading="lazy" decoding="async">
                 <div class="mega-card__gradient"></div>
               </div>
               <div class="mega-card__info">
                 <span class="mega-card__subtitle">Coastal Estates</span>
-                <h3 class="mega-card__title">Alibaug</h3>
+                <span class="mega-card__title">Alibaug</span>
               </div>
             </a>
 
@@ -225,7 +331,7 @@
                   </svg>
                 </div>
                 <span class="mega-card__cta-eyebrow">Bespoke Atelier</span>
-                <h3 class="mega-card__cta-title">Dreaming of Somewhere Else?</h3>
+                <span class="mega-card__cta-title">Dreaming of Somewhere Else?</span>
                 <p class="mega-card__cta-desc">Explore custom destinations across India &amp; beyond with our private
                   concierge.</p>
                 <div class="mega-card__cta-button">
@@ -350,12 +456,12 @@
 
       <div class="container">
         <!-- Title 1: 4 Outward-Flying Lines on Scroll -->
-        <div class="title --1 --large">
+        <h1 class="title --1 --large">
           <span class="line line--1">Tailored Celebrations that tell</span>
           <span class="line line--2">Your Love Story,</span>
           <span class="line line--3">One Thoughtful</span>
           <span class="line line--4">Detail at a Time</span>
-        </div>
+        </h1>
 
         <!-- Title 2: Characters scrub in over full-bleed expanded video -->
         <div class="title --2 --large --na --white">
@@ -382,13 +488,13 @@
         </div>
 
         <div class="hero-mobile-intro-inner">
-          <h1 class="hero-mobile-intro-title">
+          <p class="hero-mobile-intro-title">
             Tailored<br>
             <u>Celebrations</u><br>
             that tell <em><span class="accent-red">Your</span></em><br>
             <em><span class="accent-red">Love Story</span></em><br>
             in <u>Rajasthan</u>
-          </h1>
+          </p>
           <a href="#contact" class="hero-mobile-red-btn" data-offcanvas>Let’s talk!</a>
         </div>
       </div>
@@ -435,7 +541,7 @@
       <div class="content">
         <!-- Item 0: Burned Frame Photo -->
         <div class="image --burned item-0">
-          <img src="assets/images/Taj-Lake-Palace_wbl-2.jpg" alt="Exquisite Venues Rajasthan" loading="lazy">
+          <img src="assets/images/Taj-Lake-Palace_wbl-2.jpg" alt="Exquisite Venues Rajasthan" loading="lazy" decoding="async">
         </div>
 
         <!-- Item 3: Feature Group 1 -->
@@ -455,13 +561,13 @@
         <!-- Item 1: Burned Frame Photo - Nilesh & Surbhi Intimate Moment -->
         <div class="image --burned item-1">
           <img src="assets/images/nilesh-surbhi-intimate-moment.jpg"
-            alt="Nilesh &amp; Surbhi &mdash; Destination Wedding in Udaipur" loading="lazy">
+            alt="Nilesh &amp; Surbhi &mdash; Destination Wedding in Udaipur" loading="lazy" decoding="async">
         </div>
 
         <!-- Item 2: Burned Frame Photo - Nilesh & Surbhi Royal Portrait -->
         <div class="image --burned item-2">
           <img src="assets/images/nilesh-surbhi-udaipur-royal-portrait.jpg"
-            alt="Nilesh &amp; Surbhi &mdash; Royal Mewari Wedding in Udaipur" loading="lazy">
+            alt="Nilesh &amp; Surbhi &mdash; Royal Mewari Wedding in Udaipur" loading="lazy" decoding="async">
         </div>
 
         <!-- Item 5: Feature Group 3 -->
@@ -512,18 +618,18 @@
             <div class="images">
               <div class="image --0">
                 <img src="assets/images/Bride-and-groom-showing-rings-on-engagement.png" alt="Tell Us Your Vision"
-                  loading="lazy">
+                  loading="lazy" decoding="async">
               </div>
               <div class="image --1">
-                <img src="assets/images/The-Oberoi-Udaivilas.webp" alt="Tailor-Made Royal Planning" loading="lazy">
+                <img src="assets/images/The-Oberoi-Udaivilas.webp" alt="Tailor-Made Royal Planning" loading="lazy" decoding="async">
               </div>
               <div class="image --2">
                 <img src="assets/images/Indian-Wedding-Haldi-Decor-2024-683x1024.webp"
-                  alt="Seamless Backstage Execution" loading="lazy">
+                  alt="Seamless Backstage Execution" loading="lazy" decoding="async">
               </div>
               <div class="image --3">
                 <img src="assets/images/nilesh-surbhi-editorial-collage.webp"
-                  alt="Nilesh &amp; Surbhi — Cherish Your Living Heirlooms" loading="lazy">
+                  alt="Nilesh &amp; Surbhi — Cherish Your Living Heirlooms" loading="lazy" decoding="async">
               </div>
             </div>
 
@@ -535,7 +641,7 @@
 
           <!-- Right Column: Step Milestones -->
           <div class="item item-1">
-            <div class="title --large">Your Journey Begins Here</div>
+            <h2 class="title --large">Your Journey Begins Here</h2>
             <div class="step-content">
               <!-- Step 1 -->
               <div class="step-group is-active" data-step="0">
@@ -610,7 +716,7 @@
         <!-- Col 1: Photo -->
         <div class="item">
           <div class="image">
-            <img src="assets/images/IMG_E5195-scaled.jpg" alt="Founder &amp; Atelier Director" loading="lazy">
+            <img src="assets/images/IMG_E5195-scaled.jpg" alt="Founder &amp; Atelier Director" loading="lazy" decoding="async">
           </div>
         </div>
 
@@ -640,7 +746,7 @@
     data-component="block-cards-collection-medium">
     <div class="container --small" style="text-align: center; margin-bottom: 3.5rem;">
       <div class="label --red">Our Sanctuaries</div>
-      <div class="title --large">Discover the true <strong class="accent-red">luxury</strong> of Rajasthan</div>
+      <h2 class="title --large">Discover the true <strong class="accent-red">luxury</strong> of Rajasthan</h2>
       <p class="wysiwyg --medium" style="margin-top: 1rem; max-width: 620px; margin-left: auto; margin-right: auto;">
         Every palace and fortress we curate reflects the essence of refined royal travel — authentic, memorable, and
         deeply rooted in the soul of India.
@@ -652,7 +758,7 @@
         <!-- 1. Taj Lake Palace -->
         <article class="card --collection-medium">
           <div class="image --cover">
-            <img src="assets/images/Taj-Lake-Palace_wbl-2.jpg" alt="Taj Lake Palace Udaipur" loading="lazy">
+            <img src="assets/images/Taj-Lake-Palace_wbl-2.jpg" alt="Taj Lake Palace Udaipur" loading="lazy" decoding="async">
           </div>
           <div class="card-body">
             <span class="card-loc">Udaipur · Lake Pichola</span>
@@ -669,7 +775,7 @@
         <!-- 2. The Oberoi Udaivilas -->
         <article class="card --collection-medium">
           <div class="image --cover">
-            <img src="assets/images/The-Oberoi-Udaivilas.webp" alt="The Oberoi Udaivilas" loading="lazy">
+            <img src="assets/images/The-Oberoi-Udaivilas.webp" alt="The Oberoi Udaivilas" loading="lazy" decoding="async">
           </div>
           <div class="card-body">
             <span class="card-loc">Udaipur · Mewar Lawns</span>
@@ -686,7 +792,7 @@
         <!-- 3. Rambagh Palace -->
         <article class="card --collection-medium">
           <div class="image --cover">
-            <img src="assets/images/jaipur-royal-palace.jpg" alt="Rambagh Palace Jaipur" loading="lazy">
+            <img src="assets/images/jaipur-royal-palace.jpg" alt="Rambagh Palace Jaipur" loading="lazy" decoding="async">
           </div>
           <div class="card-body">
             <span class="card-loc">Jaipur · The Pink City</span>
@@ -703,7 +809,7 @@
         <!-- 4. Raas Devigarh -->
         <article class="card --collection-medium">
           <div class="image --cover">
-            <img src="assets/images/Raas-Devigarh-Udaipur-wbl-2.webp" alt="Raas Devigarh Delwara" loading="lazy">
+            <img src="assets/images/Raas-Devigarh-Udaipur-wbl-2.webp" alt="Raas Devigarh Delwara" loading="lazy" decoding="async">
           </div>
           <div class="card-body">
             <span class="card-loc">Delwara · Aravali Hills</span>
@@ -720,7 +826,7 @@
         <!-- 5. Fateh Garh Palace -->
         <article class="card --collection-medium">
           <div class="image --cover">
-            <img src="assets/images/Fateh_Garh_wbl-2.jpg" alt="Fateh Garh Palace Udaipur" loading="lazy">
+            <img src="assets/images/Fateh_Garh_wbl-2.jpg" alt="Fateh Garh Palace Udaipur" loading="lazy" decoding="async">
           </div>
           <div class="card-body">
             <span class="card-loc">Udaipur · Sisarma Valley</span>
@@ -737,7 +843,7 @@
         <!-- 6. The Leela Palace -->
         <article class="card --collection-medium">
           <div class="image --cover">
-            <img src="assets/images/the-leela-palace-udaipur-wbl.jpg" alt="The Leela Palace Udaipur" loading="lazy">
+            <img src="assets/images/the-leela-palace-udaipur-wbl.jpg" alt="The Leela Palace Udaipur" loading="lazy" decoding="async">
           </div>
           <div class="card-body">
             <span class="card-loc">Udaipur · Lake Pichola</span>
@@ -755,7 +861,7 @@
       <!-- Explore More Destinations Strip -->
       <div class="sanctuaries-more">
         <div class="label --red">Explore More Destinations</div>
-        <h3 class="sanctuaries-more__title">Discover Other <em>Sanctuaries</em> Across India</h3>
+        <p class="sanctuaries-more__title">Discover Other <em>Sanctuaries</em> Across India</p>
         <div class="sanctuaries-more__links">
           <a href="udaipur.html" class="sanctuaries-more__pill">Udaipur <span>&rarr;</span></a>
           <a href="jaipur.html" class="sanctuaries-more__pill">Jaipur <span>&rarr;</span></a>
@@ -776,13 +882,47 @@
   </section>
 
   <!-- =========================================================================
+       8. DIRECT-ANSWER FAQ SECTION (AEO & GEO)
+       ========================================================================= -->
+  <section class="component component--block-faq" id="faq" data-component="block-faq">
+    <div class="container --medium">
+      <div class="faq-header">
+        <div class="label --red">Planning Clarity</div>
+        <h2 class="title --large">Frequently Asked <em>Questions</em></h2>
+      </div>
+      <div class="faq-grid">
+        <article class="faq-item">
+          <h3 class="faq-item__q">What does Wedding By Lamhe specialize in?</h3>
+          <p class="faq-item__a">Established in 2019 in Udaipur and Jaipur, Wedding By Lamhe is a boutique luxury destination wedding planner and design atelier. We handle full-service palace buyouts, bespoke mandap architecture, guest hospitality, cultural programming, and end-to-end backstage execution across India.</p>
+        </article>
+        <article class="faq-item">
+          <h3 class="faq-item__q">Which destinations and palace venues does Wedding By Lamhe curate?</h3>
+          <p class="faq-item__a">We curate celebrations across Udaipur (Taj Lake Palace, The Oberoi Udaivilas, The Leela Palace, Raas Devigarh), Jaipur (Rambagh Palace, Fairmont, Oberoi Rajvilas), Jodhpur (Umaid Bhawan Palace), plus Goa, Kerala, Rishikesh, Andaman Islands, and Alibaug.</p>
+        </article>
+        <article class="faq-item">
+          <h3 class="faq-item__q">How far in advance should we book Wedding By Lamhe?</h3>
+          <p class="faq-item__a">Because Wedding By Lamhe accepts only 12 wedding commissions per year, we recommend reaching out 9 to 18 months prior to your target wedding dates—especially for peak Rajasthan winter palace buyouts between October and March.</p>
+        </article>
+        <article class="faq-item">
+          <h3 class="faq-item__q">What is the best season for a destination wedding in Rajasthan?</h3>
+          <p class="faq-item__a">The ideal season for a Rajasthan destination wedding in Udaipur, Jaipur, or Jodhpur is October through March, when daytime temperatures are pleasant for lakeside pheras and evenings are crisp for starlit courtyard banquets.</p>
+        </article>
+        <article class="faq-item">
+          <h3 class="faq-item__q">How can we start planning our wedding with Wedding By Lamhe?</h3>
+          <p class="faq-item__a">You can request a private consultation through our website inquiry drawer, email concierge@weddingbylamhe.com, or contact our Founder’s Concierge directly via phone or WhatsApp at +91 73400 73044 with your tentative dates, destination, and guest count.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================================
        FOOTER: CONTACT & LET'S MAKE IT HAPPEN
        ========================================================================= -->
   <footer class="footer" id="footer" data-component="footer">
     <div class="container --xxxsmall">
       <div class="text-block-center">
         <div class="label">Contact</div>
-        <div class="title --large">Let’s make<br><strong class="accent-red">it happen</strong></div>
+        <h2 class="title --large">Let’s make<br><strong class="accent-red">it happen</strong></h2>
         <div class="wysiwyg --medium">
           <p>At Wedding By Lamhe, we believe every wedding should feel personal and unforgettable. From the first spark
             of inspiration to the smallest detail, we take care of everything, so you and your families can simply live
@@ -796,16 +936,16 @@
       <!-- Atelier Contact Details -->
       <div class="footer-info">
         <div class="footer-info-col">
-          <h5>Atelier Locations</h5>
+          <h3>Atelier Locations</h3>
           <p>Lake Palace Road, Udaipur 313001, Rajasthan<br>C-Scheme, Jaipur 302001, Rajasthan, India</p>
         </div>
         <div class="footer-info-col">
-          <h5>Concierge Phone</h5>
+          <h3>Concierge Phone</h3>
           <p><a href="tel:+917340073044">+91 73400 73044</a></p>
           <p><a href="mailto:concierge@weddingbylamhe.com">concierge@weddingbylamhe.com</a></p>
         </div>
         <div class="footer-info-col">
-          <h5>Digital Archive</h5>
+          <h3>Digital Archive</h3>
           <p><a href="https://www.instagram.com/wedding_by_lamhe/" target="_blank" rel="noopener">Instagram:
               @wedding_by_lamhe</a></p>
           <p><a href="https://weddingbylamhe.com/" target="_blank" rel="noopener">weddingbylamhe.com</a></p>
@@ -901,7 +1041,7 @@
   </div>
 
   <!-- Spain Collection Weddings Cinematic Engine -->
-  <script src="assets/js/spaincollection.js"></script>
+  <script defer src="assets/js/spaincollection.js"></script>
 
 </body>
 

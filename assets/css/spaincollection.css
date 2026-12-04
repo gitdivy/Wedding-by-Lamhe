@@ -3044,3 +3044,65 @@ html, body {
     margin-bottom: 1rem;
   }
 }
+
+
+/* ═══════════════════════════════════════════════════════════════
+   AEO DIRECT-ANSWER FAQ SECTION (Editorial Spain Collection Style)
+   ═══════════════════════════════════════════════════════════════ */
+.mega-card__title,
+.mega-card__cta-title {
+  display: block;
+}
+
+.component--block-faq,
+.dest-faq {
+  background-color: var(--bg-sand);
+  padding: clamp(4.5rem, 8vw, 7.5rem) 0;
+  border-top: 1px solid var(--border-light);
+}
+.faq-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto clamp(2.5rem, 4.5vw, 3.8rem);
+}
+.faq-header .title.--large {
+  color: var(--primary-black);
+  margin: 0;
+}
+.faq-grid {
+  max-width: 920px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+.faq-item {
+  background-color: var(--white);
+  border: 1px solid var(--border-light);
+  border-radius: 3px;
+  padding: 1.5rem 1.8rem;
+}
+.faq-item__q {
+  font-family: var(--font-serif);
+  font-size: clamp(1.15rem, 1.8vw, 1.4rem);
+  font-weight: 400;
+  line-height: 1.3;
+  color: var(--primary-black);
+  margin: 0 0 0.65rem;
+}
+.faq-item__a {
+  font-family: var(--font-sans);
+  font-size: 0.94rem;
+  line-height: 1.7;
+  color: var(--dark-gray);
+  margin: 0;
+}
+@media (max-width: 600px) {
+  .component--block-faq,
+  .dest-faq {
+    padding: 3.5rem 1.25rem !important;
+  }
+  .faq-item {
+    padding: 1.25rem 1.2rem;
+  }
+}

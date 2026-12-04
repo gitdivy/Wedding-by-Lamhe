@@ -1,6 +1,6 @@
-/* ============================================================
-   SPAIN COLLECTION CINEMATIC ENGINE  ·  WEDDINGS EDITION
-   Cloned from https://spaincollection.com/weddings/
+﻿/* ============================================================
+   WEDDING BY LAMHE CINEMATIC ENGINE  ·  WEDDINGS EDITION
+   Crafted for https://weddingbylamhe.com/
    GSAP 3.12.5 + ScrollTrigger + Lenis Smooth Scroll + Petals Canvas
    ============================================================ */
 
@@ -62,7 +62,7 @@
   }
 
   /* ─────────────────────────────────────────────────
-     4. HERO WEDDINGS ANIMATION (SPAIN COLLECTION JL CLASS)
+     4. HERO WEDDINGS ANIMATION (WEDDING BY LAMHE JL CLASS)
      Expanding Polygon Clip-Path + Outward 4-Line Flyout
   ───────────────────────────────────────────────── */
   function initHeroWeddings() {
@@ -221,7 +221,7 @@
       });
     });
 
-    // Paragraph word-by-word scrub (matching Spain Collection's "Our secret" mobile & desktop reveal)
+    // Paragraph word-by-word scrub (matching Wedding By Lamhe's "Our secret" mobile & desktop reveal)
     const paras = document.querySelectorAll('.--scrub-p');
     paras.forEach((p) => {
       const text = p.textContent.trim();
@@ -279,7 +279,7 @@
   }
 
   /* ─────────────────────────────────────────────────
-     7. PINNED 4-STEP NUMBERS JOURNEY (SPAIN COLLECTION OR CLASS)
+     7. PINNED 4-STEP NUMBERS JOURNEY (WEDDING BY LAMHE OR CLASS)
      Images Clip-Path Inset + Sliding Red Numbers
   ───────────────────────────────────────────────── */
   function initBlockNumbers() {
@@ -434,7 +434,7 @@
   }
 
   /* ─────────────────────────────────────────────────
-     10. DESTINATIONS MEGA MENU (LUCE+SPÓSA CAROUSEL STRIP)
+     10. DESTINATIONS MEGA MENU (WBL Editorial CAROUSEL STRIP)
   ───────────────────────────────────────────────── */
   function initMegaMenu() {
     const trigger = document.querySelector('.nav-destinations-trigger');
@@ -546,7 +546,7 @@
 
   /* ─────────────────────────────────────────────────
      11. MOBILE EDITORIAL LAYOUT & SCROLL EFFECTS
-     Replicates Spain Collection's mobile sticky-stacking & reveals
+     Replicates Wedding By Lamhe's mobile sticky-stacking & reveals
   ───────────────────────────────────────────────── */
   function initMobileEditorial() {
     if (window.innerWidth > 900) return;
@@ -658,7 +658,7 @@
       if (edgeBR) gsap.to(edgeBR, { y: -45, scrollTrigger: { trigger: intro, start: 'top top', end: 'bottom top', scrub: true } });
     }
 
-    // 2. Sticky-stacking dim/scale effect on .sc-mobile-card (matching Spain Collection video)
+    // 2. Sticky-stacking dim/scale effect on .sc-mobile-card (matching Wedding By Lamhe video)
     const scCards = gsap.utils.toArray('.sc-mobile-card');
     scCards.forEach((card, i) => {
       if (i < scCards.length - 1) {

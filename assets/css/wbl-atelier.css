@@ -1,18 +1,18 @@
-/* ==========================================================================
-   SPAIN COLLECTION DESIGN SYSTEM  ·  WEDDINGS EDITORIAL EDITION
-   Cloned from https://spaincollection.com/weddings/
+﻿/* ==========================================================================
+   WEDDING BY LAMHE DESIGN SYSTEM  ·  WEDDINGS EDITORIAL EDITION
+   Crafted for https://weddingbylamhe.com/
    Exact Color Palette, Typography Scale, and Cinematic Scroll Animations
    ========================================================================== */
 
-/* ── DESIGN TOKENS (SPAIN COLLECTION OFFICIAL COLOR PALETTE) ── */
+/* ── DESIGN TOKENS (WEDDING BY LAMHE OFFICIAL COLOR PALETTE) ── */
 :root {
-  --primary-red:    #BF1826;      /* Official Spain Collection Red (used 54+ times) */
+  --primary-red:    #BF1826;      /* Official Wedding By Lamhe Red (used 54+ times) */
   --primary-red-hover: #9E121E;
-  --primary-black:  #18191C;      /* Official Spain Collection Ink Black */
+  --primary-black:  #18191C;      /* Official Wedding By Lamhe Ink Black */
   --black:          #000000;
   --white:          #FFFFFF;
-  --bg-cream:       #EDE8DE;      /* Official Spain Collection Warm Editorial Cream */
-  --bg-sand:        #E4E2D8;      /* Official Spain Collection Sand for Block-Numbers */
+  --bg-cream:       #EDE8DE;      /* Official Wedding By Lamhe Warm Editorial Cream */
+  --bg-sand:        #E4E2D8;      /* Official Wedding By Lamhe Sand for Block-Numbers */
   --bg-light:       #F9F8F1;      /* Light Off-White Canvas */
   --muted-gray:     #858585;      /* Official Body Muted Gray */
   --dark-gray:      #333333;
@@ -216,7 +216,7 @@ img, video {
   color: var(--white);
 }
 
-/* ── BUTTONS (SPAIN COLLECTION CAPSULES) ── */
+/* ── BUTTONS (WEDDING BY LAMHE CAPSULES) ── */
 .button {
   display: inline-flex;
   align-items: center;
@@ -264,7 +264,7 @@ img, video {
 }
 
 /* ═══════════════════════════════════════════════════════════
-   HEADER (Spain Collection 3-Column Split)
+   HEADER (Wedding By Lamhe 3-Column Split)
    ════════════════════════════════════════════════════════════ */
 .header {
   position: fixed;
@@ -323,7 +323,7 @@ img, video {
 .menu-item-has-children { position: static; } /* Full width mega menu aligns to header */
 
 /* ─────────────────────────────────────────────────────────────
-   LUCE+SPÓSA LUXURY DESTINATIONS MEGA MENU
+   WBL Editorial LUXURY DESTINATIONS MEGA MENU
    Full-width horizontal carousel strip with editorial portrait cards
    ───────────────────────────────────────────────────────────── */
 .nav-destinations-trigger {
@@ -827,12 +827,12 @@ img, video {
 
 /* ═══════════════════════════════════════════════════════════
    1. HERO WEDDINGS (component--hero-weddings)
-   The Signature Spain Collection Expanding Polygon Video Scroll
+   The Signature Wedding By Lamhe Expanding Polygon Video Scroll
    ════════════════════════════════════════════════════════════ */
 .component--hero-weddings {
   position: relative;
   width: 100%;
-  height: 300vh; /* 300vh scrub distance matching Spain Collection */
+  height: 300vh; /* 300vh scrub distance matching Wedding By Lamhe */
   background-color: var(--bg-cream);
   overflow: initial;
 }
@@ -1209,7 +1209,7 @@ img, video {
 
 /* ═══════════════════════════════════════════════════════════
    6. SIGNATURE RED QUOTE (component--block-quote)
-   Background: #BF1826 (Spain Collection Red!)
+   Background: #BF1826 (Wedding By Lamhe Red!)
    ════════════════════════════════════════════════════════════ */
 .component--block-quote {
   background-color: var(--primary-red); /* Official #BF1826 */
@@ -1337,7 +1337,7 @@ img, video {
 }
 
 /* ═══════════════════════════════════════════════════════════
-   FOOTER (Matching Spain Collection)
+   FOOTER (Matching Wedding By Lamhe)
    ════════════════════════════════════════════════════════════ */
 .footer {
   background-color: var(--primary-black);
@@ -1500,7 +1500,7 @@ img, video {
 
 /* ═══════════════════════════════════════════════════════════
    DESTINATION DETAIL PAGE SYSTEM (e.g. /destinations/goa)
-   Editorial layout matching Spain Collection luxury design
+   Editorial layout matching Wedding By Lamhe luxury design
    ════════════════════════════════════════════════════════════ */
 
 /* 1. Destination Editorial Hero */
@@ -2512,7 +2512,7 @@ html, body {
 
 
 /* ═══════════════════════════════════════════════════════════════
-   SPAIN COLLECTION MOBILE EDITION — EXACT LAYOUT & SCROLL EFFECTS
+   WEDDING BY LAMHE MOBILE EDITION — EXACT LAYOUT & SCROLL EFFECTS
    ═══════════════════════════════════════════════════════════════ */
 
 .accent-red {
@@ -2531,7 +2531,7 @@ html, body {
   display: inline-block;
 }
 
-/* Outlined rectangular button ("Let's go!") matching Spain Collection */
+/* Outlined rectangular button ("Let's go!") matching Wedding By Lamhe */
 .secret-cta-wrap {
   margin-top: 2rem;
 }
@@ -3047,7 +3047,7 @@ html, body {
 
 
 /* ═══════════════════════════════════════════════════════════════
-   AEO DIRECT-ANSWER FAQ SECTION (Editorial Spain Collection Style)
+   AEO DIRECT-ANSWER FAQ SECTION (Editorial Wedding By Lamhe Style)
    ═══════════════════════════════════════════════════════════════ */
 .mega-card__title,
 .mega-card__cta-title {

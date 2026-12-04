@@ -1,6 +1,6 @@
-/* ============================================================
+﻿/* ============================================================
    WEDDING BY LAMHE  ·  CINEMATIC ENGINE  v3.0
-   Spain Collection + Austo Entertainment Level Interactivity
+   Wedding By Lamhe + Austo Entertainment Level Interactivity
    GSAP 3.12.5 + ScrollTrigger + Lenis Smooth Scroll
    ============================================================ */
 'use strict';
@@ -286,7 +286,7 @@
 
   /* ─────────────────────────────────────────────────
      9. HORIZONTAL SCROLL STORY GALLERY
-     Spain Collection–inspired pinned track
+     Wedding By Lamhe–inspired pinned track
   ───────────────────────────────────────────────── */
   function initHorizontalGallery() {
     const pinWrap = document.getElementById('sgPinWrap');

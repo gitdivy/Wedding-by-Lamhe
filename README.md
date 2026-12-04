@@ -1,4 +1,4 @@
-# Wedding By Lamhe — Luxury Wedding Planning & Destination Management
+﻿# Wedding By Lamhe — Luxury Wedding Planning & Destination Management
 
 Official website and digital brand atelier for **Wedding By Lamhe**, a boutique luxury wedding planning and destination management house headquartered in Rajasthan, India.
 
@@ -9,9 +9,9 @@ Official website and digital brand atelier for **Wedding By Lamhe**, a boutique 
 - **Specialization:** Curated multi-day destination weddings across Rajasthan (Udaipur, Jaipur, Jodhpur), coastal sanctuaries (Goa, Kerala, Alibaug), and sacred retreats (Rishikesh, Andaman Islands).
 
 ## Design System & Experience
-- **Aesthetic:** Editorial luxury inspired by Spain Collection & Vogue Weddings.
+- **Aesthetic:** Editorial luxury inspired by Wedding By Lamhe & Vogue Weddings.
 - **Typography:** Fraunces (Solare) & Cormorant Garamond paired with Plus Jakarta Sans.
-- **Interactions:** GSAP 3.12 + ScrollTrigger, Lenis smooth scrolling, LUCE+SPÓSA inspired horizontal destination mega menu, and WhatsApp Concierge integration.
+- **Interactions:** GSAP 3.12 + ScrollTrigger, Lenis smooth scrolling, WBL Editorial inspired horizontal destination mega menu, and WhatsApp Concierge integration.
 - **Architecture:** Zero-dependency static architecture optimized for instant loading, high-conversion inquiry flow, and seamless hosting (GitHub Pages, Netlify, or Vercel).
 
 ## Project Structure
@@ -29,10 +29,10 @@ wedding-by-lamhe-website/
 ├── destinations/                  # Canonical subfolder routing mirrors
 ├── assets/
 │   ├── css/
-│   │   ├── spaincollection.css    # Primary luxury editorial design system
+│   │   ├── wbl-atelier.css    # Primary luxury editorial design system
 │   │   └── style.css              # Typography & layout tokens
 │   ├── js/
-│   │   ├── spaincollection.js     # GSAP, Lenis, and mega menu controller
+│   │   ├── wbl-atelier.js     # GSAP, Lenis, and mega menu controller
 │   │   ├── gsap.min.js
 │   │   └── ScrollTrigger.min.js
 │   └── images/                    # Local high-res verified architectural & client photography

@@ -3106,3 +3106,74 @@ html, body {
     padding: 1.25rem 1.2rem;
   }
 }
+
+
+/* ═══════════════════════════════════════════════════════════════
+   CSS REPLACEMENTS FOR INLINE STYLES & SEMANTIC UNDERLINE
+   ═══════════════════════════════════════════════════════════════ */
+.hero-underline {
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+}
+.mobile-dest-arrow {
+  font-size: 0.75em;
+  opacity: 0.6;
+}
+.mobile-destinations-wrap.is-hidden {
+  display: none;
+}
+.step-cta-wrap {
+  margin-top: 1.5rem;
+}
+.sanctuaries-intro {
+  text-align: center;
+  margin-bottom: 3.5rem;
+}
+.sanctuaries-intro__sub {
+  margin-top: 1rem;
+  max-width: 620px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.card-meta-muted {
+  color: var(--muted-gray);
+}
+.footer-loc-badge {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.4);
+}
+.offcanvas-title {
+  font-family: var(--font-serif);
+  font-size: 2.2rem;
+  font-weight: 300;
+  margin-bottom: 0.8rem;
+  line-height: 1.15;
+}
+.offcanvas-subtitle {
+  font-size: 0.9rem;
+  color: var(--muted-gray);
+  line-height: 1.65;
+  margin-bottom: 2.2rem;
+}
+.offcanvas-submit-btn {
+  width: 100%;
+  margin-top: 1rem;
+}
+.form-toast {
+  display: none;
+  margin-top: 1.2rem;
+  padding: 12px;
+  background: rgba(191, 24, 38, 0.1);
+  border: 1px solid var(--primary-red);
+  color: var(--primary-red);
+  font-size: 0.85rem;
+  text-align: center;
+  border-radius: 2px;
+}
+.email-concierge-btn {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}

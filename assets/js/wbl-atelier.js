@@ -1,4 +1,4 @@
-﻿/* ============================================================
+/* ============================================================
    WEDDING BY LAMHE CINEMATIC ENGINE  ·  WEDDINGS EDITION
    Crafted for https://weddingbylamhe.com/
    GSAP 3.12.5 + ScrollTrigger + Lenis Smooth Scroll + Petals Canvas

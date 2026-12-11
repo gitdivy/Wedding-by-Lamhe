@@ -1,45 +1,34 @@
-# robots.txt for Wedding By Lamhe (https://weddingbylamhe.com)
-# Allow all standard search crawlers and AI search/citation crawlers
+# robots.txt for Wedding By Lamhe (https://wedding-by-lamhe.vercel.app)
 
 User-agent: *
 Allow: /
-Disallow: /destinations/
 
 User-agent: Googlebot
 Allow: /
-Disallow: /destinations/
 
 User-agent: Bingbot
 Allow: /
-Disallow: /destinations/
 
 User-agent: OAI-SearchBot
 Allow: /
-Disallow: /destinations/
 
 User-agent: GPTBot
 Allow: /
-Disallow: /destinations/
 
 User-agent: ChatGPT-User
 Allow: /
-Disallow: /destinations/
 
 User-agent: PerplexityBot
 Allow: /
-Disallow: /destinations/
 
 User-agent: ClaudeBot
 Allow: /
-Disallow: /destinations/
 
 User-agent: Google-Extended
 Allow: /
-Disallow: /destinations/
 
 User-agent: Applebot-Extended
 Allow: /
-Disallow: /destinations/
 
-Sitemap: https://weddingbylamhe.com/sitemap.xml
-LLMs-Txt: https://weddingbylamhe.com/llms.txt
+Sitemap: https://wedding-by-lamhe.vercel.app/sitemap.xml
+LLMs-Txt: https://wedding-by-lamhe.vercel.app/llms.txt

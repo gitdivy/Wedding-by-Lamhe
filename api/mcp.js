@@ -9,22 +9,49 @@ const DESTINATIONS = [
   { name: 'Alibaug', url: 'https://weddingbylamhe.com/alibaug.html', season: 'Oct - May', airport: 'BOM + Mandwa Jetty', venues: ['The Mansion House', 'Radisson Blu Resort & Spa Alibaug', 'Bohemyan Blue Stay', 'Private Beachfront Estates'] },
 ];
 
+function sanitize(val, maxLen) {
+  return String(val || '')
+    .replace(/[<>]/g, '')
+    .replace(/[\u0000-\u001F\u007F]/g, ' ')
+    .trim()
+    .slice(0, maxLen);
+}
+
 export default async function handler(req, res) {
+  res.setHeader('X-Content-Type-Options', 'nosniff');
+  res.setHeader('Cache-Control', 'no-store');
   res.setHeader('Access-Control-Allow-Origin', '*');
   res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
   res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+
   if (req.method === 'OPTIONS') return res.status(204).end();
 
   if (req.method === 'GET') {
     return res.status(200).json({
       name: 'wedding-by-lamhe',
       version: '1.0.0',
+      founder: 'Nishchay Soni',
       destinations: DESTINATIONS,
       contact: { phone: '+91 734 007 9044', email: 'weddingsbylamhe@gmail.com', url: 'https://weddingbylamhe.com/contact.html' },
     });
   }
 
-  const body = typeof req.body === 'string' ? JSON.parse(req.body || '{}') : (req.body || {});
+  if (req.method !== 'POST') {
+    return res.status(405).json({ error: 'Method Not Allowed' });
+  }
+
+  let body = {};
+  try {
+    if (typeof req.body === 'string') {
+      if (req.body.length > 16384) return res.status(413).json({ error: 'Payload too large' });
+      body = JSON.parse(req.body || '{}');
+    } else if (req.body && typeof req.body === 'object') {
+      body = req.body;
+    }
+  } catch {
+    return res.status(400).json({ jsonrpc: '2.0', id: null, error: { code: -32700, message: 'Parse error' } });
+  }
+
   const { id = null, method, params = {} } = body;
 
   if (method === 'initialize') {
@@ -52,7 +79,7 @@ export default async function handler(req, res) {
           },
           {
             name: 'submit_wedding_inquiry',
-            description: 'Return WhatsApp and email concierge dispatch details for a wedding inquiry.',
+            description: 'Validate and return concierge dispatch details for a wedding inquiry.',
             inputSchema: {
               type: 'object',
               required: ['name', 'email', 'phone'],
@@ -72,10 +99,11 @@ export default async function handler(req, res) {
   }
 
   if (method === 'tools/call') {
-    const toolName = params.name;
-    const args = params.arguments || {};
+    const toolName = sanitize(params.name, 64);
+    const args = params.arguments && typeof params.arguments === 'object' ? params.arguments : {};
+
     if (toolName === 'get_wedding_destinations') {
-      const q = String(args.destination || '').toLowerCase();
+      const q = sanitize(args.destination, 60).toLowerCase();
       const filtered = q ? DESTINATIONS.filter((d) => d.name.toLowerCase().includes(q)) : DESTINATIONS;
       return res.status(200).json({
         jsonrpc: '2.0',
@@ -83,7 +111,14 @@ export default async function handler(req, res) {
         result: { content: [{ type: 'text', text: JSON.stringify(filtered, null, 2) }] },
       });
     }
+
     if (toolName === 'submit_wedding_inquiry') {
+      const name = sanitize(args.name, 80);
+      const email = sanitize(args.email, 120);
+      const phone = sanitize(args.phone, 24);
+      if (name.length < 2 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !/^[+\d\s\-()]{7,24}$/.test(phone)) {
+        return res.status(400).json({ jsonrpc: '2.0', id, error: { code: -32602, message: 'Invalid inquiry parameters' } });
+      }
       return res.status(200).json({
         jsonrpc: '2.0',
         id,

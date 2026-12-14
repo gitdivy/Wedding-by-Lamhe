@@ -1,4 +1,4 @@
-# robots.txt for Wedding By Lamhe (https://wedding-by-lamhe.vercel.app)
+﻿# robots.txt for Wedding By Lamhe (https://weddingbylamhe.com)
 
 User-agent: *
 Allow: /
@@ -30,5 +30,5 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://wedding-by-lamhe.vercel.app/sitemap.xml
-LLMs-Txt: https://wedding-by-lamhe.vercel.app/llms.txt
+Sitemap: https://weddingbylamhe.com/sitemap.xml
+LLMs-Txt: https://weddingbylamhe.com/llms.txt

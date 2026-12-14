@@ -1,4 +1,4 @@
-/* ============================================================
+﻿/* ============================================================
    WEDDING BY LAMHE CINEMATIC ENGINE  ·  WEDDINGS EDITION
    Crafted for https://weddingbylamhe.com/
    GSAP 3.12.5 + ScrollTrigger + Lenis Smooth Scroll + Petals Canvas
@@ -8,7 +8,7 @@
   'use strict';
 
   let lenis;
-  const WA_NUMBER = '917340073044'; // Atelier WhatsApp Concierge
+  const WA_NUMBER = '917340079044'; // Atelier WhatsApp Concierge
 
   /* ─────────────────────────────────────────────────
      1. LENIS SMOOTH SCROLL

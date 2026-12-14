@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "wedding-by-lamhe",
+    "title": "Wedding By Lamhe Concierge",
+    "version": "1.0.0",
+    "description": "Luxury destination wedding planning atelier in Udaipur & Jaipur, Rajasthan. Provides curated Indian wedding destinations, venue specs, and consultation dispatch."
+  },
+  "endpoint": "https://weddingbylamhe.com/api/mcp",
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://weddingbylamhe.com/api/mcp"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "get_wedding_destinations",
+      "description": "List Wedding By Lamhe's curated luxury wedding destinations across India with best season, guest capacity, airport access, and signature venues.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "destination": {
+            "type": "string",
+            "description": "Optional filter (e.g. Udaipur, Jaipur, Jodhpur, Goa, Kerala, Rishikesh, Andaman, Alibaug)"
+          }
+        }
+      }
+    },
+    {
+      "name": "submit_wedding_inquiry",
+      "description": "Prepare or submit a private luxury wedding consultation request to Wedding By Lamhe.",
+      "inputSchema": {
+        "type": "object",
+        "required": ["name", "email", "phone"],
+        "properties": {
+          "name": { "type": "string", "description": "Couple or family name" },
+          "email": { "type": "string", "description": "Contact email address" },
+          "phone": { "type": "string", "description": "WhatsApp/phone number with country code" },
+          "destination": { "type": "string", "description": "Preferred destination" },
+          "guests": { "type": "string", "description": "Estimated guest count" },
+          "notes": { "type": "string", "description": "Celebration vision or tentative dates" }
+        }
+      }
+    }
+  ]
+}

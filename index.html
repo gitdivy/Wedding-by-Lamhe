@@ -52,7 +52,7 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "EventPlanner",
+        "@type": "Organization",
         "@id": "https://weddingbylamhe.com/#organization",
         "name": "Wedding By Lamhe",
         "url": "https://weddingbylamhe.com/",
@@ -65,7 +65,7 @@
           "@type": "ContactPoint",
           "telephone": "+91-734-007-9044",
           "contactType": "customer service",
-          "url": "https://weddingbylamhe.com/#contact"
+          "url": "https://weddingbylamhe.com/contact.html"
         },
         "sameAs": [
           "https://www.instagram.com/wedding_by_lamhe/"
@@ -91,6 +91,26 @@
             "addressCountry": "IN"
           }
         ]
+      },
+      {
+        "@type": "LocalBusiness",
+        "@id": "https://weddingbylamhe.com/#localbusiness",
+        "name": "Wedding By Lamhe",
+        "url": "https://weddingbylamhe.com/",
+        "image": "https://weddingbylamhe.com/assets/images/Taj-Lake-Palace_wbl-2.jpg",
+        "telephone": "+91-734-007-9044",
+        "priceRange": "$$$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Lake Palace Road",
+          "addressLocality": "Udaipur",
+          "postalCode": "313001",
+          "addressRegion": "Rajasthan",
+          "addressCountry": "IN"
+        },
+        "parentOrganization": {
+          "@id": "https://weddingbylamhe.com/#organization"
+        }
       },
       {
         "@type": "WebSite",
@@ -1152,10 +1172,10 @@
           <span class="footer-loc-badge">Rajasthan &middot; India</span>
         </div>
         <ul class="footer-legal">
-          <li><a href="#quote">About Us</a></li>
-          <li><a href="#contact">Contact</a></li>
-          <li><a href="#faq">Privacy &amp; Terms</a></li>
-          <li><a href="#faq">Editorial Policy</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Commission</a></li>
         </ul>
       </div>
     </div>
@@ -1177,7 +1197,7 @@
         Because we accept only 12 commissions annually, we advise reaching out 9–18 months prior to your wedding dates.
       </p>
 
-      <form id="inquiryForm">
+      <form id="inquiryForm" toolname="submit_wedding_inquiry" tooldescription="Submit a luxury destination wedding consultation inquiry to Wedding By Lamhe">
         <div class="form-group">
           <label for="name">Couple / Family Name *</label>
           <input type="text" id="name" name="name" placeholder="e.g. Ananya &amp; Rohan" required>

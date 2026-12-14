@@ -1,7 +1,9 @@
-﻿# robots.txt for Wedding By Lamhe (https://weddingbylamhe.com)
+# robots.txt for Wedding By Lamhe (https://weddingbylamhe.com)
+Content-Signal: search=yes, ai-train=no
 
 User-agent: *
 Allow: /
+Content-Signal: search=yes, ai-train=no
 
 User-agent: Googlebot
 Allow: /

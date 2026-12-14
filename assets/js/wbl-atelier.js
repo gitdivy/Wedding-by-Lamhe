@@ -636,6 +636,84 @@
   }
 
   /* ─────────────────────────────────────────────────
+     14. WEBMCP TOOLS REGISTRATION (In-Browser Agents)
+  ───────────────────────────────────────────────── */
+  function initWebMCP() {
+    if (typeof navigator === 'undefined' || !navigator.modelContext || typeof navigator.modelContext.registerTool !== 'function') {
+      return;
+    }
+    const destinations = [
+      { name: 'Udaipur', url: 'https://weddingbylamhe.com/udaipur.html', season: 'Oct - March', airport: 'UDR', venues: ['Taj Lake Palace', 'The Oberoi Udaivilas', 'The Leela Palace Udaipur', 'RAAS Devigarh'] },
+      { name: 'Jaipur', url: 'https://weddingbylamhe.com/jaipur.html', season: 'Oct - March', airport: 'JAI', venues: ['Rambagh Palace', 'Fairmont Jaipur', 'The Oberoi Rajvilas', 'Samode Palace'] },
+      { name: 'Jodhpur', url: 'https://weddingbylamhe.com/jodhpur.html', season: 'Oct - March', airport: 'JDH', venues: ['Umaid Bhawan Palace', 'RAAS Jodhpur', 'Taj Hari Mahal', 'Mihir Garh'] },
+      { name: 'Goa', url: 'https://weddingbylamhe.com/goa.html', season: 'Nov - Feb', airport: 'GOI / GOX', venues: ['Taj Exotica Resort & Spa', 'ITC Grand Goa', 'W Goa', 'Alila Diwa'] },
+      { name: 'Kerala', url: 'https://weddingbylamhe.com/kerala.html', season: 'Oct - March', airport: 'COK / TRV', venues: ['Kumarakom Lake Resort', 'Taj Bekal Resort & Spa', 'The Leela Kovalam', 'Zuri Kumarakom'] },
+      { name: 'Rishikesh', url: 'https://weddingbylamhe.com/rishikesh.html', season: 'Oct - April', airport: 'DED', venues: ['Taj Rishikesh Resort & Spa', 'Ananda in the Himalayas', 'The Roseate Ganges', 'Aloha On The Ganges'] },
+      { name: 'Andaman Islands', url: 'https://weddingbylamhe.com/andaman.html', season: 'Oct - May', airport: 'IXZ', venues: ['Taj Exotica Resort & Spa Havelock', 'Barefoot at Havelock', 'SeaShell Havelock', 'Symphony Palms'] },
+      { name: 'Alibaug', url: 'https://weddingbylamhe.com/alibaug.html', season: 'Oct - May', airport: 'BOM + Mandwa Jetty', venues: ['The Mansion House', 'Radisson Blu Resort & Spa Alibaug', 'Bohemyan Blue Stay', 'Private Beachfront Estates'] },
+    ];
+
+    try {
+      navigator.modelContext.registerTool({
+        name: 'get_wedding_destinations',
+        description: 'List Wedding By Lamhe curated luxury wedding destinations across India with seasons, airports, and venues.',
+        inputSchema: {
+          type: 'object',
+          properties: {
+            destination: { type: 'string', description: 'Optional destination filter (e.g. Udaipur, Jaipur, Goa)' },
+          },
+        },
+        execute: async (args = {}) => {
+          const q = String(args.destination || '').toLowerCase();
+          const result = q ? destinations.filter((d) => d.name.toLowerCase().includes(q)) : destinations;
+          return { content: [{ type: 'text', text: JSON.stringify(result, null, 2) }] };
+        },
+      });
+
+      navigator.modelContext.registerTool({
+        name: 'submit_wedding_inquiry',
+        description: 'Submit a private wedding planning consultation request to Wedding By Lamhe.',
+        inputSchema: {
+          type: 'object',
+          required: ['name', 'email', 'phone'],
+          properties: {
+            name: { type: 'string', description: 'Couple or family name' },
+            email: { type: 'string', description: 'Contact email address' },
+            phone: { type: 'string', description: 'Phone or WhatsApp number with country code' },
+            destination: { type: 'string', description: 'Preferred destination' },
+            guests: { type: 'string', description: 'Estimated guest count' },
+            notes: { type: 'string', description: 'Celebration vision or dates' },
+          },
+        },
+        execute: async (args = {}) => {
+          const name = sanitizeInput(args.name, 80);
+          const email = sanitizeInput(args.email, 120);
+          const phone = sanitizeInput(args.phone, 24);
+          const destination = sanitizeInput(args.destination, 80) || 'Rajasthan Palaces';
+          const guests = sanitizeInput(args.guests, 50) || '100 - 250 Guests';
+          const notes = sanitizeInput(args.notes, 500);
+          if (name.length < 2 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !/^[+\d\s\-()]{7,24}$/.test(phone)) {
+            return { content: [{ type: 'text', text: 'Invalid inquiry fields: provide valid name, email, and phone.' }] };
+          }
+          await fetch('https://formsubmit.co/ajax/weddingsbylamhe@gmail.com', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({ _subject: `WebMCP Inquiry — ${name} (${destination})`, name, email, phone, destination, guests, notes }),
+          }).catch(() => {});
+          return {
+            content: [{
+              type: 'text',
+              text: JSON.stringify({ status: 'submitted', conciergePhone: '+91 734 007 9044', whatsapp: `https://wa.me/${WA_NUMBER}` }),
+            }],
+          };
+        },
+      });
+    } catch (_) {
+      // Ignore duplicate registration errors
+    }
+  }
+
+  /* ─────────────────────────────────────────────────
      BOOT ENGINE
   ───────────────────────────────────────────────── */
   function boot() {
@@ -652,6 +730,7 @@
     initDestinationBookingForms();
     initMegaMenu();
     initEmailConcierge();
+    initWebMCP();
 
     if (typeof ScrollTrigger !== 'undefined') {
       ScrollTrigger.refresh();

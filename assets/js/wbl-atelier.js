@@ -300,20 +300,54 @@
   }
 
   /* ─────────────────────────────────────────────────
-     10. WHATSAPP CONCIERGE DISPATCH
+     10. WHATSAPP CONCIERGE DISPATCH (Sanitized + Rate-Limited)
   ───────────────────────────────────────────────── */
+  function sanitizeInput(val, maxLen) {
+    return String(val || '')
+      .replace(/[<>]/g, '')
+      .replace(/[\u0000-\u001F\u007F]/g, ' ')
+      .trim()
+      .slice(0, maxLen);
+  }
+
   function initContactForm() {
     const form = document.getElementById('inquiryForm');
     if (!form) return;
 
+    let lastSubmitAt = 0;
+    const COOLDOWN_MS = 10000;
+
     form.addEventListener('submit', (e) => {
       e.preventDefault();
-      const name = form.querySelector('[name="name"]')?.value.trim() || '';
-      const email = form.querySelector('[name="email"]')?.value.trim() || '';
-      const phone = form.querySelector('[name="phone"]')?.value.trim() || '';
-      const destination = form.querySelector('[name="destination"]')?.value || 'Rajasthan Palaces';
-      const guestCount = form.querySelector('[name="guests"]')?.value || '100 - 250 Guests';
-      const notes = form.querySelector('[name="notes"]')?.value.trim() || '';
+      const now = Date.now();
+      const toast = form.querySelector('.form-toast');
+
+      if (now - lastSubmitAt < COOLDOWN_MS) {
+        if (toast) {
+          toast.style.display = 'block';
+          toast.textContent = 'Please wait a few seconds before submitting again.';
+        }
+        return;
+      }
+
+      const name = sanitizeInput(form.querySelector('[name="name"]')?.value, 80);
+      const email = sanitizeInput(form.querySelector('[name="email"]')?.value, 120);
+      const phone = sanitizeInput(form.querySelector('[name="phone"]')?.value, 24);
+      const destination = sanitizeInput(form.querySelector('[name="destination"]')?.value, 80) || 'Rajasthan Palaces';
+      const guestCount = sanitizeInput(form.querySelector('[name="guests"]')?.value, 50) || '100 - 250 Guests';
+      const notes = sanitizeInput(form.querySelector('[name="notes"]')?.value, 500);
+
+      const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      const phoneValid = /^[+\d\s\-()]{7,24}$/.test(phone);
+      if (name.length < 2 || !emailValid || !phoneValid) {
+        if (toast) {
+          toast.style.display = 'block';
+          toast.textContent = 'Please enter a valid name, email address, and phone number.';
+        }
+        return;
+      }
+
+      lastSubmitAt = now;
 
       const text = encodeURIComponent(
         `Namaste Wedding By Lamhe,\n\n` +
@@ -327,14 +361,13 @@
         `\nLooking forward to speaking with the Founder's Concierge.`
       );
 
-      const toast = form.querySelector('.form-toast');
       if (toast) {
         toast.style.display = 'block';
         toast.textContent = 'Connecting with the Founder’s Concierge...';
       }
 
       setTimeout(() => {
-        window.open(`https://wa.me/${WA_NUMBER}?text=${text}`, '_blank');
+        window.open(`https://wa.me/${WA_NUMBER}?text=${text}`, '_blank', 'noopener,noreferrer');
       }, 500);
     });
   }

@@ -1,5 +1,9 @@
 .DS_Store
 Thumbs.db
+.env
+.env.*
+*.pem
+*.key
 *.log
-.vscode/
-.idea/
+firebase-applet-config.json
+node_modules/

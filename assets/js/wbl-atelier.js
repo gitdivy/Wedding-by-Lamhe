@@ -349,6 +349,22 @@
 
       lastSubmitAt = now;
 
+      // Dispatch sanitized inquiry via email to bookings address (FormSubmit)
+      fetch('https://formsubmit.co/ajax/weddingsbylamhe@gmail.com', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        keepalive: true,
+        body: JSON.stringify({
+          _subject: `New WBL Wedding Inquiry — ${name} (${destination})`,
+          name,
+          email,
+          phone,
+          destination,
+          guests: guestCount,
+          notes: notes || 'N/A',
+        }),
+      }).catch(() => {});
+
       const text = encodeURIComponent(
         `Namaste Wedding By Lamhe,\n\n` +
         `We would like to plan our luxury destination wedding in Rajasthan:\n` +
@@ -566,14 +582,54 @@
   }
 
   /* ─────────────────────────────────────────────────
-     12. EMAIL CONCIERGE PROTECTION (No plain-text email scraping)
+     12. DESTINATION BOOKING FORMS -> EMAIL + RATE LIMIT
+  ───────────────────────────────────────────────── */
+  function initDestinationBookingForms() {
+    document.querySelectorAll('form[id$="InquiryForm"]').forEach((dForm) => {
+      let lastDestSubmit = 0;
+      dForm.addEventListener('submit', () => {
+        const now = Date.now();
+        if (now - lastDestSubmit < 10000) return;
+        lastDestSubmit = now;
+
+        const name = sanitizeInput(dForm.querySelector('[name="name"]')?.value, 80);
+        const email = sanitizeInput(dForm.querySelector('[name="email"]')?.value, 120);
+        const phone = sanitizeInput(dForm.querySelector('[name="phone"]')?.value, 24);
+        const dates = sanitizeInput(dForm.querySelector('[name="dates"]')?.value, 60) || 'Flexible';
+        const guests = sanitizeInput(dForm.querySelector('[name="guests"]')?.value, 50);
+        const property = sanitizeInput(dForm.querySelector('[name="vibe"], [name="venue"], [name="destination"]')?.value, 80);
+        const notes = sanitizeInput(dForm.querySelector('[name="notes"]')?.value, 500);
+
+        if (!name || !email) return;
+
+        fetch('https://formsubmit.co/ajax/weddingsbylamhe@gmail.com', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          keepalive: true,
+          body: JSON.stringify({
+            _subject: `New Destination Inquiry (${dForm.id}) — ${name}`,
+            name,
+            email,
+            phone,
+            dates,
+            guests,
+            property: property || 'Not specified',
+            notes: notes || 'N/A',
+          }),
+        }).catch(() => {});
+      });
+    });
+  }
+
+  /* ─────────────────────────────────────────────────
+     13. EMAIL CONCIERGE PROTECTION (No plain-text email scraping)
   ───────────────────────────────────────────────── */
   function initEmailConcierge() {
     document.querySelectorAll('.email-concierge-btn').forEach((btn) => {
       btn.addEventListener('click', (e) => {
         e.preventDefault();
-        const u = btn.getAttribute('data-u') || 'concierge';
-        const d = btn.getAttribute('data-d') || 'weddingbylamhe.com';
+        const u = btn.getAttribute('data-u') || 'weddingsbylamhe';
+        const d = btn.getAttribute('data-d') || 'gmail.com';
         window.location.href = `mailto:${u}@${d}`;
       });
     });
@@ -593,6 +649,7 @@
     initOffcanvas();
     initMobileMenu();
     initContactForm();
+    initDestinationBookingForms();
     initMegaMenu();
     initEmailConcierge();
 
